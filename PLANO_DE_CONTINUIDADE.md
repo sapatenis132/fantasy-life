@@ -25,6 +25,14 @@ Verificação atual: `node etapa_1_6/verificar.mjs`: 255 casos atuais, 14 histó
 
 Catálogo 3, revisão de vida 3, chave atual `fantasy-life-vida-1.4`. Antes da primeira gravação, backup `fantasy-life-vida-1.4-antes-0.7`. Cópia 0.6 em `/legado-0-6/` tem chave de trabalho própria e não altera esse backup. Cópias 0.5/0.4 continuam. Falha de backup preserva o arquivo antigo mesmo após outras ações. Calendário de 614 e idades continuam parâmetros técnicos, sem desenvolver passado.
 
+## Pedido narrativo mais recente — história aprofundada e resumo
+
+O autor pediu aprofundar a história antes de receber um resumo. Ler `mundo/HISTORIA_A_TRAVESSIA_DAS_LANTERNAS.md`, `mundo/CENAS_PONTECLARA_1_1.md` e `mundo/RESUMO_DA_HISTORIA.md`. O arco regional liga a caravana atrasada ao desenvolvimento de moradores, resgate, mantícora, descoberta e disputa comercial presente. Os NPCs Adélia, Deman, Talda, Miri, Aren e Rovan estão preparados, ainda não no jogo.
+
+Preservar: múltiplas entradas e resultados; ameaças distintas sem conspiração para tudo; fontes individuais; todas as escolhas anteriores do moinho; ausência de obrigação de ajudar, gerir a vila ou aceitar uma facção. A base histórica e a demografia não foram alteradas. Não adicionar o passado para explicar o fenômeno da chuva invertida ou o predador. A versão continua 0.7.1; resumo narrativo não significa aventura publicada.
+
+Retomada de implementação permanece S07/risco/equipamento; depois, usar a caravana por fatias, sem despejar seis NPCs e todas as rotas numa única entrega. Diálogos preparados não autorizam conhecimento remoto ou presença fora de agenda.
+
 ## Entregue nesta fatia
 
 - Identidade comum a jogador e moradores; origens, povos, traços, talentos e dons com usos concretos no jogador.

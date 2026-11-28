@@ -1,5 +1,12 @@
 # Histórico de desenvolvimento
 
+## História presente 1.1 — 28/11/2026 — A Travessia das Lanternas
+
+- Aprofundados desejos, contradições e possíveis mudanças dos moradores de Ponteclara; seis personagens novos comuns preparados para um arco regional.
+- Caravana atrasada, resgate, mantícora, descoberta de natureza e disputa comercial com fontes de informação e múltiplas entradas/resultados.
+- Seis amostras de cenas e resumo narrativo para o autor. Conteúdo futuro, ainda não implementado.
+- Passado, base autoral, dados demográficos, código e build preservados; jogo continua 0.7.1.
+
 ## 0.7.1 — 28/11/2026 — disponibilidade antes do custo
 
 - A revisão remota detectou opções de negociação cujo trabalho terminaria depois de Nara mudar de lugar. Novas iniciativas agora verificam essa janela e explicam o motivo antes de cobrar.

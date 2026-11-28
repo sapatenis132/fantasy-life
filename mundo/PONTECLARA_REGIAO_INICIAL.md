@@ -1,6 +1,6 @@
 # Ponteclara e o Vale das Várzeas — expansão 1.0
 
-28/11/2026 · Bloco 6. **Região preparada em design; não implementada além do protótipo 0.6.0.** O autor delegou o desenvolvimento e pediu para deixar o passado do mundo para depois. Esta expansão trabalha relações, condições presentes e situações abertas. Não inventa a origem do moinho, da presença, da vila ou dos conflitos continentais.
+28/11/2026 · Bloco 6, preparação original 1.0. **A 0.7.1 já implementa S03/S10 e parte dos lugares e moradores abaixo; o restante continua em design.** Aprofundamento posterior de história: `HISTORIA_A_TRAVESSIA_DAS_LANTERNAS.md`, `CENAS_PONTECLARA_1_1.md` e `RESUMO_DA_HISTORIA.md`. O autor delegou o desenvolvimento e pediu para deixar o passado do mundo para depois. Esta expansão trabalha relações, condições presentes e situações abertas. Não inventa a origem do moinho, da presença, da vila ou dos conflitos continentais.
 
 ## Uma região para escolher uma vida
 

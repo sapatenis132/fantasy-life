@@ -60,6 +60,14 @@ Mãos livres e Calço oferecem primeiro uso antes de domínio 60; Ponte de conve
 
 Migração valida o catálogo anterior antes de converter. Mantém RNG, tempo, posses, escolhas e ações pagas interrompidas; nenhum kit retroativo. Backup antes da 0.7 e cópia 0.6 em chave própria. A bateria tem 255 casos atuais, 14 históricos e sete trajetórias; não demonstra cinquenta horas ou Android físico. Próxima fatia: S07 (horta/javali), decisões táticas, equipamento e retirada. Passado continua reservado.
 
+## Aprofundamento narrativo — A Travessia das Lanternas
+
+A pedido do autor, a história presente recebeu um arco regional em `mundo/HISTORIA_A_TRAVESSIA_DAS_LANTERNAS.md`, seis cenas em `mundo/CENAS_PONTECLARA_1_1.md` e resumo em `mundo/RESUMO_DA_HISTORIA.md`. Uma caravana atrasada leva a resgate e exploração, enquanto Adélia Varn usa a insegurança para ampliar controle comercial. Acidente, predador e abuso de acesso têm causas distintas; o poço, o frio e a comporta não se tornam peças de uma conspiração retroativa.
+
+Moradores têm desejos, limites, mudanças e vidas próprias. Seis NPCs novos comuns foram preparados, sem alterar o censo raro. Aventura, relações, trabalho, descoberta e partida oferecem participações diferentes; não há herói obrigatório. Os quatro finais do moinho geram contextos de retorno sem reescrever flags, exigir núcleo único ou expor conhecimento privado.
+
+É roteiro futuro, ainda não implementação. Código e build continuam 0.7.1. O passado do mundo segue reservado, incluindo causas dos mistérios e origem da presença. S07 continua a próxima fatia técnica; o arco da caravana aproveita depois o que for validado em risco, equipamento e retirada.
+
 ## Direção atual: viver um RPG pelo diário
 
 Criar um personagem → escolher um objetivo → explorar lugares e conhecer pessoas → agir com os recursos e capacidades disponíveis → lidar com resultados → acompanhar a evolução pelo diário. Ações, deslocamentos, descanso e treino movem um calendário. O tempo não passa durante leitura ou navegação.

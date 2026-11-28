@@ -16,6 +16,8 @@ Terastera tem cinco países apresentados pelo autor e expansão aberta. A [base 
 
 A [expansão dos povos](mundo/POVOS_CONVIVENCIA_E_DESIGN.md) tem 54 fichas e demografia de trabalho. A criação ainda oferece os três povos originais; os novos moradores ampliam presença de povos no recorte sem implementar todas as opções ou alterar o censo raro. Lore, números e duração realista nunca devem substituir escolhas, fantasia e diversão.
 
+A [história aprofundada — A Travessia das Lanternas](mundo/HISTORIA_A_TRAVESSIA_DAS_LANTERNAS.md) acrescenta um arco regional de resgate, exploração e disputa por rotas, com desejos e mudanças dos moradores. Há [cenas preparadas](mundo/CENAS_PONTECLARA_1_1.md) e [resumo da história](mundo/RESUMO_DA_HISTORIA.md). É roteiro futuro, ainda fora da versão 0.7.1.
+
 ## Desenvolver
 
 ```sh

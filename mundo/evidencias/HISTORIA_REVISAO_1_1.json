@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-28",
+  "scope": "revisão editorial e preservação de arquivos; não é teste de gameplay",
+  "baseCommit": "86960306ae27aba42e057e65f55cbefe58850519",
+  "publishedVersion": "0.7.1",
+  "newStoryImplemented": false,
+  "preservation": {
+    "filesCompared": 135,
+    "changed": [],
+    "runtimeBuildAndSavesUnchanged": true,
+    "worldHistoryAndDemographicsUnchanged": true
+  },
+  "narrative": {
+    "documents": 3,
+    "openSituations": 6,
+    "sceneSamples": 6,
+    "newCommonNPCs": 6,
+    "wordCounts": {
+      "arc": 5838,
+      "scenes": 1165,
+      "summary": 625
+    }
+  },
+  "editorialReview": [
+    "Os quatro destinos do moinho têm retorno sem núcleo obrigatório ou mudança retroativa.",
+    "Adélia não explica o frio, o poço, o defeito da água ou a criatura.",
+    "Condições da estrada, financiamento e intenção têm fontes distintas.",
+    "Iria/Nilo mantêm exclusividade; NPC morto não é substituído.",
+    "O resgate admite preparo, negociação, contorno, combate, ajuda parcial e recusa.",
+    "Os cinco reinos têm ganchos presentes sem resolver os mistérios reservados.",
+    "Não há nova pessoa de ancestralidade rara ou alteração de censo.",
+    "Resumo e cenas são roteiro futuro, não conteúdo anunciado como jogável."
+  ],
+  "limits": [
+    "Não mede diversão, balanceamento ou variedade de cinquenta horas.",
+    "Cenas não foram executadas pelo motor.",
+    "Nova implementação precisa de migração e testes próprios."
+  ]
+}

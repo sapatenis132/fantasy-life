@@ -27,3 +27,7 @@ Cada situação tem motivo de envolvimento, informação com fonte, alternativas
 A base 0.6.0 continua congelada e arquivada: código, HTML publicado, calendário técnico, identidades, caminhos, flags e quatro finais do moinho. Documentação não equivale a conteúdo jogável. Auditar com `node mundo/scripts/verificar_fundacao.mjs --self-test --write-report` e `node mundo/scripts/verificar_povos.mjs`. A auditoria valida integridade e referências; não comprova diversão ou cinquenta horas.
 
 A primeira fatia da 1.6 está implementada na **0.7.0 — Água e Vozes**: S03 e S10, três técnicas, três lugares e quatro moradores novos. O jogo mantém o conteúdo e os finais do moinho por migração validada. Gate atual: `node etapa_1_6/verificar.mjs`; auditorias da fundação 1.0 acima são registros históricos da preparação na 0.6. Próximo recorte: S07, horta e javali, com confronto opcional, equipamento e retirada. O bloco do passado continua reservado ao autor.
+
+## Aprofundamento da história presente
+
+Desenvolvido a pedido do autor: `HISTORIA_A_TRAVESSIA_DAS_LANTERNAS.md`, `CENAS_PONTECLARA_1_1.md` e `RESUMO_DA_HISTORIA.md`. O novo arco tem crise da caravana, moradores com desejos e contradições, antagonismo comercial verificável e aventura com resgate, terreno e criatura. As ligações continentais permanecem pelo presente dos cinco reinos; não há novas respostas históricas. Conteúdo futuro, sem alterar código, build ou saves da 0.7.1.

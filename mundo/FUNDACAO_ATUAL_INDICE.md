@@ -6,6 +6,10 @@
 
 S03 (água) e S10 (palco/repouso) foram implementadas na primeira fatia da 1.6. Ler `../etapa_1_6/README.md`. São 15 lugares jogáveis, quatro moradores novos e três técnicas; o restante deste catálogo continua em design. A 0.6 foi congelada e arquivada para migração. A auditoria 1.0 abaixo é evidência histórica; o gate atual é `node etapa_1_6/verificar.mjs`, que confere os originais e seus snapshots. O passado permanece adiado.
 
+## História aprofundada — A Travessia das Lanternas
+
+O autor pediu aprofundar a história e receber um resumo. A expansão narrativa está em [roteiro do arco](HISTORIA_A_TRAVESSIA_DAS_LANTERNAS.md), com [seis cenas de voz e convivência](CENAS_PONTECLARA_1_1.md) e [resumo para leitura](RESUMO_DA_HISTORIA.md). Uma caravana atrasada conecta aventura, vínculos e uma disputa presente pelo controle das rotas. São cenas futuras, ainda fora da 0.7.1; o passado permanece reservado e nenhum final do moinho foi reescrito.
+
 ## Ler por assunto
 
 | Bloco | Documento | Resultado de design |
