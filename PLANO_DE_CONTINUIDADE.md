@@ -1,26 +1,29 @@
 # Plano de continuidade — Fantasy Life
 
-Versão jogável 0.6.0 · Diretrizes narrativas atualizadas em 28/11/2026.
+Versão jogável 0.7.0 · Atualizado em 28/11/2026.
 
 ## Ponto de retomada
 
 **1.3 e 1.4 preservadas; 1.5 implementada na primeira expedição conectada.** A direção foi revista por solicitação do usuário: diário vivido, calendário por ações, necessidades, lugares, relações e capacidades de fantasia. A orientação mais recente retira BitLife das referências ativas: desenvolver um RPG de fantasia com as mecânicas de calendário, relações, necessidades, treino e lugares de Course of Temptation, sem seu cenário ou conteúdo adulto. O começo atual é um jovem adulto em Ponteclara e serve como base para o RPG principal.
 
-Ler `DOCUMENTO_MESTRE.md`, `etapa_1_5/README.md`, `etapa_1_5/docs/DESIGN_E_IMPLEMENTACAO.md` e evidências atuais. Executar `node etapa_1_5/verificar.mjs`. Publicar com `node scripts/preparar-pages.mjs`; enviar código, documentação e build juntos ao repositório **sapatenis132/fantasy-life**, branch `main`, Pages `/docs`.
+Ler `DOCUMENTO_MESTRE.md`, `etapa_1_5/README.md`, `etapa_1_5/docs/DESIGN_E_IMPLEMENTACAO.md` e evidências atuais. Executar `node etapa_1_6/verificar.mjs`. Publicar com `node scripts/preparar-pages.mjs`; enviar código, documentação e build juntos ao repositório **sapatenis132/fantasy-life**, branch `main`, Pages `/docs`.
 
-## Estado atual — fundação do presente 1.0
+## Estado atual — Água e Vozes 0.7.0
 
-O autor delegou desenvolver as outras etapas do roteiro com Pathfinder como referência e pediu para **não mexer no passado do mundo ainda**. Os blocos 3–6 têm primeira versão desenvolvida em `mundo/FUNDACAO_ATUAL_INDICE.md`. Bloco 7 adiado; `mundo/LENDAS_E_MEMORIAS.md` preservado integralmente. Não criar causas do frio, fechamento de Lorick, crise anã, origem do moinho ou segredos de RegalisFundios para preencher lacunas.
+A primeira fatia da etapa 1.6 implementa S03 (água) e S10 (palco/repouso) da fundação do presente. Ler `etapa_1_6/README.md`, seu design e `docs/MIGRACAO.md`. Há 15 lugares, quatro novos moradores, três técnicas e consequências sobre caminho, produção, horário e pagamento. Os 12 lugares e quatro finais do moinho permanecem. Nenhum projeto novo depende de obter o núcleo único.
 
-1. Ler `mundo/MAGIA_HABILIDADES_E_DONS.md`: 18 disciplinas agrupadas, quatro tradições, 24 efeitos, seis ritos, talentos, traços e dons; números são propostas de ritmo para teste. Manter habilidades e valores publicados até migração.
-2. Ler `mundo/REINOS_VIDA_ATUAL.md`: os cinco reinos têm recortes presentes; Lorick continua fechado e RegalisFundios permanece exteriormente desconhecido. Não importar cosmologia ou história de Golarion.
-3. Ler `mundo/NATUREZA_E_AVENTURA.md`: seis ambientes, 18 famílias, risco legível e aleatoriedade com memória. Não usar população rara como encontro descartável.
-4. Ler `mundo/PONTECLARA_REGIAO_INICIAL.md`: localização proposta no Vale das Várzeas, sul fértil de Shasmoe; 12 lugares preservados e seis planejados; dez fichas de moradores com Iria/Nilo exclusivos; 12 situações, duas existentes e dez novas.
-5. Próxima implementação: planejar migrador de catálogo, S03 (água) e S10 (palco), uma técnica material, uma mágica e um uso social. Depois S07 (horta) introduz confronto opcional. Não implementar todos os sistemas ou lotar a HUD numa única fatia.
+O autor delegou a expansão com Pathfinder e reservou o passado. Os blocos 3–6 estão preparados em `mundo/FUNDACAO_ATUAL_INDICE.md`; bloco 7 adiado. Não criar causas do frio, fechamento de Lorick, crise anã, origem da magia/moinho ou segredos de RegalisFundios. A localização proposta de Ponteclara é o Vale das Várzeas, sul fértil de Shasmoe; não fecha o mapa do continente ou obriga origem do jogador.
 
-A expansão dos povos 1.0 continua em `mundo/POVOS_CONVIVENCIA_E_DESIGN.md` e `mundo/POVOS_CATALOGO_DESENVOLVIDO.md`, com 54 fichas, 16 comunidades, oito âncoras e proposta de 293 NPCs raros em Terastera, além do jogador. É proposta do assistente, não limite biológico ou conhecimento público. A visita opcional de Crispa reutiliza `anadi_01`, sem acrescentar outra pessoa.
+1. Próxima fatia: S07, horta e javali, como confronto opcional com intenção, posição, preparo e retirada; equipamento e uma técnica marcial. Preservar alternativas para quem evita combate.
+2. Dar aos novos vínculos reações e retornos ligados ao que cada pessoa sabe, sem aumentar tarefas diárias ou lançar todo o catálogo na HUD.
+3. Medir duração e repetição em sessões humanas, incluindo quem vive de ofício ou relações. As sete trajetórias automatizadas não provam diversão ou cinquenta horas.
+4. Manter migração do catálogo 3 antes de acrescentar conteúdo. Validar apresentação em curso, racionamento e desvio, além de finais antigos, ações pagas e compromissos. Foco não pode virar fonte infinita de cura, dinheiro ou XP.
 
-Verificação desta entrega: `node mundo/scripts/verificar_fundacao.mjs --self-test --write-report` e `node mundo/scripts/verificar_povos.mjs`. Manifesto em `mundo/FUNDACAO_ATUAL_1_0.json`; 71 condições de integridade/referências, 99 arquivos preservados e seis controles negativos. Não são testes de execução dos sistemas planejados. Código, build e saves continuam 0.6.0. Os quatro finais do moinho e suas recompensas são preservados, sem nova cobrança retroativa. Calendário de 614 e idades continuam parâmetros do protótipo, sem construir passado do mundo.
+A expansão dos povos continua preservada, com 54 fichas, 16 comunidades e oito âncoras. A proposta de 293 NPCs raros é continental, além do jogador; 16 raças em até dez. A 0.7 acrescenta NPCs comuns/incomuns e mantém três opções de povo na criação. Não confundir essa presença parcial com implementação de todas as raças, nem gerar raros descartáveis.
+
+Verificação atual: `node etapa_1_6/verificar.mjs`: 253 casos atuais, 14 históricos e sete trajetórias sem inserir recursos. Os originais congelados da fundação são conferidos: 97 no lugar e dois snapshots antes da atualização do build. Não alterar o manifesto histórico para ocultar a troca intencional de entrada/comando. Relatórios de navegador são separados; Android físico e cinquenta horas seguem pendentes.
+
+Catálogo 3, revisão de vida 3, chave atual `fantasy-life-vida-1.4`. Antes da primeira gravação, backup `fantasy-life-vida-1.4-antes-0.7`. Cópia 0.6 em `/legado-0-6/` tem chave de trabalho própria e não altera esse backup. Cópias 0.5/0.4 continuam. Falha de backup preserva o arquivo antigo mesmo após outras ações. Calendário de 614 e idades continuam parâmetros técnicos, sem desenvolver passado.
 
 ## Entregue nesta fatia
 
@@ -48,7 +51,7 @@ A crítica ao log foi tratada na HUD 0.5.1. A 0.5.2 mantém necessidades no cabe
 - Migração automática da 0.5, inclusive ação paga interrompida e decisão pendente. Backups, HTML anterior e todos os registros preservados.
 - 194 casos atuais, 71 de compatibilidade 0.5 e 14 históricos; quatro saves comparativos sem recursos inseridos. Inspeção móvel em Chrome remoto, sem equivaler a Android físico.
 
-## Bloco posterior à preparação narrativa: 1.6 — aprofundar a região e o risco
+## Continuação da 1.6 — aprofundar a região e o risco
 
 1. Evoluir o confronto de uma resolução para pequenas decisões táticas legíveis: intenção do inimigo, posição/preparo, atacar, técnica, magia, defesa e retirada. Custo e ferimento devem afetar o restante da expedição sem impor combate a todo perfil.
 2. Equipar arma/ferramenta e descrever efeitos concretos. A lâmina atual funciona por posse; ainda não há slots, armadura ou inventário tático. Evitar planilha de itens.
@@ -83,7 +86,7 @@ Nascimento, infância, ciclo completo até a morte e sucessão deixam de ser a s
 | 1.4 Personagem e fatia de rotina | Implementada na 0.5.0, HUD revista na 0.5.2; aprofundamento social e das capacidades de fantasia continua no plano |
 | 1.5 Ciclo de RPG e variedade de contextos | Implementada na 0.6.0: Moinho Afogado, preparo, exploração e retornos |
 | Fundação narrativa de Terastera | Blocos 3–6 desenvolvidos em design 1.0; primeira região proposta; passado adiado pelo autor |
-| 1.6 Primeira região aprofundada | Depois da preparação narrativa: combate com decisões táticas, equipamento, magia e consequências tardias |
+| 1.6 Primeira região aprofundada | Primeira fatia 0.7 implementada: água, palco, técnicas e migração; próximo recorte é S07/confronto, equipamento e retirada |
 | Blocos posteriores | Mundo, relações profundas, ofícios/economia, magia, aventura/combate, facções, justiça, conteúdo, arte/UI, balanceamento e Android; reavaliar etapas antigas segundo a identidade de RPG |
 
 Trabalhar por fatias jogáveis; preservar código/histórico; registrar o que foi testado e o que ainda não existe. Qualidade, criatividade e agência acima do volume de sistemas.

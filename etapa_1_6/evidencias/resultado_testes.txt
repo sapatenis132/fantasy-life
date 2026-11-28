@@ -1,0 +1,310 @@
+Fantasy Life 0.7.0 — Água e Vozes
+2026-11-28T23:00:53.212Z
+Node v24.22.3
+
+== Build com migração e recuperação isolada ==
+Água e Vozes 0.7.0: build autocontido gerado; recuperação 0.6.0 em chave separada.
+
+== 14 casos históricos originais ==
+OK — Salto anual interrompe no dia 90
+OK — Escolha e retomada mantêm destino
+OK — Save durante decisão é reproduzível
+OK — Morte no mesmo dia invalida convite
+OK — Morte do jogador encerra relógio
+OK — Agenda impede exceder 12 horas
+OK — Cancelar atividade impede progresso futuro
+OK — Parar salto preserva dia e efeitos
+OK — Avanço em partes tem mesmo resultado
+OK — Sem eventos elegíveis não inventa conteúdo
+OK — Contexto e limite por evento respeitados
+OK — Cooldown impede repetição imediata
+OK — Ofertas simultâneas não somem
+Sequências distintas de IDs em seis seleções: 498/500 (não mede diversão)
+OK — 500 trajetórias de laboratório sem inconsistência
+
+14 testes aprovados.
+
+== 14 regressões do kernel evoluído ==
+OK — Salto anual interrompe no dia 90
+OK — Escolha e retomada mantêm destino
+OK — Save durante decisão é reproduzível
+OK — Morte no mesmo dia invalida convite
+OK — Morte do jogador encerra relógio
+OK — Agenda impede exceder 12 horas
+OK — Cancelar atividade impede progresso futuro
+OK — Parar salto preserva dia e efeitos
+OK — Avanço em partes tem mesmo resultado
+OK — Sem eventos elegíveis não inventa conteúdo
+OK — Contexto e limite por evento respeitados
+OK — Cooldown impede repetição imediata
+OK — Ofertas simultâneas não somem
+Sequências distintas de IDs em seis seleções: 500/500 (não mede diversão)
+OK — 500 trajetórias de laboratório sem inconsistência
+
+14 testes aprovados.
+
+== 57 casos de agência e HTML da arquitetura ==
+✔ catálogo possui 12 decisões, 34 opções e operações declarativas (6.060877ms)
+✔ iniciativa não depende de evento sorteado (5.109511ms)
+✔ trabalho e estudo combinam rotinas sem agenda de horas (5.257794ms)
+✔ examinar antes de vender conserva conhecimento e notas (4.993779ms)
+✔ vender primeiro fecha o estudo do livro, mas abre contato depois (2.001857ms)
+✔ conhecimento do mentor não é conhecimento do jogador nem da irmã (4.939417ms)
+✔ recusa de aprendizagem não inicia profissão nem elimina iniciativa (3.538338ms)
+✔ requisito de recursos tem motivo público e bloqueio atômico (1.31552ms)
+✔ efeito que falha reverte dinheiro, diário, IDs e PRNG (0.481922ms)
+✔ decisão pendente bloqueia envelhecer e nova iniciativa (2.187365ms)
+✔ token da decisão impede clique duplo e decisão errada (1.387658ms)
+✔ opções com projeto incompatível são bloqueadas sem gastar (1.559526ms)
+✔ pagar, reparar e recusar mudam recursos, habilidade e moradia (4.484786ms)
+✔ adiar volta em dez dias e sobrevive ao save (1.712554ms)
+✔ consequência tardia ocorre uma vez após carregar (2.076039ms)
+✔ morte no mesmo dia invalida convite antes de apresentá-lo (1.246556ms)
+✔ mudança de local invalida consequência presencial (1.3685ms)
+✔ morte durante consulta preserva custo e tempo, sem resultado impossível (1.358284ms)
+✔ atividade deixa de produzir depois da morte do mentor (1.441508ms)
+✔ ação de sete dias é interrompida no segundo dia sem recompensa antecipada (0.550554ms)
+✔ reação demorada pausa a ação anterior e conta seu próprio tempo (0.431286ms)
+✔ resposta com duração não retoma automaticamente o resto do ano (0.361772ms)
+✔ ação interrompida pode ser abandonada sem reembolso ou recompensa (0.34725ms)
+✔ morte do jogador durante ação não concede recompensa posterior (0.231367ms)
+✔ consultas de UI não sorteiam nem registram exposição (2.429568ms)
+✔ marcos semanais têm o mesmo resultado em salto e cliques diários (47.521705ms)
+✔ salvar e retomar repetidamente não duplica a seleção do marco (6.006775ms)
+✔ consequência privada não vaza no diário público ou na visão (1.039607ms)
+✔ projeto próprio exige combinação de conhecimentos e conserva notas vendidas (2.663558ms)
+✔ estudo sem dinheiro é interrompido, sem renda ou dívida fantasma (1.019888ms)
+✔ cancelar estudo preserva aprendizado e cessa custos futuros (1.335119ms)
+✔ retomar o telhado permite trocar uma lanterna construída mais tarde (2.768005ms)
+✔ adiar o poço permite iniciativa posterior e abre uma encomenda real (2.55729ms)
+✔ opção de atributo avalia resultado condicional sem excluir fallback (2.576228ms)
+✔ sementes iguais e escolhas iguais reproduzem resultados incertos (3.257689ms)
+✔ resultados incertos incluem sucesso e ferimento em múltiplas seeds (96.12632ms)
+✔ save v1 migra relógio, dinheiro, ofertas pendentes e agenda (0.867679ms)
+✔ catálogo alterado não reutiliza silenciosamente save antigo (1.690041ms)
+✔ saves malformados, negativos e com instâncias duplicadas são rejeitados (1.999554ms)
+✔ proteção contra propriedades de protótipo e scripts no conteúdo (1.930411ms)
+✔ referências, custos, versões e fallback são validados na autoria (1.981737ms)
+✔ conteúdo externo não altera um motor já compilado (1.179006ms)
+✔ 500 percursos válidos atravessam pausas, saves e abandono sem violar invariantes (1267.08454ms)
+✔ arquivos históricos continuam presentes sem serem sobrescritos (0.521801ms)
+✔ conclusão que cancela outro projeto impede recompensa fantasma no mesmo dia (1.331785ms)
+✔ erros de digitação em condições e operações são rejeitados (0.90831ms)
+✔ saves que reintroduzem saúde zero numa pessoa viva são rejeitados (0.950253ms)
+✔ HTML autocontido empacota sem imports e inicializa a apresentação (7.392911ms)
+✔ HTML executa escolha e recarrega progresso salvo sem repetir efeitos (8.401992ms)
+✔ HTML apresenta decisão, bloqueia avanço e retoma só por comando (8.148722ms)
+✔ HTML preserva vida anterior após importar arquivo inválido (8.087371ms)
+✔ HTML importa uma decisão pendente e mantém a pausa (8.564005ms)
+✔ HTML comunica falha ao salvar sem perder a decisão na memória (4.608271ms)
+✔ abrir e fechar uma iniciativa não executa a ação nem passa tempo (3.663015ms)
+✔ abas deixam a história disponível sem alterar o estado do jogo (4.261492ms)
+✔ consultar personagem durante decisão não escolhe nem retoma o tempo (3.738208ms)
+✔ o resultado fica na história sem repetir o registro técnico de intenção (5.7161ms)
+ℹ tests 57
+ℹ suites 0
+ℹ pass 57
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1619.512612
+
+== 182 casos da vida atual, moinho, comunidade e interface ==
+✔ diário oferece objetivos sem encher a cena com histórico (45.656732ms)
+✔ acompanhar objetivo muda só marcador e mantém horário, RNG e lembranças (67.125851ms)
+✔ mapa separa regiões e caminho ainda fechado não oferece teleporte (37.361359ms)
+✔ mapa abre na região atual e conserva saída de volta (40.872766ms)
+✔ provisões aparecem no cuidado rápido da saciedade (36.275673ms)
+✔ risco do confronto fica escrito antes da escolha (51.179499ms)
+✔ morador escolhido pela seed conversa com identidade própria (39.998094ms)
+✔ primeiro carregamento migra 0.5 e guarda todos os bytes anteriores (72.714804ms)
+✔ falha no armazenamento mantém save antigo enquanto personagem migra em memória (45.598502ms)
+✔ importar 0.5 migra sem conceder kit ou apagar backup atual (46.81264ms)
+✔ arquivos mantêm link de recuperação 0.5 e versão atual explícita (0.373199ms)
+✔ origens começam com equipamentos diferentes e nenhuma depende de compra (18.202228ms)
+✔ contextos têm duas pessoas e três condições fixadas por seed sem rolar ao consultar (126.221647ms)
+✔ mapa tem quinze lugares e rotas bloqueadas não cobram viagem (6.601246ms)
+✔ descoberta no bosque é alternativa ao quadro da praça (15.474223ms)
+✔ escolher interesse não impõe desfecho nem contrato e pode ser trocado sem tempo (13.531785ms)
+✔ quadros não exigem ferramenta, talento ou ouro para continuar (691.339582ms)
+✔ cheia fecha pedras mas mantém mirante e retirada (15.407748ms)
+✔ corda paga uma vez abre passagem persistente e é consumida (20.246107ms)
+✔ reparo da ponte muda o custo real de voltar à praça (16.781728ms)
+✔ equipamento comprado tem preço e não pode duplicar kit (10.718295ms)
+✔ provisão é utilizável fora da vila e gasta um item (14.60694ms)
+✔ curativo recupera saúde e é consumido sem duplicação (7.28352ms)
+✔ treino de duas horas dá duas sessões e bônus proporcional do talento (8.914702ms)
+✔ consertar guardião usa ofício e kit sem destruir nem ferir (22.07052ms)
+✔ dom e conhecimento do livro permitem outra passagem (23.794442ms)
+✔ domínio da esgrima oferece solução de técnica sem dano (19.976643ms)
+✔ galeria mantém guardião inteiro e libera câmara (25.550671ms)
+✔ confronto depende de preparo e produz ferimentos reais (3818.456478ms)
+✔ confronto pode matar com pouca saúde, encerra atividade e não dá recompensa póstuma (17.408806ms)
+✔ desfecho reparar é exclusivo, persiste e não pode ser refeito (33.855132ms)
+✔ desfecho libertar é exclusivo, persiste e não pode ser refeito (30.660486ms)
+✔ desfecho extrair é exclusivo, persiste e não pode ser refeito (31.508015ms)
+✔ desfecho renovar é exclusivo, persiste e não pode ser refeito (34.585285ms)
+✔ pacto alternativo exige informação, habilidade e consome só uma fonte (23.846129ms)
+✔ reparo abre renda no moinho que libertação não oferece (63.324752ms)
+✔ libertação muda rota e cria cuidado na margem (34.616718ms)
+✔ pacto cria descanso opcional sem bloquear caminhos antigos (32.690083ms)
+✔ núcleo oferece energia com custo de saúde e pode ser vendido uma vez (46.816387ms)
+✔ ferramentas não geram pagamento ou conhecimento até a entrega presencial (43.889785ms)
+✔ relato muda confiança conforme escolha e registra só aquilo que foi contado (169.971134ms)
+✔ contato é fixo ao salvar, rotina plausível e pessoa morta não é substituída (16.291938ms)
+✔ relação permite pedir corda, sem multiplicação de empréstimos (16.567358ms)
+✔ migração 0.5 preserva dinheiro, item, tempo, RNG, memórias e habilidades sem novo kit (8.78076ms)
+✔ migração mantém decisão pendente e viagem em curso sem cobrar duas vezes (15.561213ms)
+✔ migração preserva compromisso e projeto sem apagar progresso (8.892245ms)
+✔ migração recusa catálogo antigo adulterado e save atual incoerente (40.816752ms)
+✔ 100 expedições completas passam por save/load e preservam consequências (4447.000464ms)
+✔ pacto alternativo pode ser alcançado com preparação real na vila sem itens de teste (35.906794ms)
+✔ empréstimo tem devolução presencial lembrada e não repete benefício (19.470199ms)
+✔ ação paga interrompida migra conservando custo, restante e prática (15.350327ms)
+✔ combate cobra energia em qualquer resultado e retomada não repete efeitos (19.368939ms)
+✔ primeira carga 0.6 migra e preserva os bytes exatos antes de escrever a 0.7 (112.517185ms)
+✔ cadeia 0.5 guarda backup anterior à 0.6 e anterior à 0.7 (43.58169ms)
+✔ backup anterior existente é imutável ao importar outro save (37.954843ms)
+✔ falha ao gravar backup impede sobrescrever o save anterior, inclusive após jogar (43.125436ms)
+✔ importação inválida não troca o personagem ou o backup (33.916053ms)
+✔ mapa tem várzeas e permite consultar sem mover personagem ou relógio (32.447843ms)
+✔ consulta de caminho após desvio mostra alternativa com duração real (61.614932ms)
+✔ novas pessoas presentes abrem sua própria fala, sem log na cena (40.360525ms)
+✔ mais atividades recolhe excesso e mantém quatro necessidades (27.059933ms)
+✔ aula atualiza técnicas na ficha sem criar barra extra na HUD (42.88694ms)
+✔ Foco só aparece na consulta de habilidades e na opção que o gasta (47.8539ms)
+✔ diário acompanha água sem exigir objetivos do moinho (40.890699ms)
+✔ agenda apresenta local, horário e participação opcional (43.143164ms)
+✔ custo e consequência ficam visíveis antes de decidir sobre água (43.478555ms)
+✔ cena da horta reflete a situação atual após salvar e recarregar (46.93999ms)
+✔ presença da apresentação oferece ouvir ou trabalhar sem abrir diário (70.440752ms)
+✔ versão e links de recuperação antigos ficam acessíveis (0.282413ms)
+✔ região amplia 12 para 15 lugares sem abrir o moinho por antecipação (8.035032ms)
+✔ moradores novos têm corpos e identidades sem alterar opções jogáveis (12.271783ms)
+✔ menus e visão não iniciam prazos, sorteios ou aprendizados (10.429417ms)
+✔ primeiro uso observado inicia pressão visível, sem contrato (19.695905ms)
+✔ três fontes independentes e qualquer par permitem o desvio gratuito (64.182634ms)
+✔ ninguém é acusado de sabotagem por encontrar um vazamento (14.61729ms)
+✔ primeira aula de Mãos livres abre reparo antes do domínio (24.222382ms)
+✔ aula repetida ou fora da janela não gera prática nem passa tempo (29.196362ms)
+✔ aula que cabe antes do almoço conclui sem exigir outra janela depois de terminar (14.472192ms)
+✔ Calço permite reparar sem kit, consome um Foco e tem custo de tempo distinto (35.117181ms)
+✔ livro é segunda entrada para aprender magia, sem professor ou dom (22.931579ms)
+✔ vender o livro impede estudo por ele, mantendo a entrada por Vessa (49.010562ms)
+✔ refoco só em lugar seguro, sem regenerar saúde ou necessidades (32.594343ms)
+✔ turnos menores precisam das duas permissões e funcionam sem ferramenta (26.661376ms)
+✔ desvio fecha só a ligação direta e pode ganhar passarela depois (32.489717ms)
+✔ quatro origens de abordagem levam a três consequências exclusivas persistentes (138.325686ms)
+✔ reparo não conta a Maíra ou Sabela o que elas não presenciaram (40.534096ms)
+✔ retorno paga só uma vez e autoriza trabalho finito por jornada (41.666962ms)
+✔ produção altera o rendimento posterior de forma verificável (75.575624ms)
+✔ racionamento autônomo não cria promessa quebrada ou notícia distante (30.257242ms)
+✔ Ponte de conversa exige ouvir as duas pessoas e não sorteia consentimento (29.793457ms)
+✔ três planos têm local, tempo e repertório distintos na agenda (68.539434ms)
+✔ proposta sem três moedas continua com alternativas gratuitas (14.037606ms)
+✔ planejar não informa Tule; relato presencial transmite só o plano escolhido (43.801089ms)
+✔ apresentação acontece sem presença do jogador e não paga por ausência (32.93967ms)
+✔ calendário corta o avanço no começo e no fim e Nara ocupa o local certo (34.395541ms)
+✔ apoio é serviço presencial e paga uma vez, com valor conforme repertório (114.592812ms)
+✔ apoio perto do encerramento é bloqueado antes de cobrar tempo (38.08732ms)
+✔ Nara morta cancela apresentação sem substituição ou renda póstuma (38.824104ms)
+✔ save em apresentação preserva localização, etapa e pagamento (40.49655ms)
+✔ aprendizado não surge ao abrir uma ação ou observar valores (7.278974ms)
+✔ objetivos comunitários podem ser acompanhados sem descobrir o moinho (13.561703ms)
+✔ migração 0.6 conserva recursos, RNG, filas e campos antigos, sem novo kit (8.244941ms)
+✔ decisão e viagem interrompidas em 0.6 terminam sem custo duplicado (20.75592ms)
+✔ ação paga interrompida em 0.6 mantém custo, restante e resultado (20.625626ms)
+✔ cadeia 0.5 → 0.6 → 0.7 preserva compromissos e projeto (10.256002ms)
+✔ save real do final reparar migra sem alterar consequência ou inventário (10.210845ms)
+✔ save real do final libertar migra sem alterar consequência ou inventário (9.045569ms)
+✔ save real do final extrair migra sem alterar consequência ou inventário (10.952346ms)
+✔ save real do final renovar migra sem alterar consequência ou inventário (8.785149ms)
+✔ catálogo adulterado, Foco inválido e contradições de desfecho são recusados (37.532449ms)
+✔ 99 originais da fundação preservados: 97 no lugar e dois snapshots antes da publicação (12.15036ms)
+✔ criação aplica origem, identidade, dom e idade de fantasia (11.79939ms)
+✔ nomes e características inválidos são rejeitados (0.459819ms)
+✔ mapa conecta quinze lugares e preserva custo do caminho (8.336314ms)
+✔ deslocamento realmente muda lugar, relógio e opções (16.105418ms)
+✔ necessidades não dependem de dividir o avanço em cliques (363.128712ms)
+✔ restos fracionários são preservados ao salvar (16.415398ms)
+✔ necessidades ficam limitadas sem matar por tarefas comuns (16.239534ms)
+✔ alimentação e descanso têm tempo, custo e recuperação (11.264895ms)
+✔ necessidade baixa bloqueia treino sem cobrar tempo (13.465789ms)
+✔ sono não causa cansaço e fome passa mais devagar (9.080463ms)
+✔ anão resiste ao cansaço, elfo enxerga no bosque à noite (39.230082ms)
+✔ NPCs seguem agenda e não ficam disponíveis em casa do jogador (15.235761ms)
+✔ conversar ensina rotina e constrói confiança nos dois sentidos (13.430418ms)
+✔ traço sociável afeta reciprocidade, higiene afeta aproximação (22.981043ms)
+✔ conversa tem intervalo; amizade requer confiança e iniciativa (16.955017ms)
+✔ morador que sai durante conversa invalida resultado (10.39451ms)
+✔ conhecimentos privados não vazam na visão pública (2.928978ms)
+✔ NPCs têm relação entre si e testemunho depende de presença (18.539789ms)
+✔ treino concluído aplica talento; ler menus não treina (20.861008ms)
+✔ ânimo baixo reduz aprendizado e domínio libera técnica real (9.082404ms)
+✔ trabalho paga só ao concluir; dormir não gera renda (18.000884ms)
+✔ projeto avança por blocos dedicados e pode ser retomado (29.630614ms)
+✔ mesmo problema oferece solução por habilidade, traço e dom (20.64916ms)
+✔ dom cura com custo e intervalo (6.499565ms)
+✔ potencial latente desperta por investimento em duas habilidades (13.869515ms)
+✔ venda do livro preserva aprendizado e informação muda preço (15.723832ms)
+✔ compromisso salvo aparece no horário e não cobra ausência se recusado (19.372599ms)
+✔ aula cumprida dá prática e fecha compromisso (15.494239ms)
+✔ atraso sem presença encerra compromisso uma vez (25.94986ms)
+✔ encontro interrompe viagem e rota sobrevive ao save sem teleporte (20.263493ms)
+✔ decisão no trajeto preserva duração restante e custa só sua própria resposta (13.841372ms)
+✔ parar rota não desfaz o trecho atual nem inicia o próximo (15.851645ms)
+✔ abandonar tarefa suspensa não concede salário (15.823441ms)
+✔ qualidade aleatória nasce no encontro e não muda ao examinar ou recarregar (17.11067ms)
+✔ duas sementes produzem variantes, mesma semente reproduz percurso (331.709835ms)
+✔ migração conserva posses, memórias e arquivo original (3.843727ms)
+✔ migração recusa pendências e preserva todos os bytes do save (0.849222ms)
+✔ save inválido não substitui o estado e versão temporal é verificada (6.156231ms)
+✔ 100 percursos integrados mantêm invariantes e retomada reprodutível (10352.209011ms)
+✔ personagem sem moeda nem comida sempre pode conseguir refeição pelo próprio esforço (18.467917ms)
+✔ migração mantém livro utilizável e não inventa um dom desperto (3.306263ms)
+✔ opção bloqueada informa um requisito concreto (1.895189ms)
+✔ descoberta só abre encomenda quando o jogador compartilha com a pessoa certa (15.145471ms)
+✔ bundle inicia com criação e janelas secundárias fechadas (46.173665ms)
+✔ criação coloca lugar e ações no primeiro plano, sem registro de chegada (45.334921ms)
+✔ consultar todos os painéis e fechar não muda tempo, RNG ou resultado (36.55916ms)
+✔ ação mostra sua própria passagem e continuar volta ao lugar sem tempo (37.24676ms)
+✔ mapa abre como janela, viagem atualiza sala e iniciativas locais (54.714406ms)
+✔ recarregar conserva efeitos e retorna ao lugar sem reproduzir log antigo (62.897803ms)
+✔ importar arquivo inválido conserva personagem e cena (28.02613ms)
+✔ importar save preserva dados e guarda cópia anterior (34.411706ms)
+✔ save incompatível é guardado antes de criar outro personagem (32.09897ms)
+✔ outro personagem exige criação explícita e não apaga arquivo ao abrir formulário (29.92214ms)
+✔ legado continua em chave separada e só transfere por iniciativa (31.789587ms)
+✔ falha ao salvar avisa e conserva passagem em memória (31.582788ms)
+✔ diário é janela independente e preserva lembranças fora da cena (28.191298ms)
+✔ painel móvel oferece condições e atalhos, com uma janela por vez (27.253443ms)
+✔ atalhos de habilidades e mochila abrem a aba correspondente (23.041754ms)
+✔ saída próxima viaja diretamente com custo real (37.732941ms)
+✔ NPC presente abre opções da pessoa certa sem passar tempo (39.414764ms)
+✔ prática atualiza habilidades sem despejar ganhos mecânicos na cena (45.387566ms)
+✔ decisão pendente permanece ao consultar painéis e pode ser resolvida (48.070124ms)
+✔ interrupção em viagem conserva escolha e retoma trecho sem teleporte (59.275181ms)
+✔ abas respondem ao teclado, devolvem foco e não avançam o relógio (25.650211ms)
+✔ necessidades ficam visíveis com valores acessíveis durante a cena e escolha (28.075144ms)
+✔ tocar em necessidade consulta cuidados sem agir ou passar tempo (26.081367ms)
+✔ cuidado rápido conserva custo e atualiza faixa após ação (36.423368ms)
+✔ necessidade baixa usa marcador e rótulo além da cor (21.709148ms)
+✔ consulta rápida durante decisão não permite ignorá-la ou alterar o save (28.419339ms)
+✔ consulta informa onde se recuperar sem viajar ou executar opção bloqueada (24.437385ms)
+✔ barras do painel lateral também dão acesso aos cuidados (27.553522ms)
+ℹ tests 182
+ℹ suites 0
+ℹ pass 182
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 11813.76305
+
+== Sete trajetórias sem conceder recursos de teste ==
+Sete trajetórias com ações reais e recursos iniciais: quatro abordagens da água e três planos musicais.
+
+253 casos do conjunto atual (71 da arquitetura, 43 vida, 28 HUD, 41 moinho, 11 interface do moinho, 42 comunidade, 17 interface nova). Mais 14 casos históricos originais, executados separadamente.
+Os controles de preservação comparam 97 arquivos anteriores no local e dois snapshots originais (entrada 0.6 e comando antigo de build).
+Sete trajetórias sem inserção de recursos. VM/DOM não mede layout; validação em navegador é evidência separada. Não comprova diversão ou cinquenta horas.

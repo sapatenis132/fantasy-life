@@ -1,31 +1,28 @@
 # Fantasy Life
 
-RPG de fantasia medieval textual, em português, com exploração, evolução do personagem, relações e escolhas com consequências. Calendário, necessidades, treino e deslocamento entre lugares se inspiram nas mecânicas de Course of Temptation, adaptadas ao nosso mundo de fantasia, sem seu cenário ou conteúdo adulto.
+RPG de fantasia medieval textual em português, com exploração, aprendizado, relações, calendário e escolhas com consequências. Interface simples no celular, com cena em destaque e quatro necessidades compactas. Course of Temptation orienta as mecânicas de vida e deslocamento, sem seu cenário ou conteúdo adulto; BitLife deixou de orientar o projeto.
 
 **[Jogar Fantasy Life](https://sapatenis132.github.io/fantasy-life/)**
 
-Versão **0.6.0 — O Moinho Afogado**, etapa 1.5. A primeira expedição opcional conecta objetivos, preparo, exploração, capacidades e retornos à vila. Investigue uma voz, recupere ferramentas ou reabra uma travessia. Você pode contornar, desativar ou enfrentar o guardião e escolher entre quatro destinos para o moinho. As escolhas mudam caminhos, trabalho, cuidados, recursos e aquilo que os moradores sabem.
+Versão **0.7.0 — Água e Vozes**, primeira fatia da etapa 1.6. A distribuição de água muda a produção e os caminhos da vila. Um espetáculo precisa conciliar repertório, pagamento e repouso: mudar o palco, fazer sessão curta ou negociar outro horário tem efeitos próprios. O evento ocorre mesmo sem o jogador; participar é opcional. Habilidades e relações oferecem maneiras de agir, sem missão principal obrigatória.
 
-Há doze lugares, equipamento de preparo, provisões, curativos e treino por blocos de duas horas. O confronto atual é uma resolução de encontro com risco de ferimentos; combate completo está planejado para depois da preparação narrativa. BitLife deixou de orientar o projeto.
-A cena mostra o lugar, as pessoas, o que fazer e as saídas próximas. No celular, quatro medidores discretos mantêm as necessidades à vista; toque em um deles para consultar cuidados do lugar. No celular, abra o painel pelo botão superior para consultar condições, personagem, mapa, pessoas, agenda e diário. Em telas largas, esse painel fica à esquerda. Arquivos contém exportação/importação. Saves ficam no navegador; exporte para transferir entre aparelhos. A [versão anterior](https://sapatenis132.github.io/fantasy-life/legado/) e sua chave de save foram preservadas.
+São 15 lugares jogáveis, quatro moradores novos, duas situações novas e três técnicas aprendidas antes de domínio. Mãos livres, Calço invisível e Ponte de conversa ligam formação a usos concretos. O Calço usa uma pequena reserva de Foco consultada em Habilidades. Combate tático, equipamento por slots e o catálogo inteiro de capacidades ainda estão no plano.
 
-## Mundo e trabalho atual
+O Moinho Afogado continua disponível com suas rotas e quatro finais preservados. Saves anteriores migram automaticamente, mantendo ações, inventário, aprendizado e compromissos. O navegador guarda o backup anterior à 0.7; [recuperação 0.6](https://sapatenis132.github.io/fantasy-life/legado-0-6/) usa cópia de trabalho própria. [0.5.2](https://sapatenis132.github.io/fantasy-life/legado-0-5/) e [laboratório anterior](https://sapatenis132.github.io/fantasy-life/legado/) continuam acessíveis. Exporte o personagem para transferir entre aparelhos.
 
-**Terastera** é o continente apresentado pelo autor: cinco países-reinos, diferentes climas e conflitos, com expansão aberta. A [base de mundo](mundo/TERASTERA.md) distingue fatos, rumores e questões ainda sem resposta. A [preparação narrativa](mundo/PREPARACAO_NARRATIVA.md) precede a próxima expansão de mecânicas. Ponteclara e o moinho permanecem preservados como protótipo. A expansão atual propõe a vila no Vale das Várzeas, sul fértil de Shasmoe; os reinos ainda não estão implementados na versão 0.6.0.
+## Mundo e direção
 
-A [expansão de povos e convivência](mundo/POVOS_CONVIVENCIA_E_DESIGN.md) desenvolve essa base em 54 fichas, 16 comunidades, oito personagens, 18 direções de herança e 12 situações. O [catálogo desenvolvido](mundo/POVOS_CATALOGO_DESENVOLVIDO.md) distingue fonte e adaptação de cada povo. É documentação de design para a próxima preparação, com auditoria própria; o jogo continua 0.6.0.
+Terastera tem cinco países apresentados pelo autor e expansão aberta. A [base autoral](mundo/TERASTERA.md) distingue fatos, rumores e questões reservadas. A [fundação do presente](mundo/FUNDACAO_ATUAL_INDICE.md) desenvolve magia, vida dos reinos, natureza e região inicial. Ponteclara foi situada como proposta de trabalho no Vale das Várzeas, sul fértil de Shasmoe. **O passado permanece adiado por pedido do autor.**
 
-A [fundação do presente 1.0](mundo/FUNDACAO_ATUAL_INDICE.md) desenvolve os blocos 3–6: magia e progressão, vida dos cinco reinos, natureza/aventura e Ponteclara. Inclui efeitos com limites, situações com alternativas e fontes de informação, novos moradores e caminhos planejados. **O passado fica adiado por pedido do autor.** É documentação de design, sem alteração do jogo publicado.
+A [expansão dos povos](mundo/POVOS_CONVIVENCIA_E_DESIGN.md) tem 54 fichas e demografia de trabalho. A criação ainda oferece os três povos originais; os novos moradores ampliam presença de povos no recorte sem implementar todas as opções ou alterar o censo raro. Lore, números e duração realista nunca devem substituir escolhas, fantasia e diversão.
 
 ## Desenvolver
 
-Leia `DOCUMENTO_MESTRE.md`, `PLANO_DE_CONTINUIDADE.md` e `etapa_1_5/README.md`. O kernel 1.3 foi estendido sem reiniciar a arquitetura. `base_original/` e os registros anteriores continuam preservados.
-
 ```sh
-node etapa_1_5/verificar.mjs
+node etapa_1_6/verificar.mjs
 node scripts/preparar-pages.mjs
 ```
 
-194 casos do conjunto atual, além de 71 de compatibilidade 0.5.2 e 14 históricos. Inclui 100 expedições completas, comparação de preparo em 200 confrontos e quatro trajetórias sem recursos inseridos. Isso não comprova 50 horas de variedade nem substitui teste Android físico. Veja `etapa_1_5/docs/DESIGN_E_IMPLEMENTACAO.md`.
+Leia [etapa 1.6](etapa_1_6/README.md), `DOCUMENTO_MESTRE.md` e `PLANO_DE_CONTINUIDADE.md`. São 253 casos atuais e 14 históricos separados; sete trajetórias reprodutíveis sem inserir recursos. VM/DOM não mede layout, diversão ou cinquenta horas. Evidência de navegador e limites ficam em `etapa_1_6/docs/VALIDACAO_INTERFACE.md`.
 
-Saves 0.5 são migrados automaticamente, inclusive em decisões e ações em andamento. Uma cópia anterior fica em chave independente, acessível em Arquivos → cópia 0.5.2. Nenhum reinício é necessário; exporte o personagem para transferir entre aparelhos.
+Código e HTML das etapas anteriores continuam congelados para validar migração. O comando de publicação agora gera a 0.7.0; não executar builds antigos como gate atual, pois eles regeneram entradas históricas. Repositório específico: `sapatenis132/fantasy-life`.

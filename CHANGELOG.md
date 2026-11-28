@@ -1,5 +1,15 @@
 # Histórico de desenvolvimento
 
+## 0.7.0 — 28/11/2026 — Água e Vozes / primeira fatia 1.6
+
+- Implementadas S03 (água) e S10 (música/repouso): reparo, magia, acordos e desvio mudam produção, caminho, horário e pagamento.
+- Três lugares e quatro moradores novos com agendas e informação por fonte; 15 lugares no total. Maíra, poço e quatro finais do moinho preservados.
+- Mãos livres e Calço abrem uso antes de domínio; Ponte de conversa depende de ouvir interesses e permissões. Foco em consulta, sem quinta barra de necessidades.
+- Apresentação autônoma e participação opcional; apoio paga uma vez. Racionamento pode ser revisto sem contrato ou culpa automáticos.
+- Catálogo 3, vida revisão 3, migração validada e backup antes de escrever. Recuperação 0.6 tem chave de trabalho própria, sem alterar o backup original.
+- 253 casos atuais, 14 históricos e sete trajetórias com recursos iniciais. Inspeção de layout/publicação documentada separadamente.
+- Passado reservado; base, lendas, dados dos povos e demografia rara intactos. Combate tático segue para S07.
+
 ## Fundação do presente 1.0 — 28/11/2026 — blocos 3–6
 
 - Desenvolvidos magia/progressão, vida atual dos cinco reinos, natureza/aventura e Ponteclara, com Pathfinder 2e como referência de trabalho e adaptação própria.

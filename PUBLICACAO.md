@@ -21,7 +21,7 @@ Primeira publicação concluída em 26/11/2026: [execução do GitHub Pages](htt
 ## Atualizar
 
 ```sh
-node etapa_1_5/verificar.mjs
+node etapa_1_6/verificar.mjs
 node scripts/preparar-pages.mjs
 ```
 
@@ -66,3 +66,9 @@ Etapa 1.5 em `etapa_1_5/`; entrada principal gerada pelo mesmo comando `node scr
 Catálogo 2: migração automática da chave principal, backup antes de gravar em `fantasy-life-vida-1.4-antes-0.6`, cópia 0.5.2 em `/legado-0-5/` usando apenas esse backup. Não criar novo personagem para receber o capítulo. O legado 0.4.1 permanece independente. Evidência local e limites em `etapa_1_5/docs/VALIDACAO_INTERFACE.md`. A confirmação pública é registrada após observar o deployment.
 
 Publicação 0.6.0 confirmada: commit `698348550a927f461645da3690f6c921f20b5d6a`, [Pages concluído com sucesso](https://github.com/sapatenis132/fantasy-life/actions/runs/45926622755), duração observada de 29 s. A entrada principal exibiu 0.6.0 em Arquivos; a revisão pública isolada confirmou criação → rumores → ferramentas → reload → objetivo acompanhado. A cópia `/legado-0-5/` abriu a 0.5.2. Nenhum personagem foi criado ou alterado na chave principal durante essa conferência.
+
+## Água e Vozes 0.7.0
+
+Primeira fatia da etapa 1.6. Gerar pelo comando canônico e verificar `node etapa_1_6/verificar.mjs`: 253 casos atuais e 14 históricos, sete trajetórias com recursos iniciais normais. Há revisão isolada em `/revisao-0-7/`, sem personagem de teste na chave principal. Recuperação 0.6 em `/legado-0-6/` usa chave de trabalho independente e lê o backup original sem alterá-lo.
+
+A confirmação do Pages e a inspeção de navegador serão registradas depois de observadas. O script opcional de Chromium local não pôde iniciar por binário ausente; tentativa de download recebeu 403. Isso não é evidência de layout aprovado. Código, migração e VM passaram nos testes; revisão remota é uma verificação separada.

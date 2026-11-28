@@ -1,0 +1,106 @@
+{
+  "version": "0.7.0",
+  "seed": 42,
+  "resourcesInserted": false,
+  "water": [
+    {
+      "method": "reparar",
+      "ending": "reparo",
+      "day": 675,
+      "money": 22,
+      "skills": {
+        "oficio": 51
+      },
+      "focus": 2,
+      "items": {
+        "grimorio": 1,
+        "kit_ferramentas": 1
+      },
+      "npcsWhoKnow": [
+        "sabela"
+      ]
+    },
+    {
+      "method": "calco",
+      "ending": "reparo",
+      "day": 655,
+      "money": 22,
+      "skills": {
+        "exploracao": 35,
+        "arcanismo": 12
+      },
+      "focus": 1,
+      "items": {
+        "grimorio": 1,
+        "corda": 1,
+        "racao": 1
+      },
+      "npcsWhoKnow": [
+        "sabela"
+      ]
+    },
+    {
+      "method": "turnos",
+      "ending": "turnos",
+      "day": 600,
+      "money": 22,
+      "skills": {
+        "oficio": 35
+      },
+      "focus": 2,
+      "items": {
+        "grimorio": 1,
+        "kit_ferramentas": 1
+      },
+      "npcsWhoKnow": [
+        "sabela"
+      ]
+    },
+    {
+      "method": "desviar",
+      "ending": "desvio",
+      "day": 640,
+      "money": 22,
+      "skills": {
+        "oficio": 35
+      },
+      "focus": 2,
+      "items": {
+        "grimorio": 1,
+        "kit_ferramentas": 1
+      },
+      "npcsWhoKnow": [
+        "sabela"
+      ]
+    }
+  ],
+  "music": [
+    {
+      "plan": "praca",
+      "day": 2540,
+      "money": 24,
+      "payment": 6,
+      "stage": "playing",
+      "at": 2520,
+      "end": 2580
+    },
+    {
+      "plan": "curta",
+      "day": 2540,
+      "money": 21,
+      "payment": 3,
+      "stage": "playing",
+      "at": 2520,
+      "end": 2550
+    },
+    {
+      "plan": "acordo",
+      "day": 2600,
+      "money": 21,
+      "payment": 6,
+      "stage": "playing",
+      "at": 2580,
+      "end": 2640
+    }
+  ]
+}

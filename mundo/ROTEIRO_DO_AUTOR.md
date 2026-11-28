@@ -74,7 +74,7 @@ Ponteclara, seus moradores e o moinho ficam preservados como protótipo. A expan
 
 ## Ponto de partida sugerido
 
-Os blocos 1–2 têm base e expansão; os blocos 3–6 receberam a fundação do presente 1.0. A próxima etapa concreta é implementar uma fatia de Ponteclara com migração e validação, começando por água e palco. O passado não será retomado sem nova direção do autor. A ordem permanece flexível para ideias que ele queira trazer.
+Os blocos 1–2 têm base e expansão; os blocos 3–6 receberam a fundação do presente 1.0. Água e palco já foram implementados na 0.7.0; a próxima fatia é S07 (horta/javali), com risco, equipamento e retirada. O passado não será retomado sem nova direção do autor. A ordem permanece flexível para ideias que ele queira trazer.
 
 Um formato opcional para qualquer tema:
 

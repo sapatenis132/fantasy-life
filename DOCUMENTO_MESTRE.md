@@ -1,6 +1,6 @@
 # Fantasy Life — documento mestre de design
 
-Versão jogável 0.6.0 · Diretrizes narrativas atualizadas em 28/11/2026. Nome de trabalho. Estado e decisões atuais prevalecem sobre GDDs históricos.
+Versão jogável 0.7.0 · Atualizado em 28/11/2026. Nome de trabalho. Estado e decisões atuais prevalecem sobre GDDs históricos.
 
 ## Identidade e prioridades
 
@@ -24,7 +24,7 @@ O tom acompanha as escolhas e a trajetória do jogador: o mundo deve comportar e
 
 O cenário passa a ter como base **Terastera**, o grande continente apresentado pelo autor, com regiões frias, desérticas e tropicais. Os cinco países-reinos fornecidos são Shasmoe, Lorick, InverséeMonte, Utopía de Ralph e RegalisFundios; outros podem ser desenvolvidos depois. Ler `mundo/TERASTERA.md` para os fatos estabelecidos, rumores e questões abertas, `mundo/ROTEIRO_DO_AUTOR.md` para os blocos que o autor pode apresentar, e `mundo/PREPARACAO_NARRATIVA.md` para o trabalho de expansão. O autor fornece os pilares; o assistente desenvolve os detalhes depois. Priorizar tom, vidas possíveis, povos e magia antes de aprofundar lendas.
 
-**Estado atual: primeira expansão de design dos blocos 3–6 desenvolvida.** Ler `mundo/FUNDACAO_ATUAL_INDICE.md` e seus quatro documentos: capacidades, vida presente dos reinos, natureza/aventura e região inicial. Ponteclara foi localizada, como proposta desta expansão, no Vale das Várzeas, sul fértil de Shasmoe. O autor pediu explicitamente para não mexer no passado ainda: bloco 7 adiado, sem novas causas, cronologia ou lendas. A 1.6 pode agora partir desse recorte, com migração e implementação gradual. Código, build e saves permanecem 0.6.0; os reinos e sistemas novos ainda não estão implementados. Calendário e idades do protótipo não fixam história do mundo.
+**Estado atual: design dos blocos 3–6 preparado e primeira fatia implementada na 0.7.0.** Ler `mundo/FUNDACAO_ATUAL_INDICE.md` e `etapa_1_6/README.md`. Ponteclara foi localizada como proposta no Vale das Várzeas, sul fértil de Shasmoe. S03 (água) e S10 (música/repouso) já têm escolhas e consequências executáveis; a preparação restante continua em design. O autor pediu explicitamente para não mexer no passado: bloco 7 adiado, sem causas, cronologia ou lendas novas. Calendário e idades do protótipo não fixam história do mundo. A versão 0.6.0 permanece congelada para migração e recuperação.
 
 Fatos fornecidos pelo autor prevalecem sobre propostas do assistente. Rumores sobre demônios em RegalisFundios não confirmam sua presença. A versão lendária da Guerra dos 3 foi definida em 27/11/2026: Sol, Lua e Rei lutaram; a Tempestade venceu. A verdade histórica, as identidades e as causas dos demais mistérios permanecem abertas. Ler `mundo/LENDAS_E_MEMORIAS.md`. Documentar uma possibilidade não a torna cânone, nem autoriza expor informação secreta ao personagem.
 
@@ -48,7 +48,17 @@ O autor delegou desenvolver as demais etapas levando Pathfinder em conta e reser
 
 Os cinco reinos receberam cotidiano, oportunidades e grupos presentes; Lorick e RegalisFundios são desenvolvidos pelo exterior sem revelar seus interiores. Há seis ambientes e 18 famílias de encontro, incluindo perigos e descobertas. Ponteclara tem seis lugares novos planejados sobre os 12 publicados, cinco novas fichas de moradores sobre as cinco existentes (Iria/Nilo exclusivos) e dez situações novas sobre poço e moinho. Nenhum caminho de progresso depende de entregar o núcleo único.
 
-Dados e relações: `mundo/FUNDACAO_ATUAL_1_0.json`. Verificar com `node mundo/scripts/verificar_fundacao.mjs --self-test --write-report`: 71 condições documentais, 99 arquivos anteriores idênticos e seis controles negativos. Essa evidência não executa sistemas novos nem comprova cinquenta horas. Próxima fatia: S03 (água) e S10 (palco), depois S07 (horta/confronto opcional), com migração e testes próprios.
+Dados e relações: `mundo/FUNDACAO_ATUAL_1_0.json`. Verificar com `node mundo/scripts/verificar_fundacao.mjs --self-test --write-report`: 71 condições documentais, 99 arquivos anteriores idênticos e seis controles negativos. Essa evidência não executa sistemas novos nem comprova cinquenta horas. S03 (água) e S10 (palco) foram implementadas na 0.7.0, com migração e testes próprios; S07 (horta/confronto opcional) é a próxima fatia.
+
+## Implementado agora — 0.7.0, Água e Vozes
+
+Primeira fatia da 1.6 sobre o kernel existente, catálogo 3 e vida revisão 3. São 15 lugares (12 preservados e três novos: horta, canais e cuidados), quatro moradores com agendas (Sabela, Vessa, Tule, Nara), duas situações abertas e três técnicas. A criação mantém três povos; novas identidades de NPC incluem kobold, leshy e halfling. Não se altera demografia rara ou se implementa o catálogo de 54 raças por completo.
+
+A água admite reparo com apoio e kit, reparo mágico com Calço, turnos consentidos ou desvio. Produção, renda posterior e caminho oficina–canais mudam; passarela é um projeto de retorno. A apresentação combina praça às 18h, sessão curta no pátio às 18h ou repertório completo às 19h, depois do repouso. O evento acontece sem exigir presença do jogador. Apoio tem trabalho, janela e pagamento único; relatos transmitem somente a decisão contada.
+
+Mãos livres e Calço oferecem primeiro uso antes de domínio 60; Ponte de conversa nasce de ouvir interesses. Foco tem capacidade 2 nesta fatia e recuperação explícita de dez minutos em lugar seguro, sem cura, renda ou XP. Aparece só na consulta e nas opções pertinentes. Até três atividades ficam em destaque, com restantes recolhidas; cena, diário separado e quatro necessidades persistentes são mantidos.
+
+Migração valida o catálogo anterior antes de converter. Mantém RNG, tempo, posses, escolhas e ações pagas interrompidas; nenhum kit retroativo. Backup antes da 0.7 e cópia 0.6 em chave própria. A bateria tem 253 casos atuais, 14 históricos e sete trajetórias; não demonstra cinquenta horas ou Android físico. Próxima fatia: S07 (horta/javali), decisões táticas, equipamento e retirada. Passado continua reservado.
 
 ## Direção atual: viver um RPG pelo diário
 
@@ -81,7 +91,7 @@ NPCs têm identidades estáveis, conhecimento individual e relações direcionai
 - O kernel suporta perfis temporais. O legado permanece em dias; Ponteclara opera em minutos. O botão anual e as rotinas passivas antigas não definem a direção atual.
 - Rotinas repetidas e períodos longos precisarão de automação opcional e resumos. Não expandir o jogo como uma lista infinita de tarefas de manutenção.
 
-## Estado implementado — 0.6.0
+## Fundação implementada e preservada — 0.6.0
 
 A arquitetura 1.3 foi preservada e estendida. A fatia 1.4 entrega criação de jovem adulto, identidade reutilizável, oito lugares em Ponteclara, calendário, três moradores com agendas, necessidades com recuperação, relações direcionais e amizade, cinco habilidades com técnicas aos 60 pontos, três traços, talentos por habilidade, três povos, dois dons despertos e um potencial latente que pode despertar.
 

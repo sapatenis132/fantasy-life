@@ -24,6 +24,6 @@ Cada situação tem motivo de envolvimento, informação com fonte, alternativas
 
 ## Integração antes de ampliar o catálogo
 
-O protótipo 0.6.0 continua intacto: código, HTML publicado, calendário técnico, identidades, caminhos, flags e quatro finais do moinho. Documentação não equivale a conteúdo jogável. Auditar com `node mundo/scripts/verificar_fundacao.mjs --self-test --write-report` e `node mundo/scripts/verificar_povos.mjs`. A auditoria valida integridade e referências; não comprova diversão ou cinquenta horas.
+A base 0.6.0 continua congelada e arquivada: código, HTML publicado, calendário técnico, identidades, caminhos, flags e quatro finais do moinho. Documentação não equivale a conteúdo jogável. Auditar com `node mundo/scripts/verificar_fundacao.mjs --self-test --write-report` e `node mundo/scripts/verificar_povos.mjs`. A auditoria valida integridade e referências; não comprova diversão ou cinquenta horas.
 
-Próxima fatia da 1.6: migrador de catálogo; S03 (água) e S10 (palco), uma técnica material, uma mágica e um uso social. Depois, S07 (horta) testa confronto e retirada. Implementar, testar e observar essa fatia antes de adicionar todos os menus, moradores e habilidades. O bloco do passado permanece reservado ao autor.
+A primeira fatia da 1.6 está implementada na **0.7.0 — Água e Vozes**: S03 e S10, três técnicas, três lugares e quatro moradores novos. O jogo mantém o conteúdo e os finais do moinho por migração validada. Gate atual: `node etapa_1_6/verificar.mjs`; auditorias da fundação 1.0 acima são registros históricos da preparação na 0.6. Próximo recorte: S07, horta e javali, com confronto opcional, equipamento e retirada. O bloco do passado continua reservado ao autor.

@@ -2,6 +2,10 @@
 
 28/11/2026. O autor delegou o desenvolvimento das outras etapas do roteiro levando Pathfinder em conta e, em seguida, pediu para **não mexer no passado do mundo ainda**. Esta entrega desenvolve os **blocos 3 a 6**. O bloco 7 fica adiado. Tudo que foi acrescentado é expansão de trabalho do assistente sobre a base do autor; não é atribuído a ele como declaração anterior.
 
+## Continuidade implementada — 0.7.0
+
+S03 (água) e S10 (palco/repouso) foram implementadas na primeira fatia da 1.6. Ler `../etapa_1_6/README.md`. São 15 lugares jogáveis, quatro moradores novos e três técnicas; o restante deste catálogo continua em design. A 0.6 foi congelada e arquivada para migração. A auditoria 1.0 abaixo é evidência histórica; o gate atual é `node etapa_1_6/verificar.mjs`, que confere os originais e seus snapshots. O passado permanece adiado.
+
 ## Ler por assunto
 
 | Bloco | Documento | Resultado de design |
@@ -51,10 +55,10 @@ git diff --check
 
 A auditoria da fundação verifica 71 condições documentais, integridade de 99 arquivos e seis controles negativos: efeito duplicado, abordagem removida, pessoa rara inventada, lugar desconectado, lenda modificada e build alterado. Nenhum controle escreve corrupção nos arquivos reais. Resultado em `evidencias/FUNDACAO_AUDITORIA_1_0.json`. Conexão topológica não abre um caminho condicionado no jogo.
 
-**Limites:** não testa diversão, cinquenta horas, combate, aprendizado ou novas relações em execução. Os 194 casos do protótipo continuam sendo evidência anterior, sem reapresentá-los como testes de sistemas que ainda não existem. Código, build e saves ficam na 0.6.0.
+**Limites da auditoria 1.0:** não testa diversão, cinquenta horas, combate, aprendizado ou novas relações em execução. Naquela entrega, o código permaneceu 0.6.0 e os 194 casos eram evidência anterior. A continuação 0.7.0 agora tem implementação e bateria próprias, descritas no início deste índice.
 
 ## Próximo trabalho concreto
 
-A preparação dos blocos 3–6 tem uma primeira versão desenvolvida. Próxima implementação: migração explícita de catálogo, depois **S03 (água) e S10 (palco)** com uma técnica material, uma mágica e um uso social, mantendo interface contida. Na sequência, **S07 (horta)** testa confronto opcional e retirada. O desenho de combate e custos precisa ser validado numa fatia pequena antes de implementar todo o catálogo.
+S03 e S10 estão implementadas na 0.7.0, com migração e testes. Próxima fatia: **S07 (horta/javali)**, confronto opcional, equipamento e retirada; depois ampliar reatividade dos vínculos e retornos. O restante das capacidades segue em design, sem lançar todos os sistemas na primeira tela.
 
-O calendário de 614 e parâmetros etários do protótipo permanecem parâmetros técnicos; não serão usados para criar cronologia do mundo. O bloco do passado só será retomado quando o autor quiser.
+O calendário de 614 e parâmetros etários continuam técnicos, sem criar cronologia. O bloco do passado só será retomado quando o autor quiser.
