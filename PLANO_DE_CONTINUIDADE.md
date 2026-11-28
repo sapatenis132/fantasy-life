@@ -21,6 +21,10 @@ O autor define a base e o assistente desenvolve os detalhes a partir dela. Segui
 5. Passado, lendas e segredos conforme relevância e interesse do autor, preservando a incerteza da Guerra dos 3. Sua resolução não condiciona o trabalho anterior.
 6. Retomar a implementação da 1.6 a partir das necessidades narrativas e escolhas da região preparada.
 
+A expansão 1.0 do bloco 2 foi desenvolvida a pedido do autor: ler `mundo/POVOS_CONVIVENCIA_E_DESIGN.md` e consultar `mundo/POVOS_CATALOGO_DESENVOLVIDO.md`. Dados: `mundo/POVOS_EXPANSAO.json`; auditoria: `node mundo/scripts/verificar_povos.mjs`. São 54 fichas, 18 direções de herança, 16 comunidades, oito personagens e 12 situações. A proposta de censo inicial de Terastera tem 293 NPCs raros, com 16 ancestralidades em até dez, além do jogador. Quantidades específicas e escopo são decisões da expansão de trabalho, não limites mágicos ou conhecimento público.
+
+Antes da implementação, conciliar essas direções com a base de magia e a região inicial. Não tratar os 293 indivíduos como fichas narrativas já completas nem inventar uma solução para os mistérios reservados. A expansão é documentação de design; nenhum povo novo foi acrescentado à criação.
+
 O código e os saves da 0.6.0 continuam preservados. Preparação registrada não significa reinos implementados. A localização de Ponteclara, as causas dos mistérios e respostas secretas ainda estão em aberto. O calendário de 614 e demais parâmetros do protótipo precisam de conciliação, sem alterar saves durante o planejamento.
 
 ## Entregue nesta fatia

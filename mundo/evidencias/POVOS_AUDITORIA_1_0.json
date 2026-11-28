@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-28",
+  "result": "aprovado",
+  "scope": "auditoria estrutural e de consistência da expansão documental",
+  "profiles": 54,
+  "rarityCounts": {
+    "comum": 8,
+    "incomum": 23,
+    "rara": 23
+  },
+  "individualAncestrySources": 54,
+  "heritageSources": 18,
+  "communities": 16,
+  "communityResidents": 1301,
+  "anchorCharacters": 8,
+  "rareAncestriesWithinTen": 16,
+  "rareNPCsAtStart": 293,
+  "playerExcluded": true,
+  "rarePopulationScope": "Terastera inteira como hipótese de trabalho desta expansão",
+  "uniqueCatalogEntries": true,
+  "communityCompositionsMatch": true,
+  "rareResidentsAndAnchorsWithinProposedCounts": true,
+  "prototypeVersion": "0.6.0",
+  "prototypeSHA256": "25002a180c61a29eff3d57c26d61eefee82df81e19d6f00cfc9f039329cf799e",
+  "newPovosImplemented": false,
+  "limits": [
+    "Contagens são propostas de design, não censo confirmado pelo autor.",
+    "Âncoras não são fichas de toda a população rara.",
+    "Auditoria documental não testa o comportamento do jogo, diversão, equilíbrio ou 50h de variedade."
+  ]
+}

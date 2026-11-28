@@ -13,6 +13,8 @@ A cena mostra o lugar, as pessoas, o que fazer e as saídas próximas. No celula
 
 **Terastera** é o continente apresentado pelo autor: cinco países-reinos, diferentes climas e conflitos, com expansão aberta. A [base de mundo](mundo/TERASTERA.md) distingue fatos, rumores e questões ainda sem resposta. A [preparação narrativa](mundo/PREPARACAO_NARRATIVA.md) precede a próxima expansão de mecânicas. Ponteclara e o moinho permanecem preservados como protótipo; sua localização e integração nesse mundo ainda serão definidas. Os reinos não estão implementados na versão 0.6.0.
 
+A [expansão de povos e convivência](mundo/POVOS_CONVIVENCIA_E_DESIGN.md) desenvolve essa base em 54 fichas, 16 comunidades, oito personagens, 18 direções de herança e 12 situações. O [catálogo desenvolvido](mundo/POVOS_CATALOGO_DESENVOLVIDO.md) distingue fonte e adaptação de cada povo. É documentação de design para a próxima preparação, com auditoria própria; o jogo continua 0.6.0.
+
 ## Desenvolver
 
 Leia `DOCUMENTO_MESTRE.md`, `PLANO_DE_CONTINUIDADE.md` e `etapa_1_5/README.md`. O kernel 1.3 foi estendido sem reiniciar a arquitetura. `base_original/` e os registros anteriores continuam preservados.

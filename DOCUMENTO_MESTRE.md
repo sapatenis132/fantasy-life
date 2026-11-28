@@ -34,6 +34,14 @@ O autor definiu usar as raças de Pathfinder, das comuns às raras, como base pa
 
 Essa decisão orienta o catálogo a adaptar. Em 28/11/2026, o autor definiu a escala populacional: muitas raças raras têm até dez indivíduos da própria raça, além do jogador; algumas incomuns possuem pequenos povoados. Não universalizar o limite de dez nem atribuir números a cada raça sem desenvolvimento. Quantidades específicas, distribuição geográfica, história, culturas, heranças, características e regras jogáveis ainda serão desenvolvidas. Raridade da fonte não fixa porcentagem de encontros nem disponibilidade na criação. A versão 0.6.0 continua com os três povos originais do protótipo; não houve implementação das novas opções. O próximo bloco sugerido ao autor é magia, habilidades, talentos e dons.
 
+### Expansão dos povos 1.0 — 28/11/2026
+
+O autor delegou o restante do desenvolvimento dos povos, levando Pathfinder em conta. A expansão de design está em `mundo/POVOS_CONVIVENCIA_E_DESIGN.md`, com 54 fichas em `mundo/POVOS_CATALOGO_DESENVOLVIDO.md` e dados em `mundo/POVOS_EXPANSAO.json`. Inclui 18 direções de herança, 16 comunidades mistas, oito personagens de referência, idiomas/contextos de comunicação e 12 situações abertas.
+
+A proposta inicial de população adota Terastera inteira como escopo e exclui o jogador: 293 NPCs de ancestralidades raras, com 16 das 23 ancestralidades em até dez por povo. São números da expansão criada pelo assistente, não uma afirmação anterior do autor ou máximos permanentes. O censo não é público, e apenas oito indivíduos têm fichas de âncora. O registro futuro deve preservar identidades; revelar uma pessoa não gera uma nova cópia.
+
+A integração respeita o fechamento de Lorick e as questões não resolvidas do cenário. Corpos e afinidades mudam maneiras de agir; formação, cultura, personalidade e conhecimento continuam distintos. A auditoria documental está em `mundo/evidencias/POVOS_AUDITORIA_1_0.json`; ela não testa nem implementa comportamentos no jogo. O protótipo segue 0.6.0.
+
 ## Direção atual: viver um RPG pelo diário
 
 Criar um personagem → escolher um objetivo → explorar lugares e conhecer pessoas → agir com os recursos e capacidades disponíveis → lidar com resultados → acompanhar a evolução pelo diário. Ações, deslocamentos, descanso e treino movem um calendário. O tempo não passa durante leitura ou navegação.

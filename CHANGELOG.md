@@ -1,5 +1,13 @@
 # Histórico de desenvolvimento
 
+## Expansão dos povos e convivência 1.0 — 28/11/2026
+
+- Desenvolvidas 54 fichas com referência individual de Pathfinder e adaptação a Terastera.
+- Elaboradas 18 direções de herança, 16 comunidades mistas, oito personagens e 12 situações abertas.
+- Proposto censo inicial de 293 NPCs raros para Terastera inteira, excluindo o jogador; 16 das 23 ancestralidades raras ficam em até dez. Números distinguem expansão de trabalho e base do autor.
+- Catálogo documental gerado a partir de dados, com auditoria de fontes, populações, comunidades e identidades.
+- Mistérios reservados, código, build e saves da 0.6.0 preservados; nenhuma raça nova implementada no jogo.
+
 ## Escala populacional dos povos — 28/11/2026
 
 - Registrada a base do autor: muitas raças raras têm até dez indivíduos por raça além do jogador; algumas incomuns formam pequenos povoados.

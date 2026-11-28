@@ -1,0 +1,1607 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "createdOn": "2026-11-28",
+    "status": "expansao_de_design_desenvolvida_a_pedido_do_autor",
+    "implementedInGame": false,
+    "scope": "bloco_2_povos_e_convivencia",
+    "referenceEdition": "Pathfinder Second Edition",
+    "editionNote": "Mantida a referência de trabalho já usada; o autor não explicitou uma edição.",
+    "population": {
+      "scope": "Terastera inteira como hipótese de trabalho desta expansão",
+      "time": "início da campanha",
+      "playerCounted": false,
+      "countsAre": "proposta inicial de bastidores; não são máximos biológicos ou conhecimento público",
+      "changes": "nascimentos, mortes, transformações e chegadas alteram o registro por acontecimentos explícitos"
+    },
+    "protectedCanon": [
+      "Cinco reinos e suas bases fornecidas pelo autor.",
+      "Lorick permanece fechado: esta expansão não permite entrada por ancestralidade.",
+      "A Guerra dos 3 mantém a versão lendária, sem verdade secreta resolvida.",
+      "Os boatos de RegalisFundios permanecem boatos.",
+      "Muitas raras têm até dez indivíduos por raça, além do jogador.",
+      "Algumas incomuns possuem pequenos povoados.",
+      "Tom por escolhas em interação com o contexto, sem exclusividade por reino.",
+      "Aventura como foco com liberdade de outras vidas e ritmo de aprendizado voltado à diversão."
+    ]
+  },
+  "profiles": [
+    {
+      "id": "human",
+      "name": "Human",
+      "label": "Humanos",
+      "rarityInSource": "comum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=64",
+      "pathfinderBasis": "Povo de corpos diversos, adaptabilidade e ampla variedade de aptidões.",
+      "terasteraLife": "Em Shasmoe, as Rodas de Estação unem famílias que alternam residência entre ofícios urbanos e terras de cultivo. Outras redes humanas vivem de caravanas, arquivos e vizinhanças mistas. Proprietários, trabalhadores, libertistas e pessoas escravizadas têm interesses diferentes; nenhum deles representa toda a humanidade.",
+      "possibilities": [
+        "Formação de origem abre contatos e práticas diferentes, escolhidos pelo jogador.",
+        "Versatilidade permite combinar profissões e aprendizados sem uma classe racial obrigatória."
+      ],
+      "careOrLimit": "A versatilidade oferece rotas de formação, sem conceder domínio imediato de qualquer prática.",
+      "storySeed": "Uma família amiga precisa mudar de terras. Ajudar na colheita, negociar moradia ou acompanhar a viagem cria relações e compromissos diferentes.",
+      "connections": [
+        "Shasmoe",
+        "InverséeMonte",
+        "Utopía de Ralph",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "dwarf",
+      "name": "Dwarf",
+      "label": "Anões",
+      "rarityInSource": "comum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=59",
+      "pathfinderBasis": "Povo compacto e longevo, visão no escuro e tradição de artesanato.",
+      "terasteraLife": "As Casas da Obra de InverséeMonte reúnem parentes e aprendizes adotados em torno de um trabalho transmitido: pontes, vidro, instrumentos ou fornos. Depois da queda política, algumas casas negociam proteção; outras sustentam oficinas coletivas. Um anão criado fora dessas casas pode sentir curiosidade, indiferença ou distância dessas tradições.",
+      "possibilities": [
+        "Visão no escuro facilita examinar ruínas e galerias sem iluminar o próprio grupo.",
+        "Uma origem de oficina pode abrir leitura de marcas, contratos e alianças de trabalho."
+      ],
+      "careOrLimit": "A história da casa precisa ser aprendida; anatomia e sobrenome não revelam projetos ou passagens secretas.",
+      "storySeed": "Uma casa exige recuperar seu sino de trabalho, vendido para alimentar moradores. Devolvê-lo, negociar outro ou contestar a exigência muda a sucessão da oficina.",
+      "connections": [
+        "InverséeMonte",
+        "Shasmoe",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "elf",
+      "name": "Elf",
+      "label": "Elfos",
+      "rarityInSource": "comum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=60",
+      "pathfinderBasis": "Povo longevo de sentidos atentos à penumbra e adaptações ao ambiente.",
+      "terasteraLife": "Os Jardins de Nome são arquivos vivos de famílias e amizades, mantidos por elfos de muitas ocupações. Parte da diáspora conserva nomes de pessoas que ficaram em Lorick antes do fechamento. O valor de uma memória é discutido: alguns querem protegê-la, outros corrigir versões idealizadas ou começar uma vida sem deveres herdados.",
+      "possibilities": [
+        "Sentidos de penumbra e observação ajudam em caminhos crepusculares.",
+        "A origem pode trazer um ofício antigo ou um vínculo histórico concreto, com conhecimento delimitado."
+      ],
+      "careOrLimit": "Longevidade não informa acontecimentos que o indivíduo não presenciou e não torna seu treino mais lento que o dos demais.",
+      "storySeed": "Uma antiga carta põe em dúvida a história celebrada por uma família. Preservar a versão, buscar outra fonte ou conversar em particular afeta vínculos atuais.",
+      "connections": [
+        "Lorick: vínculos anteriores ao fechamento",
+        "Shasmoe",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "gnome",
+      "name": "Gnome",
+      "label": "Gnomos",
+      "rarityInSource": "comum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=61",
+      "pathfinderBasis": "Povo pequeno de origem feérica, cores vivas e afinidade com experiências novas.",
+      "terasteraLife": "As Companhias da Primeira Vez organizam trocas de ofícios, pequenos teatros e experiências em mercados. Há gnomos que viajam e outros que investigam a mesma horta durante décadas. A curiosidade pode ser paciente, metódica ou expansiva; ela não exige uma personalidade cômica.",
+      "possibilities": [
+        "Sensibilidade feérica permite notar detalhes e perturbações em lugares encantados.",
+        "Uma prática escolhida pode desenvolver ilusão, fabricação delicada ou uma especialidade incomum."
+      ],
+      "careOrLimit": "O Desbotamento é um tema excepcional a adaptar; uma vida estável não recebe uma penalidade diária nem uma obrigação de novidades.",
+      "storySeed": "Uma inventora quer exibir uma obra que ainda falha. Ajudar nos testes, substituir a apresentação ou revelar os riscos preserva coisas diferentes: orgulho, segurança e confiança.",
+      "connections": [
+        "InverséeMonte",
+        "Utopía de Ralph",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "goblin",
+      "name": "Goblin",
+      "label": "Goblins",
+      "rarityInSource": "comum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=62",
+      "pathfinderBasis": "Povo pequeno de sentidos noturnos, corpo ágil e grande variedade de hábitos.",
+      "terasteraLife": "Os Quintais de Faísca misturam reparos, cozinha de rua, histórias e objetos reaproveitados. Alguns existem em cidades humanas, outros junto de estradas. Uma tradição local prefere histórias encenadas; escolas goblins de escrita surgem ao lado dela. Há proprietários, curandeiros, guardas e gente que não suporta improvisação.",
+      "possibilities": [
+        "Tamanho e visão no escuro abrem caminhos por estruturas apertadas.",
+        "Heranças e treino podem especializar resistência, mobilidade ou uso de ferramentas."
+      ],
+      "careOrLimit": "Acesso a frestas depende da passagem e da carga; ser pequeno não dá conhecimento de mecanismos.",
+      "storySeed": "Um livro de receitas escrito por uma jovem cozinheira recém-formada é tratado como ruptura de tradição. Apoiar a escola, propor apresentações públicas ou preservar receitas em família muda sua circulação.",
+      "connections": [
+        "Shasmoe",
+        "InverséeMonte",
+        "Utopía de Ralph",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "halfling",
+      "name": "Halfling",
+      "label": "Halflings",
+      "rarityInSource": "comum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=63",
+      "pathfinderBasis": "Povo pequeno e resistente, associado a percepção e sorte em situações difíceis.",
+      "terasteraLife": "As Redes de Soleira trocam quartos, ferramentas e notícias entre famílias e amigos de vários povos. Halflings administram pousadas, terras, oficinas e companhias de exploração. Algumas redes são acolhedoras; outras protegem um círculo estreito. A sorte de Ralph pertence ao personagem e não define o destino de todos os halflings.",
+      "possibilities": [
+        "Pequeno porte e atenção a detalhes favorecem travessias e aproximações discretas.",
+        "A afinidade com a sorte pode abrir uma recuperação limitada, com efeito legível e posterior equilíbrio."
+      ],
+      "careOrLimit": "Sorte não garante vitória, impunidade ou conhecimento de uma decisão escondida.",
+      "storySeed": "Um anfitrião pede que você ateste uma pessoa que conhece pouco. Investigar, assumir a responsabilidade ou recusar afeta a confiança na rede.",
+      "connections": [
+        "Utopía de Ralph",
+        "Shasmoe",
+        "InverséeMonte",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "leshy",
+      "name": "Leshy",
+      "label": "Leshys",
+      "rarityInSource": "comum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=65",
+      "pathfinderBasis": "Espíritos de natureza vivendo em corpos vegetais ou fúngicos.",
+      "terasteraLife": "Os Canteiros de Reciprocidade são jardins em que pessoas de vários povos ajudam a preparar corpos para espíritos que aceitem habitá-los. Leshys vivem também como viajantes, moradores de cidade e artesãos. O cuidado inicial cria uma relação; não cria propriedade sobre quem despertou.",
+      "possibilities": [
+        "Corpo vegetal ou fúngico oferece sentidos e modos de locomoção conforme a herança.",
+        "Conexão natural pode permitir interpretar sinais de cultivo, estação e ambiente após convivência."
+      ],
+      "careOrLimit": "Necessidades do corpo são resolvidas por cuidados simples e preparação de viagem, sem criar outro painel de manutenção.",
+      "storySeed": "Uma pessoa cobra obediência de um leshy porque cultivou seu corpo. Mediar a separação, organizar ajuda ou contestar a cobrança muda a vida do jardim.",
+      "connections": [
+        "Shasmoe: hortas e bosques",
+        "Utopía de Ralph",
+        "Arredores naturais"
+      ],
+      "community": null,
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "orc",
+      "name": "Orc",
+      "label": "Orcs",
+      "rarityInSource": "comum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=66",
+      "pathfinderBasis": "Povo de constituição robusta e capacidade de resistir a ferimentos e esforço.",
+      "terasteraLife": "As Casas do Fôlego acolhem quem compartilhou uma tarefa difícil: defender um passo, construir uma estrada ou cuidar de feridos. Parentesco e reputação variam entre elas. Há casas que valorizam duelo, outras canto, criação ou serviço público. Orcs urbanos e rurais discordam sobre o que é uma vida honrada.",
+      "possibilities": [
+        "Constituição e determinação sustentam ações exigentes ou uma reação de resistência.",
+        "A formação escolhida oferece vínculos e técnicas de trabalho, convivência ou combate."
+      ],
+      "careOrLimit": "Resistência não impede ferimento; força não determina agressividade nem competência militar.",
+      "storySeed": "Uma casa aceita um acordo de proteção que outra considera submissão. Trabalhar com ambas, propor outra renda ou tomar partido altera alianças locais.",
+      "connections": [
+        "Shasmoe",
+        "InverséeMonte",
+        "Utopía de Ralph",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "athamaru",
+      "name": "Athamaru",
+      "label": "Athamaru",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=71",
+      "pathfinderBasis": "Humanoides com características de peixes e vida anfíbia.",
+      "terasteraLife": "No Recanto das Marés Cultivadas, famílias de athamaru criam algas e mantêm objetos feitos para circular entre água e superfície. Algumas pessoas desejam ampliar o comércio; outras querem conservar áreas de cultivo sem visitantes. Artistas, guias e agricultores disputam o mesmo espaço de maneiras distintas.",
+      "possibilities": [
+        "Respiração e mobilidade aquáticas abrem ruínas alagadas e trabalho submerso.",
+        "Gestos e experiência comunitária ajudam a coordenar tarefas em água."
+      ],
+      "careOrLimit": "Pressão, corrente e carga continuam relevantes; a comunidade não conhece automaticamente todo o mar.",
+      "storySeed": "Uma rede instalada por gente da superfície prende a entrada de um cultivo. Negociar rota, remover a rede ou provar a perda cria retornos diferentes.",
+      "connections": [
+        "Litoral de Terastera"
+      ],
+      "community": "mares_cultivadas",
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "azarketi",
+      "name": "Azarketi",
+      "label": "Azarketi",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=41",
+      "pathfinderBasis": "Povo anfíbio de pele que depende de hidratação.",
+      "terasteraLife": "Famílias do Pátio das Cisternas vivem entre trabalho submerso e quartos construídos em torno de reservatórios. Guardam técnicas de manutenção, cantos e memórias familiares de água, sem uma história imperial importada. Alguns se tornam responsáveis por fontes; outros rejeitam esse papel esperado.",
+      "possibilities": [
+        "Explorar sob água e atravessar trechos alagados oferece alternativas a pontes e túneis secos.",
+        "Uma origem de cisterna abre técnicas de conservação e reconhecimento de água."
+      ],
+      "careOrLimit": "Viagens secas pedem preparação simples de hidratação, com intervalos amplos e custo mostrado antes de partir.",
+      "storySeed": "Uma cisterna é fechada para economizar água em outra área. Reparar a perda, buscar acordo ou revelar um desvio muda o acesso dos moradores.",
+      "connections": [
+        "Shasmoe: faixa fértil",
+        "InverséeMonte: canais"
+      ],
+      "community": "patio_cisternas",
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "bugbear",
+      "name": "Bugbear",
+      "label": "Bugbears",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=99",
+      "pathfinderBasis": "Goblinoides grandes e peludos, associados a perseguições e fixações duradouras.",
+      "terasteraLife": "Bugbears de Terastera se organizam em pequenas companhias de uma busca: restaurar um instrumento, encontrar uma pessoa ou terminar uma obra. Algumas buscas se tornam destrutivas e outras sustentam amizade e ofício. Entre companhias existe o costume de cobrar uma pausa para que o compromisso seja escolhido de novo.",
+      "possibilities": [
+        "Porte e alcance ajudam em exploração física.",
+        "Treino de aproximação silenciosa pode abrir reconhecimento e rastreio."
+      ],
+      "careOrLimit": "Foco é um vínculo narrativo escolhido; não obriga crueldade nem retira o controle do personagem.",
+      "storySeed": "Um artesão abandona seus ajudantes para perseguir a peça perfeita. Acompanhar, concluir a obra incompleta ou confrontá-lo muda quem fica com seu legado.",
+      "connections": [
+        "InverséeMonte",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "catfolk",
+      "name": "Catfolk",
+      "label": "Povo felino",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=77",
+      "pathfinderBasis": "Humanoides felinos de sentidos atentos, cauda e garras.",
+      "terasteraLife": "Companhias de beiral conectam famílias em cidades e estradas. Cada grupo troca relatos por hospedagem e pode incluir pessoas de outros povos. Há mensageiros que colecionam histórias, moradores que preferem silêncio e famílias que cultivam o mesmo vale há gerações.",
+      "possibilities": [
+        "Equilíbrio, sentidos e garras podem abrir travessias e escaladas apropriadas.",
+        "Uma formação de mensageiro oferece contatos e leitura de sinais urbanos."
+      ],
+      "careOrLimit": "Um teto continua pertencendo a alguém; mobilidade não torna invasão invisível nem segura.",
+      "storySeed": "Uma passagem pelos telhados será fechada após um acidente. Consertar a travessia, organizar consentimento ou criar outra rota muda o trânsito do bairro.",
+      "connections": [
+        "Shasmoe",
+        "InverséeMonte",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "centaur",
+      "name": "Centaur",
+      "label": "Centauros",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=73",
+      "pathfinderBasis": "Pessoas com torso humanoide e corpo equino.",
+      "terasteraLife": "Os Acampamentos do Capim Largo negociam passagem sazonal, cuidado de pastos e entrega de cargas. Há artistas e estudiosos entre os viajantes; nem todo centauro pertence a uma caravana. Pessoas que se fixaram em cidades negociam rampas e pátios compartilhados.",
+      "possibilities": [
+        "Boa capacidade de transporte e deslocamento favorece viagens abertas.",
+        "Uma origem de caravana ensina rastros, manejo de suprimentos ou encontros de estrada."
+      ],
+      "careOrLimit": "Escadas, barcos pequenos e túneis estreitos pedem outra solução; equipamento e acomodação compatíveis devem estar disponíveis.",
+      "storySeed": "Uma cerca nova corta a passagem habitual de uma caravana. Negociar, reparar a estrada velha ou procurar direito de uso muda a próxima estação.",
+      "connections": [
+        "Estradas de Terastera",
+        "Shasmoe: fronteira agrícola"
+      ],
+      "community": null,
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "faun",
+      "name": "Faun",
+      "label": "Faunos",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=102",
+      "pathfinderBasis": "Povo feérico com chifres e pernas caprinas, ligado a música e natureza.",
+      "terasteraLife": "Faunos mantêm encontros sazonais em que o que foi colhido, composto ou fabricado é trocado em público. Moradores que vivem entre agricultores negociam limites de colheita e visita. Alguns se dedicam a contratos e organização justamente por conhecer os conflitos entre generosidade e posse.",
+      "possibilities": [
+        "Agilidade em terreno irregular abre trilhas de encosta.",
+        "Afinidades musicais ou naturais podem ser desenvolvidas como formas de comunicação e magia."
+      ],
+      "careOrLimit": "Hospitalidade não autoriza tomar a colheita alheia; música não decide sentimentos por outra pessoa.",
+      "storySeed": "Uma festa consumiu a reserva de sementes de um vizinho. Repor o estoque, assumir trabalho ou discutir responsabilidade preserva relações diferentes.",
+      "connections": [
+        "Utopía de Ralph",
+        "Arredores naturais",
+        "Shasmoe: lavouras"
+      ],
+      "community": null,
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "fetchling",
+      "name": "Fetchling",
+      "label": "Fetchlings",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=100",
+      "pathfinderBasis": "Povo de aparência sombria, visão em escuridão e afinidades com sombras.",
+      "terasteraLife": "A Rua da Segunda Luz reúne oficinas e moradias que aproveitam sombra, espelhos e luz indireta. Sua vida pública inclui conservadores de tecido, desenhistas e famílias comuns. As histórias sobre uma origem além das sombras são investigadas por alguns e tratadas como tradição por outros.",
+      "possibilities": [
+        "Sentidos e afinidade com sombra facilitam observação em lugares escuros.",
+        "Técnicas desenvolvidas podem usar sombras em disfarces ou passagem, conforme a progressão."
+      ],
+      "careOrLimit": "Sombra não fornece teleporte universal, invisibilidade permanente ou acesso a informação escondida.",
+      "storySeed": "Uma oficina é acusada de apagar provas porque trabalha no escuro. Reconstruir a iluminação, buscar uma testemunha ou provar outro percurso altera a confiança local.",
+      "connections": [
+        "InverséeMonte",
+        "Diásporas"
+      ],
+      "community": "segunda_luz",
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "hobgoblin",
+      "name": "Hobgoblin",
+      "label": "Hobgoblins",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=78",
+      "pathfinderBasis": "Goblinoides robustos, com presença de tradições de disciplina e organização.",
+      "terasteraLife": "Os Pátios de Turno são associações de antigos guardas, construtores e famílias. Uma escala assinada pode organizar cozinha, vigília ou teatro, conforme o lugar. Parte dos membros quer servir a um poder forte; outra prefere responder aos moradores que sustenta.",
+      "possibilities": [
+        "Vigor e treino escolhido permitem suportar operações prolongadas.",
+        "Coordenação aprendida abre atividades em equipe e negociação de turnos."
+      ],
+      "careOrLimit": "Um sobrenome não confere patente; a organização da comunidade não obriga obediência a todo superior.",
+      "storySeed": "Um contrato de vigília exige abandonar trabalhadores que não conseguem pagar. Cumprir, renegociar ou romper pode mudar a reputação de toda a associação.",
+      "connections": [
+        "InverséeMonte",
+        "Shasmoe"
+      ],
+      "community": null,
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "kholo",
+      "name": "Kholo",
+      "label": "Kholos",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=79",
+      "pathfinderBasis": "Humanoides de traços de hiena e forte diversidade de parentesco e organização.",
+      "terasteraLife": "A comunidade de Chão de Sal conserva histórias de viagem, cultivo seco e divisão de mantimentos. Seus moradores discutem como repartir perigo e recompensa entre quem viaja e quem fica. Algumas famílias vivem fora do núcleo e recusam práticas que ali são importantes.",
+      "possibilities": [
+        "Sentidos e constituição podem ajudar a rastrear e sobreviver em campo aberto.",
+        "Uma formação comunitária abre rotas de partilha, comércio ou cuidado de grupo."
+      ],
+      "careOrLimit": "Nenhum indivíduo nasce com religião, moralidade ou relação com demônios determinadas.",
+      "storySeed": "Uma patrulha exige escolher um único culpado por um conflito de caravana. Investigar perdas de ambos os lados, mediar compensação ou tomar partido muda a rota de comércio.",
+      "connections": [
+        "Interior seco de Terastera"
+      ],
+      "community": "chao_sal",
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "kitsune",
+      "name": "Kitsune",
+      "label": "Kitsunes",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=38",
+      "pathfinderBasis": "Povo vulpino com transformação de forma e afinidades espirituais.",
+      "terasteraLife": "No Pomar dos Nomes Guardados, algumas pessoas usam um nome doméstico e outro público; outras preferem sempre a mesma forma. Retratos, roupas e correspondência conservam relações através dessas mudanças. Moradores discordam sobre quando revelar identidade, sobretudo fora da comunidade.",
+      "possibilities": [
+        "Mudar de forma pode facilitar viagens e abordagens, dentro das formas aprendidas.",
+        "Afinidades espirituais podem abrir maneiras particulares de perceber ou trabalhar magia."
+      ],
+      "careOrLimit": "Uma forma altera a aparência; não fornece memórias, documentos, confiança ou habilidades da pessoa imitada.",
+      "storySeed": "Uma amiga pede que sua forma de origem seja mantida em segredo durante um acordo. Preservar a confidência, convencê-la a contar ou revelar sem consentimento produz consequências distintas.",
+      "connections": [
+        "Vales de Terastera",
+        "Diásporas"
+      ],
+      "community": "pomar_nomes",
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "kobold",
+      "name": "Kobold",
+      "label": "Kobolds",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=80",
+      "pathfinderBasis": "Povo reptiliano pequeno, cujas heranças podem refletir influências poderosas.",
+      "terasteraLife": "Pedra Oca é um povoado de galerias baixas, ferramentas compartilhadas e salas abertas para visitantes maiores. As famílias discutem quais influências aceitar ao criar seus filhos e proteger a comunidade. Certos grupos querem um patrono; outros preferem acordos em que ninguém seja dono do povoado.",
+      "possibilities": [
+        "Pequeno porte e visão no escuro ajudam em galerias e manutenção.",
+        "Heranças e prática podem desenvolver afinidades escolhidas, mecanismos ou soluções de emboscada."
+      ],
+      "careOrLimit": "Venerar um poder não fornece obediência de dragões nem acesso a todos os mecanismos de uma mina.",
+      "storySeed": "Um patrono oferece segurança em troca de exclusividade sobre a produção. Buscar outro comprador, negociar limites ou aceitar muda autonomia e abastecimento.",
+      "connections": [
+        "InverséeMonte: galerias periféricas"
+      ],
+      "community": "pedra_oca",
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "lizardfolk",
+      "name": "Lizardfolk",
+      "label": "Povo lagarto",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=81",
+      "pathfinderBasis": "Humanoides escamosos, com cauda e adaptações corporais variadas.",
+      "terasteraLife": "Várzea das Esteiras constrói caminhos móveis e marca as mudanças da água em tecidos pendurados. Famílias alternam pesca, cerâmica, cuidado e expedições a fundações antigas. Jovens que querem partir e pessoas que preservam os diques discutem o futuro sem deixar de compartilhar trabalho.",
+      "possibilities": [
+        "Adaptações de herança podem ajudar a nadar, mergulhar ou suportar certos ambientes.",
+        "Uma origem de várzea oferece leitura de cheias e construção em terreno úmido."
+      ],
+      "careOrLimit": "Clima e terreno devem importar por preparo e escolhas, sem tornar a vida cotidiana uma punição térmica constante.",
+      "storySeed": "Um novo canal seca um cemitério de outra comunidade e ameaça as casas locais. Restaurar, desviar ou buscar acordo afeta dois grupos com necessidades reais.",
+      "connections": [
+        "Terras úmidas de Terastera"
+      ],
+      "community": "varzea_esteiras",
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "merfolk",
+      "name": "Merfolk",
+      "label": "Povo sereiano",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=74",
+      "pathfinderBasis": "Pessoas aquáticas com torso humanoide e cauda de peixe.",
+      "terasteraLife": "Na Enseada das Vozes Baixas, famílias mantêm viveiros, gravuras e pontos de troca junto da superfície. Alguns moradores viajam em cadeiras e embarcações adaptadas; outros preferem receber visitas em plataformas alagadas. A vida no mar também contém ofícios, vizinhos e discussões comuns.",
+      "possibilities": [
+        "Locomoção submersa e afinidades aquáticas abrem rotas e formas de exploração.",
+        "Comunicação e cultura de água podem oferecer outra leitura de lugares inundados."
+      ],
+      "careOrLimit": "Acesso terrestre exige equipamento viável ou magia apropriada; adaptação de mobilidade deve permitir trajetórias, com custo claro.",
+      "storySeed": "Um porto muda seus atracadouros e abandona a plataforma de troca. Construir acesso conjunto, negociar outro local ou buscar novos parceiros muda a convivência.",
+      "connections": [
+        "Litoral de Terastera"
+      ],
+      "community": "vozes_baixas",
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "minotaur",
+      "name": "Minotaur",
+      "label": "Minotauros",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=75",
+      "pathfinderBasis": "Humanoides bovinos grandes, com afinidade frequente por percursos e estruturas.",
+      "terasteraLife": "Pátio das Curvas cresceu ao redor de uma oficina de portas, pátios e mapas em relevo. Seus moradores incluem cuidadores, construtores e estudiosos de caminhos. Muitos têm orgulho da arquitetura; outros querem ser conhecidos por algo que não seja sua força ou a história da família.",
+      "possibilities": [
+        "Corpo e alcance oferecem soluções de força e transporte.",
+        "Orientação e técnicas aprendidas ajudam a marcar e recuperar percursos em lugares complexos."
+      ],
+      "careOrLimit": "Memória de caminho não revela a planta de um lugar nunca visitado; tamanho exige considerar entradas e apoio do piso.",
+      "storySeed": "Uma rota tradicional de evacuação foi fechada por uma reforma. Provar seu valor, desenhar outra ou negociar acesso transforma a segurança do bairro.",
+      "connections": [
+        "InverséeMonte"
+      ],
+      "community": "patio_curvas",
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "nagaji",
+      "name": "Nagaji",
+      "label": "Nagajis",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=54",
+      "pathfinderBasis": "Povo de características serpentinas e várias combinações de forma corporal.",
+      "terasteraLife": "No Terraço das Pedras Quentes, famílias cuidam de jardins, espaços de meditação e arquivos de juramentos. Algumas seguem mestres espirituais e outras os contestam. Ninguém é tratado como servo natural: uma promessa pode criar obrigações, e seu significado permanece discutível.",
+      "possibilities": [
+        "Heranças corporais podem oferecer sentidos, defesa ou movimentação particulares.",
+        "Estudo escolhido abre leitura de inscrições, rituais e tradições de cuidado."
+      ],
+      "careOrLimit": "Aparência não prova uma fé, uma origem divina ou a presença de veneno; cada capacidade vem de uma característica definida.",
+      "storySeed": "Um mestre usa um juramento antigo para impedir que uma aprendiz parta. Investigar a formulação, buscar outra obrigação ou apoiar a ruptura muda vínculos e reputação.",
+      "connections": [
+        "Regiões quentes de Terastera"
+      ],
+      "community": "pedras_quentes",
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "nymph",
+      "name": "Nymph",
+      "label": "Ninfas",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=104",
+      "pathfinderBasis": "Povo feérico ligado a elementos e lugares naturais específicos.",
+      "terasteraLife": "Algumas ninfas vivem junto de fontes, árvores e encostas; outras assumem o risco de viajar, deixando acordos de cuidado com amigos. Um lugar pode ser casa, vínculo ou responsabilidade sem se tornar uma cela. Seus interesses incluem arte, vizinhança e curiosidade, além da proteção do ambiente.",
+      "possibilities": [
+        "Afinidade com um ambiente oferece percepção e formas particulares de magia natural.",
+        "Um vínculo desenvolvido pode permitir ações especiais em fontes, árvores ou terreno correspondente."
+      ],
+      "careOrLimit": "O elo tem consequências e modos de cuidado adaptados ao jogo; não exige retornar a cada poucos minutos nem controlar a vontade alheia.",
+      "storySeed": "Uma comunidade depende de uma fonte que a ninfa quer abandonar para viajar. Preparar substituição, renegociar o cuidado ou partir sem acordo muda relações locais.",
+      "connections": [
+        "Arredores naturais",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "ratfolk",
+      "name": "Ratfolk",
+      "label": "Povo rato",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=82",
+      "pathfinderBasis": "Pessoas pequenas com características de roedores e grande adaptação a espaços compactos.",
+      "terasteraLife": "O Entreposto dos Muitos Bolsos reúne casas conectadas, armazéns e corredores com regras de privacidade. Seus moradores vendem, fabricam e guardam objetos para gente que vive em trânsito. Há famílias que querem ampliar o mercado e outras que temem perder a intimidade da comunidade.",
+      "possibilities": [
+        "Pequeno porte e sentidos atentos ajudam em estruturas estreitas e procura de objetos.",
+        "Uma origem de entreposto abre avaliação de procedência, armazenamento ou redes comerciais."
+      ],
+      "careOrLimit": "Um mercado de seu povo não compartilha todos os segredos; acesso ao depósito depende de vínculo e consentimento.",
+      "storySeed": "Um objeto deixado para guardar tem dois reclamantes com histórias plausíveis. Rastrear a origem, negociar uso compartilhado ou escolher um dono cria relações diferentes.",
+      "connections": [
+        "Estradas de Terastera",
+        "Shasmoe: mercados"
+      ],
+      "community": "muitos_bolsos",
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "samsaran",
+      "name": "Samsaran",
+      "label": "Samsarans",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=88",
+      "pathfinderBasis": "Pessoas de pele azulada com lembranças fragmentárias de vidas anteriores.",
+      "terasteraLife": "O Arquivo do Segundo Começo registra memórias como testemunhos a conferir. Seus moradores podem estudar, plantar ou criar filhos sem seguir a ocupação de uma vida lembrada. Alguns desejam procurar vínculos antigos; outros defendem o direito a uma vida que não precise reparar o passado.",
+      "possibilities": [
+        "Uma memória específica pode abrir uma pista ou afinidade relacionada a uma experiência definida.",
+        "Treino presente permite transformar uma lembrança em prática útil."
+      ],
+      "careOrLimit": "Memória fragmentária não é consulta universal ao passado; renascer não apaga uma morte nem reinicia uma ficha por conveniência.",
+      "storySeed": "Alguém pede que um samsaran pague uma dívida atribuída a outra vida. Verificar o relato, oferecer ajuda voluntária ou recusar a identidade herdada muda o conflito.",
+      "connections": [
+        "Vales de Terastera",
+        "Diásporas"
+      ],
+      "community": "segundo_comeco",
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "tanuki",
+      "name": "Tanuki",
+      "label": "Tanukis",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=90",
+      "pathfinderBasis": "Povo de aparência semelhante a cães-guaxinins, com capacidade de transformação.",
+      "terasteraLife": "Companhias de tanukis viajam com peças, objetos e histórias cuja autoria é cuidadosamente marcada. Alguns são artistas e outros vivem de contabilidade, cultivo ou manutenção. A reputação de brincalhões gera tanto convites quanto expectativas cansativas, e cada pessoa decide o que fazer com ela.",
+      "possibilities": [
+        "Transformação e truques aprendidos oferecem abordagens de disfarce ou encenação.",
+        "Corpo e formação podem ajudar em aproximações e soluções improvisadas."
+      ],
+      "careOrLimit": "Uma aparência ou objeto ilusório não se torna moeda, propriedade ou prova verdadeira por parecer convincente.",
+      "storySeed": "Uma apresentação satírica é confundida com uma acusação real. Corrigir o equívoco, investigar a coincidência ou assumir a denúncia muda a confiança do público.",
+      "connections": [
+        "Diásporas",
+        "Utopía de Ralph",
+        "InverséeMonte"
+      ],
+      "community": null,
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "tengu",
+      "name": "Tengu",
+      "label": "Tengus",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=83",
+      "pathfinderBasis": "Humanoides aviários com bico, garras e tradições de viagem e aprendizagem.",
+      "terasteraLife": "O Posto das Penas Escritas conecta mensageiros, intérpretes e pessoas que preferem trabalhar sem viajar. Suas paredes exibem mensagens autorizadas e espaços para corrigir relatos. Alguns moradores colecionam idiomas, outros se especializam em um ofício ou criam rotas para seus parentes.",
+      "possibilities": [
+        "Aptidões e prática podem facilitar aprender expressões e usar informações de fontes diversas.",
+        "Características corporais e heranças abrem sentidos ou movimentos apropriados."
+      ],
+      "careOrLimit": "Conhecer palavras não prova a autenticidade de uma carta; corpo aviário não implica voo livre automático.",
+      "storySeed": "Duas traduções de uma oferta comercial atribuem compromissos diferentes ao povoado. Conferir a fonte, mediar outra redação ou apoiar uma leitura muda o acordo.",
+      "connections": [
+        "Estradas de Terastera"
+      ],
+      "community": "penas_escritas",
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "tripkee",
+      "name": "Tripkee",
+      "label": "Tripkees",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=84",
+      "pathfinderBasis": "Pequenos humanoides de aparência anfíbia, com membros e dedos apropriados a escalar.",
+      "terasteraLife": "No povoado de Folha Sobre Água, casas suspensas e travessias de corda ligam cultivo, pesca e ensino. Os moradores discutem quanto tornar suas rotas acessíveis a visitantes maiores. Pessoas cautelosas e impulsivas convivem nas mesmas famílias, sem uma coragem determinada pela espécie.",
+      "possibilities": [
+        "Escalada e saltos apropriados ao corpo abrem percursos por vegetação e pequenas estruturas.",
+        "Conhecimento local aprendido permite organizar deslocamento sem destruir plantas de apoio."
+      ],
+      "careOrLimit": "Tamanho, carga e firmeza do apoio continuam importantes; afinidade anfíbia não concede toda capacidade aquática.",
+      "storySeed": "Uma ponte para visitantes ameaça derrubar as árvores usadas pelas casas. Projetar outro acesso, limitar a entrada ou mudar parte do povoado cria perdas e benefícios diferentes.",
+      "connections": [
+        "Terras úmidas de Terastera"
+      ],
+      "community": "folha_agua",
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "vanara",
+      "name": "Vanara",
+      "label": "Vanaras",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=55",
+      "pathfinderBasis": "Humanoides símios, com cauda preênsil e grande mobilidade em árvores.",
+      "terasteraLife": "Vanaras vivem em famílias e grupos de amizade espalhados por matas e cidades. Alguns mantêm rotas elevadas e outros trabalham ao nível da rua. Intercâmbios de comida e histórias aproximam grupos separados, mas ninguém precisa gostar de travessuras ou compartilhar uma única religião.",
+      "possibilities": [
+        "Cauda, mãos e pés permitem técnicas particulares de escalada e manipulação.",
+        "Uma origem de mata abre conhecimento de caminhos e modos de viajar sem solo firme."
+      ],
+      "careOrLimit": "Uma cauda não substitui indefinidamente ferramentas, segurança de apoio ou mãos livres para toda tarefa.",
+      "storySeed": "Uma rota pelas copas leva a um jardim privado que antes era passagem livre. Negociar, registrar outro caminho ou contestar a posse muda relações com os vizinhos.",
+      "connections": [
+        "Faixas tropicais de Terastera",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "wayang",
+      "name": "Wayang",
+      "label": "Wayangs",
+      "rarityInSource": "incomum",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=91",
+      "pathfinderBasis": "Pessoas pequenas com afinidades sombrias e tradição de expressão artística.",
+      "terasteraLife": "Grupos wayangs preservam peças de sombras, desenhos e objetos que permitem contar a mesma história por ângulos distintos. Muitos vivem em bairros mistos. Há quem busque a origem antiga dessas técnicas e quem prefira registrar a vida atual, sem obrigação de retornar a um lugar mítico.",
+      "possibilities": [
+        "Pequeno porte e sentidos adaptados ao escuro favorecem certos caminhos.",
+        "Técnicas de sombra podem servir à arte, reconhecimento ou disfarce quando aprendidas."
+      ],
+      "careOrLimit": "Uma peça sobre o passado é uma interpretação, e afinidade sombria não prova ligação com RegalisFundios.",
+      "storySeed": "Uma companhia quer encenar uma história familiar que um morador considera íntima. Pedir consentimento, alterar a peça ou insistir na versão muda o acesso àquela memória.",
+      "connections": [
+        "InverséeMonte",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": null
+    },
+    {
+      "id": "anadi",
+      "name": "Anadi",
+      "label": "Anadi",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=42",
+      "pathfinderBasis": "Pessoas aracnídeas capazes de usar uma forma humanoide por magia.",
+      "terasteraLife": "Oito anadi vivem ligados por um acordo de ajuda entre duas famílias, sem uma capital escondida. Alguns apresentam sua forma aracnídea a vizinhos próximos; outros trabalham em forma humanoide. A arte de tecer guarda histórias pessoais, mas nenhum anadi precisa seguir o ofício.",
+      "possibilities": [
+        "Forma aracnídea permite usar apoios, frestas e técnicas corporais específicas.",
+        "Forma humanoide oferece outra maneira de conviver e manipular certos equipamentos."
+      ],
+      "careOrLimit": "Mudar de forma não apaga testemunhas, vínculos, ferimentos ou responsabilidade por ações anteriores.",
+      "storySeed": "Uma pessoa quer revelar sua forma em um evento público e pede companhia. Preparar o encontro, propor uma apresentação privada ou recusar oferece futuros sociais diferentes.",
+      "connections": [
+        "Terras úmidas de Terastera",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": 8
+    },
+    {
+      "id": "android",
+      "name": "Android",
+      "label": "Androides",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=27",
+      "pathfinderBasis": "Pessoas de corpo sintético semelhante ao humano e com alma própria.",
+      "terasteraLife": "Quatro androides são conhecidos nos bastidores desta versão. Suas câmaras de origem são antigas e pouco compreendidas; a origem última fica aberta. Cada um construiu ocupações e relações distintas. Marcas do corpo podem ser visíveis, escondidas ou conhecidas apenas por pessoas próximas.",
+      "possibilities": [
+        "Percepção e constituição particulares podem abrir leitura de sinais e resistência apropriada.",
+        "Conhecer o próprio corpo oferece caminhos de manutenção e investigação específicos."
+      ],
+      "careOrLimit": "A capacidade de reparo é uma forma de cuidado, sem cura gratuita universal nem produção cotidiana de novos androides.",
+      "storySeed": "Uma oficina possui uma peça compatível com seu corpo e quer estudar você em troca. Comprar, negociar limites de pesquisa ou buscar outra solução preserva autonomia de modos diferentes.",
+      "connections": [
+        "InverséeMonte",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": 4
+    },
+    {
+      "id": "automaton",
+      "name": "Automaton",
+      "label": "Autômatos",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=48",
+      "pathfinderBasis": "Pessoas de corpo construído que preservam uma alma em um núcleo.",
+      "terasteraLife": "Sete autômatos conservam núcleos individuais, ocupações e escolhas presentes. Alguns guardam fragmentos de uma função antiga; outros a abandonaram. Oficinas podem manter seus corpos, sem serem reconhecidas por isso como proprietárias da pessoa. A civilização que os criou ainda não recebe uma ligação com a Guerra dos 3.",
+      "possibilities": [
+        "Corpo construído oferece resistência e meios particulares de explorar ambientes.",
+        "Configurações desenvolvidas podem adaptar ferramentas, sentidos ou locomoção."
+      ],
+      "careOrLimit": "Peças precisam ser compatíveis, e trocar o corpo não duplica o núcleo nem gera outra pessoa com as mesmas memórias.",
+      "storySeed": "Uma antiga identificação atribui serviço permanente a um núcleo. Buscar outra interpretação, assumir uma obrigação escolhida ou contestar o registro muda quem aceita contratar o autômato.",
+      "connections": [
+        "InverséeMonte",
+        "Shasmoe",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": 7
+    },
+    {
+      "id": "awakened_animal",
+      "name": "Awakened Animal",
+      "label": "Animais despertos",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=72",
+      "pathfinderBasis": "Animais que adquiriram consciência pessoal comparável à dos demais povos.",
+      "terasteraLife": "Seis indivíduos de espécies distintas fazem parte da população inicial proposta. Têm nomes, vínculos e modos de comunicar a própria vontade. Alguns vivem perto de comunidades e outros preferem seus territórios. Ser reconhecido como pessoa não elimina a forma de viver do corpo de origem.",
+      "possibilities": [
+        "O corpo escolhido define sentidos, movimento e maneiras próprias de interagir.",
+        "Parcerias e equipamento adaptado permitem participar de ofícios e viagens."
+      ],
+      "careOrLimit": "Consciência não cria mãos, fala universal ou domínio sobre animais comuns; adaptações precisam preservar a agência do personagem.",
+      "storySeed": "Um comerciante oferece recompensa pela captura de um animal que agora fala por si. Provar sua identidade, mediar um acerto ou ajudá-lo a partir muda as relações na região.",
+      "connections": [
+        "Arredores naturais",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": 6
+    },
+    {
+      "id": "conrasu",
+      "name": "Conrasu",
+      "label": "Conrasu",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=43",
+      "pathfinderBasis": "Consciências de natureza cósmica que usam estruturas orgânicas como corpo.",
+      "terasteraLife": "Três conrasu cultivam estruturas próprias e mantêm relações que não se resumem à origem. Um pode ser jardineiro, outro estudar medidas e outro viajar por desejo pessoal. Suas interpretações de ordem e harmonia podem discordar; ninguém é uma mensagem infalível do universo.",
+      "possibilities": [
+        "Estrutura corporal e percepção oferecem formas singulares de observar e adaptar-se.",
+        "Crescimento escolhido pode alterar o modo de usar ferramentas ou resistir ao ambiente."
+      ],
+      "careOrLimit": "Perceber um padrão não revela intenção, futuro ou verdade absoluta; cuidar da estrutura deve caber em ações claras.",
+      "storySeed": "Um desenho de plantio feito por um conrasu é tratado como profecia. Explicar o método, investigar coincidências ou permitir a crença muda a autoridade atribuída a ele.",
+      "connections": [
+        "Arredores naturais",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": 3
+    },
+    {
+      "id": "dragonet",
+      "name": "Dragonet",
+      "label": "Dragonetes",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=96",
+      "pathfinderBasis": "Pequenos dragões com afinidades de sopro, voo e magia.",
+      "terasteraLife": "Cinco dragonetes vivem em territórios e relações diferentes. Guardam coleções escolhidas: objetos, nomes, músicas ou favores podem importar tanto quanto riqueza. Ser pequeno não apaga uma vontade própria, e ser dragão não fornece domínio sobre outros seres dracônicos.",
+      "possibilities": [
+        "Asas, sentidos e sopro podem oferecer soluções de exploração e confronto.",
+        "A afinidade dracônica é desenvolvida em capacidades distintas, com escolhas de especialização."
+      ],
+      "careOrLimit": "Carga, espaço e condições de voo importam; o sopro tem alcance e uso definidos, com alternativas para cenários fechados.",
+      "storySeed": "Uma coleção valiosa contém um objeto que outra pessoa precisa recuperar. Negociar uma substituição, questionar a posse ou manter a peça muda um vínculo em vez de resolver tudo pelo tamanho do tesouro.",
+      "connections": [
+        "Encostas de Terastera",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": 5
+    },
+    {
+      "id": "fleshwarp",
+      "name": "Fleshwarp",
+      "label": "Transfigurados",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=31",
+      "pathfinderBasis": "Pessoas cujos corpos foram radicalmente alterados ou criados por forças extraordinárias.",
+      "terasteraLife": "Nove transfigurados mantêm identidades e histórias distintas. Algumas pessoas preservam parentes e documentos anteriores; outras adotaram um nome novo. Seus corpos não pertencem a uma origem moral comum, e suas vidas podem envolver estudo, ofício, afeto e aventura além da transformação.",
+      "possibilities": [
+        "Uma adaptação corporal escolhida abre um modo particular de perceber, resistir ou mover-se.",
+        "Conhecer a própria fisiologia pode ajudar a criar cuidados e equipamentos apropriados."
+      ],
+      "careOrLimit": "A transformação não fornece todas as adaptações ao mesmo tempo; aparência incomum não é prova de perda de consciência.",
+      "storySeed": "Uma família reconhece uma lembrança, mas contesta um parentesco depois da transformação. Reunir testemunhos, reconstruir convivência ou seguir uma vida nova afeta herança e vínculos.",
+      "connections": [
+        "Shasmoe",
+        "InverséeMonte",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": 9
+    },
+    {
+      "id": "ghoran",
+      "name": "Ghoran",
+      "label": "Ghorans",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=52",
+      "pathfinderBasis": "Pessoas vegetais capazes de conservar a própria continuidade por uma semente.",
+      "terasteraLife": "Seis ghorans cuidam de sementes pessoais e negociam lugares de replantio com amigos. Podem trocar informações sobre clima e solo, mas cada um guarda experiências próprias. A passagem de um corpo a outro preserva o indivíduo; não cria uma população nova por simples troca de recipiente.",
+      "possibilities": [
+        "Corpo vegetal oferece características de cuidado, aparência e resistência específicas.",
+        "Replantio preparado pode permitir mudança de corpo e continuidade em situações definidas."
+      ],
+      "careOrLimit": "A semente é singular; plantá-la não produz cópias simultâneas, nem elimina todo risco de morte.",
+      "storySeed": "Um lugar de replantio seguro está ameaçado por uma mudança de cultivo. Procurar outro terreno, negociar proteção ou enfrentar a decisão local muda uma relação de longa duração.",
+      "connections": [
+        "Shasmoe: terras cultiváveis",
+        "Arredores naturais"
+      ],
+      "community": null,
+      "initialNPCPopulation": 6
+    },
+    {
+      "id": "goloma",
+      "name": "Goloma",
+      "label": "Golomas",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=45",
+      "pathfinderBasis": "Pessoas de muitos olhos, rosto protegido e percepção de vários ângulos.",
+      "terasteraLife": "Doze golomas mantêm um abrigo compartilhado de visitas escolhidas e também vivem fora dele. Algumas pessoas preferem rotas com boa visibilidade; outras se acostumaram a mercados cheios. A preocupação com segurança não obriga hostilidade e pode produzir protocolos claros de aproximação e amizade.",
+      "possibilities": [
+        "Muitos olhos oferecem atenção a movimentos e aproximações em ângulos diferentes.",
+        "Aprender a ler um ambiente ajuda a preparar travessias e posições de observação."
+      ],
+      "careOrLimit": "Campo de visão não atravessa paredes nem identifica culpa; descanso e privacidade continuam necessários.",
+      "storySeed": "Um caminho protegido passa a receber visitas sem aviso. Criar sinais de aproximação, negociar horários ou mudar de rota transforma a convivência.",
+      "connections": [
+        "Arredores naturais",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": 12
+    },
+    {
+      "id": "gremlin",
+      "name": "Gremlin",
+      "label": "Gremlins",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=103",
+      "pathfinderBasis": "Pequenos seres feéricos relacionados a desgaste, falhas e decadência.",
+      "terasteraLife": "Trinta gremlins estão distribuídos por dois núcleos e viajantes. Alguns vivem de sucata, inspeção e teatro de engenhos; outros exploram fragilidades para ganho próprio. Pessoas que compartilham uma origem podem defender posições opostas sobre preservar, desmontar ou abandonar uma construção.",
+      "possibilities": [
+        "Sensibilidade ao desgaste pode revelar um ponto frágil depois de exame.",
+        "Pequeno porte e afinidades aprendidas oferecem técnicas de interferência ou reparo."
+      ],
+      "careOrLimit": "O povo não tem uma compulsão automática de destruir; interferências relevantes exigem escolha e condições.",
+      "storySeed": "Uma ponte realmente comprometida foi culpada por uma falha menor atribuída a um gremlin. Separar responsabilidades, reparar primeiro ou vender o diagnóstico muda confiança e risco.",
+      "connections": [
+        "InverséeMonte",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": 30
+    },
+    {
+      "id": "jotunborn",
+      "name": "Jotunborn",
+      "label": "Jotunborn",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=95",
+      "pathfinderBasis": "Pessoas de grande porte e herança ligada a gigantes.",
+      "terasteraLife": "Sete jotunborn mantêm ligações de família, trabalho ou amizade entre regiões. Hospedarias com pátio, ferramentas maiores e pontes reforçadas fazem parte de sua vida prática. Sua presença inspira histórias, mas nem todos desejam papéis de guarda, campeão ou herdeiro de uma era perdida.",
+      "possibilities": [
+        "Porte e alcance permitem deslocar cargas e atuar em estruturas amplas.",
+        "Afinidades de herança podem abrir resistência ambiental ou técnicas ligadas a gigantes."
+      ],
+      "careOrLimit": "Piso, passagem e equipamento devem ser considerados; força não substitui toda perícia nem permite ignorar limites materiais.",
+      "storySeed": "Uma comunidade quer a proteção de um jotunborn, mas se recusa a adaptar a moradia prometida. Negociar trabalho, buscar aliados ou partir muda o acordo.",
+      "connections": [
+        "Shasmoe",
+        "Encostas de Terastera"
+      ],
+      "community": null,
+      "initialNPCPopulation": 7
+    },
+    {
+      "id": "kashrishi",
+      "name": "Kashrishi",
+      "label": "Kashrishi",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=53",
+      "pathfinderBasis": "Pessoas de pequeno porte com chifres cristalinos e sensibilidade psíquica.",
+      "terasteraLife": "Nove kashrishi vivem em pequenos grupos de afinidade ou entre outros povos. Conservam modos de pedir silêncio, toque e distância, sem esperar que vizinhos leiam pensamentos. Há pessoas comunicativas e reservadas, e a sensibilidade pode servir a artes, trabalho e relações escolhidas.",
+      "possibilities": [
+        "Sensibilidade pode perceber uma alteração emocional ou ressonância próxima.",
+        "Prática desenvolve formas limitadas de comunicação ou uso da própria energia."
+      ],
+      "careOrLimit": "Emoção não é uma confissão, prova ou leitura completa de memória; capacidades e consentimento precisam ser legíveis.",
+      "storySeed": "Um negociante exige que um kashrishi declare quem está mentindo. Recusar a função, explicar os limites ou investigar por outros meios muda sua posição na disputa.",
+      "connections": [
+        "Diásporas",
+        "Arredores naturais"
+      ],
+      "community": null,
+      "initialNPCPopulation": 9
+    },
+    {
+      "id": "poppet",
+      "name": "Poppet",
+      "label": "Bonecos vivos",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=49",
+      "pathfinderBasis": "Pequenos corpos construídos que desenvolveram consciência e autonomia.",
+      "terasteraLife": "Oito bonecos vivos possuem origens e relações próprias. Seus corpos podem ser de tecido, madeira ou metal e suas ocupações vão além da tarefa para a qual foram feitos. Um criador pode ser amigo, familiar, conhecido distante ou alguém de quem a pessoa decidiu se afastar.",
+      "possibilities": [
+        "Pequeno corpo e materiais específicos abrem percursos e formas particulares de trabalho.",
+        "Manutenção e personalização podem oferecer adaptações de ferramentas e aparência."
+      ],
+      "careOrLimit": "Material define cuidados e riscos, sem reduzir a pessoa a um objeto que qualquer um pode possuir ou reconstruir sem consentimento.",
+      "storySeed": "Uma antiga etiqueta é usada como comprovante de propriedade de um boneco vivo. Provar sua autonomia, negociar a retirada do registro ou buscar proteção muda quem o reconhece como contratante.",
+      "connections": [
+        "InverséeMonte",
+        "Shasmoe",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": 8
+    },
+    {
+      "id": "sarangay",
+      "name": "Sarangay",
+      "label": "Sarangays",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=89",
+      "pathfinderBasis": "Pessoas de características de búfalo e uma gema ligada à própria essência.",
+      "terasteraLife": "Quatorze sarangays mantêm laços entre duas casas ampliadas e viajantes. Presentear uma pessoa com algo que protege sua gema é um gesto de cuidado; oferecer estudo dessa gema exige confiança. Alguns exercem proteção, outros preferem cultivo, arquitetura, música ou vida doméstica.",
+      "possibilities": [
+        "Porte e força oferecem maneiras particulares de transportar, defender e explorar.",
+        "A afinidade com a gema pode abrir técnicas escolhidas de proteção ou vigor."
+      ],
+      "careOrLimit": "A gema não é um tesouro intercambiável; seus efeitos e danos precisam de regras específicas, sem transformar toda visita em tentativa de roubo.",
+      "storySeed": "Um estudioso oferece equipamento em troca de tocar uma gema. Aceitar com condições, procurar alternativa ou expor a abordagem muda sua relação com a comunidade.",
+      "connections": [
+        "Regiões quentes de Terastera",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": 14
+    },
+    {
+      "id": "shisk",
+      "name": "Shisk",
+      "label": "Shisks",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=47",
+      "pathfinderBasis": "Pessoas de ossos leves e plumagem óssea, com vida possível em cavernas.",
+      "terasteraLife": "Vinte e dois shisks vivem entre um arquivo subterrâneo e residências externas. Guardam conhecimentos por preferência, contrato ou responsabilidade, e discordam sobre o que tornar público. Há pessoas dedicadas à busca de textos e outras que desejam ensinar, cultivar ou acompanhar parentes.",
+      "possibilities": [
+        "Corpo e sentidos podem favorecer deslocamento em terreno subterrâneo.",
+        "Técnicas desenvolvidas usam plumagem e adaptações de herança em tarefas específicas."
+      ],
+      "careOrLimit": "Guardar um arquivo não significa conhecer cada registro; os espinhos não concedem defesa ilimitada.",
+      "storySeed": "Um registro útil a uma comunidade expõe a privacidade de uma família. Publicar uma parte, procurar outra prova ou manter o segredo altera acesso e confiança.",
+      "connections": [
+        "InverséeMonte: profundezas acessíveis",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": 22
+    },
+    {
+      "id": "shoony",
+      "name": "Shoony",
+      "label": "Shoonies",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=16",
+      "pathfinderBasis": "Pequenos humanoides caninos de corpo compacto e sentidos próprios.",
+      "terasteraLife": "Trinta e oito shoonies compõem a maior parte de Porta Baixa, com parentes e amigos vivendo fora. O povoado mantém pomares e um ateliê de mobiliário baixo. Há quem defenda ajuda irrestrita, quem queira contratos e quem se canse de ser tratado como pessoa sempre dócil.",
+      "possibilities": [
+        "Sentidos de cheiro podem ajudar a seguir uma pista física ou reconhecer materiais.",
+        "Pequeno porte e trabalho aprendido oferecem alternativas de convivência e exploração."
+      ],
+      "careOrLimit": "Faro oferece indícios, não nomes ou relatos completos; temperamento e profissão permanecem individuais.",
+      "storySeed": "Um acordo antigo pede trabalho gratuito a cada estação. Renovar com outras condições, oferecer uma troca ou encerrar a obrigação muda vizinhanças.",
+      "connections": [
+        "Colinas habitadas de Terastera",
+        "Diásporas"
+      ],
+      "community": "porta_baixa",
+      "initialNPCPopulation": 38
+    },
+    {
+      "id": "skeleton",
+      "name": "Skeleton",
+      "label": "Esqueletos conscientes",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=50",
+      "pathfinderBasis": "Pessoas mortas-vivas que preservam ou reconstruíram vontade e identidade.",
+      "terasteraLife": "Dez esqueletos autônomos integram o censo inicial. Seus nomes podem vir de uma vida lembrada ou de uma identidade nova. Alguns mantêm vínculos familiares, outros procuram apenas abrigo e trabalho. Ossadas animadas sem consciência não são pessoas adicionais desse cadastro.",
+      "possibilities": [
+        "Ausência de certos processos vitais oferece alternativas em ambientes e ações apropriados.",
+        "Memórias definidas da vida anterior podem sustentar relações e perícias concretas."
+      ],
+      "careOrLimit": "Cuidado do corpo e efeitos de cura serão próprios; ser esqueleto não implica imunidade geral, maldade ou autoridade necromântica.",
+      "storySeed": "Uma pessoa reconhece um objeto de família em um esqueleto que não lembra seu passado. Conferir registros, devolver o objeto ou construir uma relação nova muda o conflito.",
+      "connections": [
+        "Diásporas",
+        "InverséeMonte",
+        "Shasmoe"
+      ],
+      "community": null,
+      "initialNPCPopulation": 10
+    },
+    {
+      "id": "sprite",
+      "name": "Sprite",
+      "label": "Sprites",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=105",
+      "pathfinderBasis": "Pequenas pessoas feéricas de corpos variados e tamanho minúsculo.",
+      "terasteraLife": "Quarenta e seis sprites vivem entre Clareira das Lanternas e viajantes. Casas pequenas dividem espaço com pontos de recepção de visitantes maiores. A comunidade tem artes, disputas domésticas e escolhas de ofício; cada pessoa decide como se relacionar com a vida fora da clareira.",
+      "possibilities": [
+        "Tamanho minúsculo abre passagens e modos de aproximação próprios.",
+        "Algumas heranças e progressão oferecem movimentos aéreos ou afinidades mágicas."
+      ],
+      "careOrLimit": "Corpo, carga e alcance precisam de equipamento compatível; forma feérica não controla emoções de outras pessoas.",
+      "storySeed": "Uma celebração em escala humana ameaça bloquear os acessos da clareira. Reorganizar o evento, negociar outro lugar ou construir passagens muda uma tradição compartilhada.",
+      "connections": [
+        "Arredores naturais",
+        "Diásporas"
+      ],
+      "community": "clareira_lanternas",
+      "initialNPCPopulation": 46
+    },
+    {
+      "id": "strix",
+      "name": "Strix",
+      "label": "Strix",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=101",
+      "pathfinderBasis": "Humanoides com grandes asas e membros aviários.",
+      "terasteraLife": "Dezenove strix vivem ligados a pousos elevados e casas em lugares baixos. Alguns trabalham com correio ou travessias, outros evitam a expectativa de estar sempre disponíveis para voar. Os pousos são locais de encontro, descanso e família, com regras de chegada anunciada.",
+      "possibilities": [
+        "Voo e boa visão oferecem rotas aéreas e observação de terreno.",
+        "Treino abre maneiras de transportar, reconhecer ou atuar em posições elevadas."
+      ],
+      "careOrLimit": "Clima, espaço para abrir as asas, fadiga e carga importam; conhecer a vista não revela o interior de uma casa.",
+      "storySeed": "Uma rota de entrega exige cruzar o pouso de outra família. Pedir passagem, usar um caminho baixo ou estabelecer uma troca muda a rede de viajantes.",
+      "connections": [
+        "Encostas de Terastera",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": 19
+    },
+    {
+      "id": "surki",
+      "name": "Surki",
+      "label": "Surkis",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=76",
+      "pathfinderBasis": "Povo insetoide que se alimenta de magia ambiente e passa por metamorfoses.",
+      "terasteraLife": "Nove surkis ativos integram o censo inicial. Emergiram em épocas diferentes e mantêm ritmos e curiosidades próprios. Um pode acompanhar uma oficina pelo calor mágico, outro desejar pesquisar ou viajar. A fase de vida anterior não precisa ser vivida em tempo de jogo para começar a campanha.",
+      "possibilities": [
+        "Metamorfoses escolhidas podem desenvolver escavação, sentidos ou outras adaptações.",
+        "Percepção de ressonância ajuda a examinar ambientes onde magia atua."
+      ],
+      "careOrLimit": "As mudanças oferecem marcos de jogo, sem exigir décadas de espera; ressonância não identifica automaticamente o autor ou a finalidade de um feitiço.",
+      "storySeed": "Uma oficina muda sua produção e um surki precisa escolher outro ambiente ou negociar sua permanência. Investigar a mudança, adaptar a rotina ou viajar abre trajetórias diferentes.",
+      "connections": [
+        "InverséeMonte",
+        "Profundezas de Terastera"
+      ],
+      "community": null,
+      "initialNPCPopulation": 9
+    },
+    {
+      "id": "vishkanya",
+      "name": "Vishkanya",
+      "label": "Vishkanyas",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=56",
+      "pathfinderBasis": "Pessoas de traços serpentinos com substâncias venenosas no próprio corpo.",
+      "terasteraLife": "Dez vishkanyas têm ocupações e histórias diferentes, de pesquisa de pigmentos a vida familiar. Cuidar do próprio corpo inclui aprender a controlar usos de suas substâncias, sem tornar contato cotidiano uma sentença de morte. Alguns conservam saberes de família; outros os aprenderam com pessoas de outro povo.",
+      "possibilities": [
+        "Substâncias corporais podem abrir técnicas de alquimia, caça ou combate após preparo.",
+        "Características e prática oferecem sentidos e movimentos adequados à herança."
+      ],
+      "careOrLimit": "Veneno tem dose e modo de uso definidos; não prova intenção hostil nem concede produção ilimitada de doses valiosas.",
+      "storySeed": "Uma contaminação é atribuída à única vishkanya conhecida do lugar. Investigar materiais, encontrar testemunhas ou ajudar no tratamento muda a confiança sem dar ao povo um papel único.",
+      "connections": [
+        "Shasmoe",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": 10
+    },
+    {
+      "id": "yaksha",
+      "name": "Yaksha",
+      "label": "Yakshas",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=92",
+      "pathfinderBasis": "Espíritos encarnados com vínculos de proteção e afinidades naturais.",
+      "terasteraLife": "Quatro yakshas mantêm compromissos específicos, assumidos e interpretados por cada um. Um cuida de uma passagem, outro de uma comunidade e outro busca redefinir um voto. Sua origem pode ser extraordinária sem transformar cada ação em ordem divina ou prova de uma fé continental.",
+      "possibilities": [
+        "Afinidade natural e presença física permitem modos próprios de proteger e explorar.",
+        "Um voto escolhido pode abrir técnicas e compromissos claros."
+      ],
+      "careOrLimit": "Consequências de um voto devem ser conhecidas antes da escolha; o personagem pode negociar, cumprir ou romper compromissos.",
+      "storySeed": "Uma comunidade mudou e o voto antigo agora protege uma injustiça. Discutir seu sentido, buscar outro acordo ou rompê-lo muda proteção e vínculos.",
+      "connections": [
+        "Arredores naturais",
+        "Shasmoe",
+        "Diásporas"
+      ],
+      "community": null,
+      "initialNPCPopulation": 4
+    },
+    {
+      "id": "yaoguai",
+      "name": "Yaoguai",
+      "label": "Yaoguais",
+      "rarityInSource": "rara",
+      "source": "https://2e.aonprd.com/Ancestries.aspx?ID=93",
+      "pathfinderBasis": "Pessoas cuja existência começou como animal, planta ou objeto e transcendeu essa forma.",
+      "terasteraLife": "Sete yaoguais conservam relações diferentes com a própria origem. Um objeto que se tornou pessoa pode guardar carinho por antigos lugares e desejar uma profissão nova. Animais ou plantas transformados também podem manter hábitos e afetos sem viver presos a eles. A origem exata é individual.",
+      "possibilities": [
+        "Transformações definidas preservam uma ligação útil com a forma de origem.",
+        "Treino da própria magia abre movimentos, sentidos ou técnicas singulares."
+      ],
+      "careOrLimit": "A idade do objeto não é um arquivo completo de tudo que ocorreu perto dele; a campanha começa com a pessoa já capaz de agir.",
+      "storySeed": "Uma família exige a devolução de um objeto que agora tem vontade. Acordar uma visita, buscar reconhecimento ou partir muda pertencimento e liberdade.",
+      "connections": [
+        "Diásporas",
+        "Arredores naturais"
+      ],
+      "community": null,
+      "initialNPCPopulation": 7
+    }
+  ],
+  "communities": [
+    {
+      "id": "mares_cultivadas",
+      "name": "Recanto das Marés Cultivadas",
+      "region": "Litoral de Terastera",
+      "residents": 94,
+      "composition": {
+        "Athamaru": 64,
+        "Azarketi": 6,
+        "Human": 24
+      },
+      "ordinaryLife": "Cultivo de algas, criação de montarias aquáticas e peças que funcionam dos dois lados da água.",
+      "tension": "Quem vive na superfície quer pontos de embarque onde hoje há cultivo.",
+      "access": "Plataformas de troca e guias; visita não exige conhecer toda a cultura."
+    },
+    {
+      "id": "patio_cisternas",
+      "name": "Pátio das Cisternas",
+      "region": "Shasmoe: faixa fértil",
+      "residents": 83,
+      "composition": {
+        "Azarketi": 44,
+        "Human": 28,
+        "Halfling": 11
+      },
+      "ordinaryLife": "Manutenção de água, cozinhas partilhadas e aulas de natação.",
+      "tension": "Uma disputa de irrigação coloca moradia e colheita em competição.",
+      "access": "Vias de superfície, acomodações úmidas e horários de manutenção anunciados."
+    },
+    {
+      "id": "segunda_luz",
+      "name": "Rua da Segunda Luz",
+      "region": "InverséeMonte",
+      "residents": 58,
+      "composition": {
+        "Fetchling": 40,
+        "Dwarf": 10,
+        "Human": 8
+      },
+      "ordinaryLife": "Tecelagem, desenho, conservação de materiais e pequenas apresentações de sombra.",
+      "tension": "A vizinhança discute a iluminação de uma passagem compartilhada.",
+      "access": "Acesso urbano; ninguém ganha direito de entrar em casas por enxergar no escuro."
+    },
+    {
+      "id": "chao_sal",
+      "name": "Chão de Sal",
+      "region": "Interior seco de Terastera",
+      "residents": 112,
+      "composition": {
+        "Kholo": 68,
+        "Human": 38,
+        "Orc": 6
+      },
+      "ordinaryLife": "Cultivo resistente, reparo de arreios e partilha de água entre famílias.",
+      "tension": "O custo da viagem e o sustento de quem fica são repartidos de modo desigual.",
+      "access": "Paradas negociadas e visitas recebidas por moradores, sem exigir uma linhagem."
+    },
+    {
+      "id": "pomar_nomes",
+      "name": "Pomar dos Nomes Guardados",
+      "region": "Vales de Terastera",
+      "residents": 76,
+      "composition": {
+        "Kitsune": 33,
+        "Human": 27,
+        "Elf": 16
+      },
+      "ordinaryLife": "Cultivo de frutos, retratos e correspondência entre pessoas com nomes públicos e domésticos.",
+      "tension": "Um visitante exige identificar todos pela forma de origem.",
+      "access": "Anfitriões e espaços públicos; confidências pessoais não entram num censo visível."
+    },
+    {
+      "id": "pedra_oca",
+      "name": "Pedra Oca",
+      "region": "InverséeMonte: galerias periféricas",
+      "residents": 108,
+      "composition": {
+        "Kobold": 73,
+        "Dwarf": 24,
+        "Human": 11
+      },
+      "ordinaryLife": "Produção de ferragens e manutenção de passagens baixas, com salas para visitantes maiores.",
+      "tension": "Proteção de um patrono pode custar autonomia comercial.",
+      "access": "Guias locais, percursos baixos ou salas externas; ferramentas compatíveis à venda."
+    },
+    {
+      "id": "varzea_esteiras",
+      "name": "Várzea das Esteiras",
+      "region": "Terras úmidas de Terastera",
+      "residents": 96,
+      "composition": {
+        "Lizardfolk": 61,
+        "Tripkee": 14,
+        "Human": 21
+      },
+      "ordinaryLife": "Cerâmica, pesca e marcação das cheias em tecidos que passam entre casas.",
+      "tension": "Um desvio do canal protege um grupo e ameaça outro.",
+      "access": "Esteiras, barcos e passagens que mudam com a água, informadas antes de partir."
+    },
+    {
+      "id": "vozes_baixas",
+      "name": "Enseada das Vozes Baixas",
+      "region": "Litoral de Terastera",
+      "residents": 88,
+      "composition": {
+        "Merfolk": 52,
+        "Athamaru": 22,
+        "Azarketi": 14
+      },
+      "ordinaryLife": "Viveiros, oficinas submersas e espaços de troca com a superfície.",
+      "tension": "O novo atracadouro exclui quem depende de água para se deslocar.",
+      "access": "Barcos, plataformas alagadas e intérpretes; equipamento terrestre pode ser contratado."
+    },
+    {
+      "id": "patio_curvas",
+      "name": "Pátio das Curvas",
+      "region": "InverséeMonte",
+      "residents": 64,
+      "composition": {
+        "Minotaur": 28,
+        "Dwarf": 20,
+        "Human": 16
+      },
+      "ordinaryLife": "Construção de portas, mapas táteis e melhoria de pátios e caminhos.",
+      "tension": "Uma reforma privada bloqueia a evacuação de vizinhos.",
+      "access": "Entradas amplas e passagens comunitárias, com distinção clara de áreas privadas."
+    },
+    {
+      "id": "pedras_quentes",
+      "name": "Terraço das Pedras Quentes",
+      "region": "Regiões quentes de Terastera",
+      "residents": 79,
+      "composition": {
+        "Nagaji": 31,
+        "Human": 26,
+        "Elf": 12,
+        "Leshy": 10
+      },
+      "ordinaryLife": "Jardins, registros de promessas e ensino de práticas de concentração.",
+      "tension": "Alguns antigos juramentos são usados contra pessoas que desejam partir.",
+      "access": "Pátio público, convidados e pessoas de fé diferente; desacordo não fecha toda visita."
+    },
+    {
+      "id": "muitos_bolsos",
+      "name": "Entreposto dos Muitos Bolsos",
+      "region": "Shasmoe: estradas de mercado",
+      "residents": 132,
+      "composition": {
+        "Ratfolk": 84,
+        "Human": 31,
+        "Halfling": 17
+      },
+      "ordinaryLife": "Armazenamento, pequenos consertos e alojamento para gente em trânsito.",
+      "tension": "Abrir mais depósitos pode reduzir a privacidade de quem mora ali.",
+      "access": "Mercado público e contratos de guarda; corredores domésticos exigem convite."
+    },
+    {
+      "id": "segundo_comeco",
+      "name": "Arquivo do Segundo Começo",
+      "region": "Vales de Terastera",
+      "residents": 54,
+      "composition": {
+        "Samsaran": 17,
+        "Human": 19,
+        "Elf": 12,
+        "Gnome": 6
+      },
+      "ordinaryLife": "Registro de testemunhos, cultivo, ensino e famílias de várias gerações.",
+      "tension": "Memórias de outra vida são tratadas como dívida por alguns visitantes.",
+      "access": "Consulta acompanhada, versões contraditórias preservadas e possibilidade de recusar perguntas íntimas."
+    },
+    {
+      "id": "penas_escritas",
+      "name": "Posto das Penas Escritas",
+      "region": "Estradas da Utopía de Ralph",
+      "residents": 71,
+      "composition": {
+        "Tengu": 26,
+        "Human": 23,
+        "Halfling": 22
+      },
+      "ordinaryLife": "Mensagens, intérpretes, conservação de papel e trocas de notícia.",
+      "tension": "Um contrato importante chegou em duas traduções incompatíveis.",
+      "access": "Chegada pela estrada e balcão público; mensagens privadas continuam privadas."
+    },
+    {
+      "id": "folha_agua",
+      "name": "Folha Sobre Água",
+      "region": "Terras úmidas de Terastera",
+      "residents": 92,
+      "composition": {
+        "Tripkee": 49,
+        "Lizardfolk": 22,
+        "Human": 21
+      },
+      "ordinaryLife": "Casas suspensas, pesca, hortas e ensino de travessias vegetais.",
+      "tension": "Uma ponte para corpos maiores ameaça os apoios das casas.",
+      "access": "Guias, passarelas próprias ou pequenos barcos, com escolha de trajeto."
+    },
+    {
+      "id": "porta_baixa",
+      "name": "Porta Baixa",
+      "region": "Colinas habitadas de Terastera",
+      "residents": 55,
+      "composition": {
+        "Shoony": 28,
+        "Human": 17,
+        "Halfling": 10
+      },
+      "ordinaryLife": "Pomares, mobiliário e trabalho compartilhado com vizinhos.",
+      "tension": "Um favor antigo se tornou uma cobrança de trabalho recorrente.",
+      "access": "Estrada, oficinas e hospedagem adaptada; visitantes grandes têm soluções próprias."
+    },
+    {
+      "id": "clareira_lanternas",
+      "name": "Clareira das Lanternas",
+      "region": "Arredores naturais",
+      "residents": 39,
+      "composition": {
+        "Sprite": 32,
+        "Leshy": 5,
+        "Gnome": 2
+      },
+      "ordinaryLife": "Casas minúsculas, lanternas e lugares para receber amigos maiores.",
+      "tension": "Um evento feito sem consulta obstrui as entradas usadas pelos moradores.",
+      "access": "Pontos de visita em escala mista; não é necessário reduzir o tamanho para conversar."
+    }
+  ],
+  "anchorCharacters": [
+    {
+      "id": "anadi_01",
+      "name": "Crispa do Fio Claro",
+      "ancestry": "Anadi",
+      "context": "Costureira que visita a Várzea das Esteiras.",
+      "wants": "Reabrir seu ateliê e decidir a quem apresentar sua forma aracnídea.",
+      "knows": [
+        "A própria identidade e as pessoas a quem a revelou.",
+        "As condições de três encomendas que aceitou."
+      ],
+      "doesNotKnow": [
+        "A população total de anadi.",
+        "Quem repetiu um rumor fora de sua presença."
+      ],
+      "lifeBeyondConflict": "Gosta de aperfeiçoar capas para chuva e ensina uma aprendiz que não é anadi."
+    },
+    {
+      "id": "automaton_01",
+      "name": "Brasa das Hortas",
+      "ancestry": "Automaton",
+      "context": "Cuida de um pequeno terreno arrendado próximo de oficinas de InverséeMonte.",
+      "wants": "Conseguir um arrendamento que reconheça seu próprio nome.",
+      "knows": [
+        "Seu acordo atual e a pessoa que troca peças de seu corpo.",
+        "A localização do terreno e seus vizinhos."
+      ],
+      "doesNotKnow": [
+        "A história completa de quem fabricou seu núcleo.",
+        "O motivo do fechamento de Lorick."
+      ],
+      "lifeBeyondConflict": "Experimenta cultivar flores em recipientes quebrados; pode contratar ajuda sem oferecer uma missão sobre a própria origem."
+    },
+    {
+      "id": "poppet_01",
+      "name": "Dorna Fio-Manso",
+      "ancestry": "Poppet",
+      "context": "Ajuda a fabricar instrumentos em uma oficina compartilhada.",
+      "wants": "Assinar uma encomenda como artesã independente.",
+      "knows": [
+        "A origem da etiqueta presa à sua roupa.",
+        "O processo de construção dos instrumentos que conhece."
+      ],
+      "doesNotKnow": [
+        "O que seu antigo criador pensa no presente.",
+        "Como surgiram todos os outros bonecos vivos."
+      ],
+      "lifeBeyondConflict": "Quer compor uma peça curta e tem um desacordo comum com uma colega sobre dividir o espaço."
+    },
+    {
+      "id": "skeleton_01",
+      "name": "Orven dos Recados",
+      "ancestry": "Skeleton",
+      "context": "Transporta mensagens entre conhecidos em estradas habitadas.",
+      "wants": "Ser pago pelo trabalho atual, com ou sem reconhecimento de sua vida anterior.",
+      "knows": [
+        "As rotas que percorreu.",
+        "Memórias pessoais específicas, algumas incertas."
+      ],
+      "doesNotKnow": [
+        "O passado de toda ossada que encontra.",
+        "Quem é o destinatário real de uma carta lacrada."
+      ],
+      "lifeBeyondConflict": "Tem amizade com uma cozinheira e escolheu colecionar pequenas sinetas."
+    },
+    {
+      "id": "android_01",
+      "name": "Tessa do Limiar",
+      "ancestry": "Android",
+      "context": "Encadernadora ligada a um mercado de Shasmoe.",
+      "wants": "Encontrar um modo de cuidar das marcas que surgiram em sua mão.",
+      "knows": [
+        "Seu corpo, seu trabalho e os episódios em que sentiu a alteração.",
+        "Quem já viu essas marcas."
+      ],
+      "doesNotKnow": [
+        "A função original da câmara de onde veio.",
+        "O que acontece no interior de RegalisFundios."
+      ],
+      "lifeBeyondConflict": "Discute capas, prazos e decoração com clientes; gosta de manter um livro de desenhos sem texto."
+    },
+    {
+      "id": "ghoran_01",
+      "name": "Amba de Vidro",
+      "ancestry": "Ghoran",
+      "context": "Vive entre uma horta e a casa de amigos na faixa fértil de Shasmoe.",
+      "wants": "Assegurar um lugar futuro para replantio por acordo, sem comprar obediência.",
+      "knows": [
+        "As estações que viveu naquele terreno.",
+        "A localização de sua própria semente."
+      ],
+      "doesNotKnow": [
+        "O avanço futuro do frio.",
+        "A história não presenciada da Guerra dos 3."
+      ],
+      "lifeBeyondConflict": "Quer aprender um instrumento e às vezes prefere uma tarde de conversa a qualquer investigação."
+    },
+    {
+      "id": "yaksha_01",
+      "name": "Iore da Passagem",
+      "ancestry": "Yaksha",
+      "context": "Mantém um compromisso junto de uma travessia usada por moradores.",
+      "wants": "Reinterpretar um voto que passou a favorecer quem cobra a passagem.",
+      "knows": [
+        "A promessa que assumiu.",
+        "O que viu ocorrer na travessia."
+      ],
+      "doesNotKnow": [
+        "A vontade universal dos deuses.",
+        "Os objetivos privados de todos os viajantes."
+      ],
+      "lifeBeyondConflict": "Tem vínculos com famílias que atravessam o lugar e pode querer acompanhá-las quando decidir partir."
+    },
+    {
+      "id": "surki_01",
+      "name": "Velu",
+      "ancestry": "Surki",
+      "context": "Mora próximo de uma oficina que mudou recentemente sua produção.",
+      "wants": "Encontrar um ambiente adequado e escolher a próxima adaptação corporal.",
+      "knows": [
+        "A ressonância que percebeu antes e depois da mudança.",
+        "A própria experiência recente de metamorfose."
+      ],
+      "doesNotKnow": [
+        "Quem lançou todo efeito mágico no edifício.",
+        "Se uma ressonância distante indica uma pessoa ou objeto."
+      ],
+      "lifeBeyondConflict": "Aprende a preparar tintas que pessoas de vários povos conseguem enxergar bem."
+    }
+  ],
+  "heritageReferences": [
+    {
+      "heritage": "Aiuvarin",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=69"
+    },
+    {
+      "heritage": "Dromaar",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=70"
+    },
+    {
+      "heritage": "Ardande",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=57"
+    },
+    {
+      "heritage": "Changeling",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=67"
+    },
+    {
+      "heritage": "Dhampir",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=85"
+    },
+    {
+      "heritage": "Dragonblood",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=86"
+    },
+    {
+      "heritage": "Duskwalker",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=87"
+    },
+    {
+      "heritage": "Fadrim",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=106"
+    },
+    {
+      "heritage": "Hungerseed",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=94"
+    },
+    {
+      "heritage": "Ifrit",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=33"
+    },
+    {
+      "heritage": "Nephilim",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=68"
+    },
+    {
+      "heritage": "Oread",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=34"
+    },
+    {
+      "heritage": "Suli",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=35"
+    },
+    {
+      "heritage": "Sylph",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=36"
+    },
+    {
+      "heritage": "Talos",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=58"
+    },
+    {
+      "heritage": "Undine",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=37"
+    },
+    {
+      "heritage": "Beastkin",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=29"
+    },
+    {
+      "heritage": "Reflection",
+      "url": "https://2e.aonprd.com/Ancestries.aspx?ID=97"
+    }
+  ]
+}

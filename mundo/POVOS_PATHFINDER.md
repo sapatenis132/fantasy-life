@@ -24,7 +24,7 @@ Anadi, Android, Automaton, Awakened Animal, Conrasu, Dragonet, Fleshwarp, Ghoran
 
 ## Como integrar a Terastera
 
-O catálogo de povos é a base escolhida pelo autor. História, culturas, distribuição territorial, origens locais e relações ainda precisam ser desenvolvidas para Terastera. A adoção das ancestralidades não estabelece que os países, guerras, deuses e acontecimentos de Golarion façam parte do nosso cenário.
+O catálogo de povos é a base escolhida pelo autor. A pedido dele, a versão 1.0 da expansão foi desenvolvida em `POVOS_CONVIVENCIA_E_DESIGN.md` e `POVOS_CATALOGO_DESENVOLVIDO.md`, com dados em `POVOS_EXPANSAO.json`. Essa versão propõe culturas, integração, comunidades, populações e situações para Terastera. Detalhes de mapa, magia e implementação continuam em preparação. A adoção das ancestralidades não estabelece que os países, guerras, deuses e acontecimentos de Golarion façam parte do nosso cenário.
 
 As categorias da lista são as da fonte. O autor acrescentou uma diretriz própria de população em 28/11/2026, registrada abaixo. A distribuição por reino, as quantidades de cada povo, a frequência de encontros e os detalhes da criação ainda serão projetados. Uma categoria de referência não fornece uma porcentagem de nascimento ou sorteio.
 
@@ -44,7 +44,7 @@ O autor propôs que, **além do jogador, muitas das raças raras não passam de 
 
 “Até dez” se refere a muitas raças raras individualmente; não é uma soma de todas as raças raras. A formulação também não impõe esse limite a todas elas. O jogador é uma exceção possível e fica fora dessa contagem de NPCs; isso não estabelece que seja uma figura conhecida, escolhida ou destinada a uma missão.
 
-A escala geográfica exata da contagem ainda não foi explicitada — continente, mundo ou outra delimitação. A raridade deve ser percebida no cenário, sem fixar cotas independentes por cidade, encontro ou região que multipliquem artificialmente a população total. A localização de cada pessoa, as causas dessa escassez e as origens dos pequenos povoados ficam para a expansão.
+A escala geográfica não foi explicitada pelo autor. A expansão 1.0 adotou Terastera inteira no início da campanha como hipótese de trabalho, sempre excluindo o jogador. A raridade deve ser percebida no cenário, sem fixar cotas independentes por cidade, encontro ou região que multipliquem artificialmente a população total. A localização de cada pessoa, as causas dessa escassez e as origens dos pequenos povoados ficam para a expansão.
 
 ### Implicações propostas para desenvolver depois
 
@@ -54,11 +54,11 @@ A escala geográfica exata da contagem ainda não foi explicitada — continente
 - Distribuir conhecimento conforme a experiência de cada pessoa. Alguém pode nunca ter encontrado um membro de uma raça rara; identificação, curiosidade ou outras reações dependem do contexto. Não atribuir a todos o censo real ou a identidade do jogador.
 - A raridade da população e as regras de escolha do personagem são questões distintas. Esta diretriz não cria sorteio obrigatório, custo de desbloqueio ou punição automática pela escolha de um povo raro.
 
-São propostas de continuidade e geração para uma implementação futura. Não há lista nominal, censo por raça, quota de dez aplicada a todas as raras ou gerador demográfico implementado nesta entrega. A decisão do autor vale como base de mundo, enquanto os detalhes são desenvolvidos.
+A expansão 1.0 detalha essas diretrizes: 54 perfis, 16 comunidades e uma proposta de 293 NPCs raros, com 16 das 23 ancestralidades raras em até dez indivíduos por raça. Oito personagens têm fichas de âncora; as demais pessoas ainda precisam de individualização antes de entrar em cena. Os números são proposta desenvolvida pelo assistente a pedido do autor, não máximos biológicos nem informação pública. Nenhum gerador demográfico foi implementado no jogo.
 
 ## Ancestralidade e herança
 
-A fonte distingue ancestralidades de [heranças versáteis](https://2e.aonprd.com/Ancestries.aspx?Versatile=true). Aiuvarin e Dromaar, por exemplo, aparecem no índice de heranças, assim como Nephilim em outra categoria de raridade. Essas opções não devem ser contadas como ancestralidades adicionais nesta lista de 54. Sua adaptação e as combinações possíveis serão tratadas como uma camada própria; o autor ainda não detalhou esse recorte.
+A fonte distingue ancestralidades de [heranças versáteis](https://2e.aonprd.com/Ancestries.aspx?Versatile=true). Aiuvarin e Dromaar, por exemplo, aparecem no índice de heranças, assim como Nephilim em outra categoria de raridade. Essas opções não devem ser contadas como ancestralidades adicionais nesta lista de 54. Sua adaptação ganhou uma camada própria na expansão 1.0: 18 direções de herança, distintas do censo das 54 ancestralidades. Combinações, efeitos e acesso de criação ainda serão conciliados com magia e implementação.
 
 ## Convivência e continuidade
 
@@ -66,4 +66,15 @@ A apresentação dos reinos continua válida: governos e presenças predominante
 
 A correção de tom feita pelo autor também permanece: trajetórias tranquilas, violentas, de horror ou exploração não ficam associadas obrigatoriamente a um país. As escolhas interagem com circunstâncias e reações locais coerentes.
 
-O catálogo de povos do bloco 2 está definido por referência. Detalhes de convivência podem ser desenvolvidos conforme a base dos reinos; o próximo tema sugerido é magia, habilidades, talentos e dons. Os povos novos ainda não estão no jogo e não houve alteração de regras, calendário, HUD, criação ou saves.
+O bloco 2 conta com uma expansão de design 1.0, desenvolvida sobre a base dos reinos. O próximo tema de base é magia, habilidades, talentos e dons. Os povos novos ainda não estão no jogo e não houve alteração de regras, calendário, HUD, criação ou saves.
+
+## Ler e verificar a expansão
+
+Começar por `POVOS_CONVIVENCIA_E_DESIGN.md`; consultar as fichas em `POVOS_CATALOGO_DESENVOLVIDO.md`. Cada ficha possui fonte e distingue referência de adaptação.
+
+```sh
+node mundo/scripts/gerar_catalogo_povos.mjs
+node mundo/scripts/verificar_povos.mjs
+```
+
+O primeiro comando gera somente o catálogo documental a partir dos dados; o segundo audita cobertura, fontes, populações e comunidades. Evidência em `evidencias/POVOS_AUDITORIA_1_0.json`.

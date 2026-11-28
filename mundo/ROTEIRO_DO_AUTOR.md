@@ -26,6 +26,8 @@ Uma ideia pode ser definitiva, uma possibilidade ou uma lenda do mundo. Quando e
 
 **Escala populacional recebida em 28/11/2026:** muitas raças raras têm até dez indivíduos da própria raça além do jogador; algumas incomuns possuem pequenos povoados. Números, exceções e distribuição ainda serão desenvolvidos. Essa base já está registrada e não exige um censo completo do autor para continuar.
 
+**Expansão desenvolvida em 28/11/2026 a pedido do autor:** `POVOS_CONVIVENCIA_E_DESIGN.md` e `POVOS_CATALOGO_DESENVOLVIDO.md`. Há 54 fichas, 16 comunidades, oito personagens e 12 situações, com heranças e uma proposta de censo. O autor pode seguir para o bloco 3 ou ajustar qualquer parte dessa versão de trabalho.
+
 **O que trazer:** quais povos existem e o que distingue os que considera importantes. Aparência, longevidade aproximada, particularidades e formas de convivência que você queira estabelecer. Como é viver entre outros povos? Há preconceitos, alianças ou diferenças regionais relevantes?
 
 **O que já temos:** humanos, elfos, anões e halflings citados na base. A presença de demônios em RegalisFundios permanece um rumor. A descrição de um reino não determina que só um povo possa morar nele.

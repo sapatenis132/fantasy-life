@@ -47,4 +47,4 @@ Distinguir tempo real do jogador, tempo do calendário e investimento necessári
 
 ## Continuidade da preparação
 
-A base do bloco 1 está recebida e registrada; pode ser aprofundada durante a expansão. O catálogo do bloco 2 também foi recebido: povos de Pathfinder como referência, em `POVOS_PATHFINDER.md`. O próximo bloco sugerido ao autor é **magia, habilidades, talentos e dons**. Diferenças locais entre povos e contexto da região ainda serão desenvolvidos. A expansão mecânica da 1.6 continua posterior à preparação e revisão da região.
+A base do bloco 1 está recebida e registrada; pode ser aprofundada durante a expansão. O catálogo do bloco 2 também foi recebido: povos de Pathfinder como referência, em `POVOS_PATHFINDER.md`. O próximo bloco sugerido ao autor é **magia, habilidades, talentos e dons**. As diferenças locais entre povos receberam uma expansão de design 1.0 em `POVOS_CONVIVENCIA_E_DESIGN.md`. O contexto da região e a implementação ainda serão conciliados com as próximas bases. A expansão mecânica da 1.6 continua posterior à preparação e revisão da região.

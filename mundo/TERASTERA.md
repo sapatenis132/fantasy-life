@@ -132,6 +132,12 @@ Em 28/11/2026, o autor acrescentou uma diretriz populacional: muitas raças rara
 
 Origens nacionais e regras de convivência locais continuam abertas. A presença de um povo no catálogo tampouco confirma boatos específicos, como os relatos sobre demônios em RegalisFundios.
 
+## Expansão de trabalho dos povos — 28/11/2026
+
+Sob a autorização do autor para desenvolver o restante, foram elaborados perfis para os 54 povos, 18 direções de herança, 16 comunidades mistas, oito personagens de referência e 12 situações. Ler `POVOS_CONVIVENCIA_E_DESIGN.md` e `POVOS_CATALOGO_DESENVOLVIDO.md`.
+
+Essa expansão propõe o censo inicial para Terastera inteira, excluindo o jogador: 293 NPCs raros, com 16 das 23 ancestralidades em até dez indivíduos por povo. As novas culturas, localidades e números são desenvolvimento do assistente sobre a base do autor; permanecem distinguíveis dos fatos que ele forneceu. Os dados não confirmam o interior de Lorick ou RegalisFundios, nem ligam automaticamente os povos à Guerra dos 3.
+
 ## Situação do protótipo existente
 
 Ponteclara, seus moradores e o Moinho Afogado continuam preservados no código e nos saves. **Sua posição em Terastera e seu papel no cenário definitivo estão em revisão narrativa.** Ainda não foi escolhido um reino para a vila, nem confirmado que seu moinho esteja ligado a qualquer mistério continental.
