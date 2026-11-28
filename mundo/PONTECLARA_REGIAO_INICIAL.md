@@ -4,7 +4,7 @@
 
 ## Uma região para escolher uma vida
 
-**Decisão de trabalho desta expansão:** Ponteclara fica no **Vale das Várzeas, faixa fértil meridional de Shasmoe**. O lugar é uma vila de passagem e trabalho, com campos, bosque, canais e um rio. A frio moderado chega em noites irregulares; as plantações produtivas atraem comércio e disputa. A vila não resume toda Shasmoe nem é isolada de seu poder: contratos de terra, abastecimento e escravidão existem na região mais ampla. A primeira fatia não começa impondo uma missão política ou propriedade de outra pessoa ao protagonista.
+**Decisão de trabalho desta expansão:** Ponteclara fica no **Vale das Várzeas, faixa fértil meridional de Shasmoe**. O lugar é uma vila de passagem e trabalho, com campos, bosque, canais e um rio. O frio moderado chega em noites irregulares; as plantações produtivas atraem comércio e disputa. A vila não resume toda Shasmoe nem é isolada de seu poder: contratos de terra, abastecimento e escravidão existem na região mais ampla. A primeira fatia não começa impondo uma missão política ou propriedade de outra pessoa ao protagonista.
 
 A população total e sua composição exata ficam abertas até o mapa de habitação; os moradores abaixo não são um censo da vila. A paisagem dá contraste: telhados úmidos, vozes do mercado, cobertura de hortas, reflexos azuis no rio e um bosque que escurece antes da praça. O jogador pode passar a noite conversando, aceitar trabalho de manhã e explorar quando tiver um motivo. Não existe obrigação de resolver o moinho antes de cozinhar, estudar ou sair da região.
 

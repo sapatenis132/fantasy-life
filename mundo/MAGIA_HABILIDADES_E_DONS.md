@@ -127,7 +127,7 @@ Escolher talento não é escolher bônus obrigatório de dano. Proposta: primeir
 
 ## Traços e dons
 
-**Traços propostos:** Observador, Sociável e Persistente permanecem; acrescentam-se Cauteloso, Ousado, Metódico, Curioso e Compassivo. Cada um abre uma leitura ou uma forma de abordagem. Cauteloso percebe uma rota de recuo; Ousado pode tomar iniciativa; Metódico prepara uma verificação; Curioso nota oportunidade experimental. Nenhum força medo, bondade ou comportamento. Traits não são um segundo catálogo de perícias nem dão bônus empilháveis em toda escolha. O jogador pode agir contra uma tendência e mudar a descrição ao longo da vida.
+**Traços propostos:** Observador, Sociável e Persistente permanecem; acrescentam-se Cauteloso, Ousado, Metódico, Curioso e Compassivo. Cada um abre uma leitura ou uma forma de abordagem. Cauteloso percebe uma rota de recuo; Ousado pode tomar iniciativa; Metódico prepara uma verificação; Curioso nota oportunidade experimental. Nenhum força medo, bondade ou comportamento. Traços não são um segundo catálogo de perícias nem dão bônus empilháveis em toda escolha. O jogador pode agir contra uma tendência e mudar a descrição ao longo da vida.
 
 | Dom | Possibilidade singular | Limite explícito |
 |---|---|---|
