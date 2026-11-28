@@ -1,0 +1,164 @@
+{
+  "date": "2026-11-28",
+  "environment": "Chrome remoto, revisão isolada no GitHub Pages",
+  "layoutObservedOn": "0.7.0",
+  "patchUnderReview": "0.7.1 verificada",
+  "hardwareEmulation": false,
+  "layouts": [
+    {
+      "frame": [
+        320,
+        568
+      ],
+      "clientWidth": 305,
+      "scrollWidth": 305,
+      "titleY": 170.328125,
+      "narrativeY": 220.453125,
+      "narrativeBottom": 302.015625,
+      "headerHeight": 108.03125,
+      "needTargetHeights": [
+        44,
+        44,
+        44,
+        44
+      ]
+    },
+    {
+      "frame": [
+        360,
+        640
+      ],
+      "clientWidth": 345,
+      "scrollWidth": 345,
+      "titleY": 189.4375,
+      "narrativeY": 239.5625,
+      "narrativeBottom": 321.125,
+      "headerHeight": 109.140625,
+      "needTargetHeights": [
+        44,
+        44,
+        44,
+        44
+      ]
+    },
+    {
+      "frame": [
+        412,
+        915
+      ],
+      "clientWidth": 412,
+      "scrollWidth": 412,
+      "titleY": 189.4375,
+      "narrativeY": 239.5625,
+      "narrativeBottom": 321.125,
+      "headerHeight": 109.140625,
+      "needTargetHeights": [
+        44,
+        44,
+        44,
+        44
+      ]
+    },
+    {
+      "frame": [
+        1280,
+        800
+      ],
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "titleY": 110.296875,
+      "narrativeY": 166.796875,
+      "narrativeBottom": 193.984375,
+      "headerHeight": 0
+    }
+  ],
+  "maps": [
+    {
+      "frame": [
+        320,
+        568
+      ],
+      "clientWidth": 305,
+      "dialog": [
+        265,
+        511.1875
+      ],
+      "targets": 3,
+      "targetsOverlap": false,
+      "minimumTargetHeight": 62.15625
+    },
+    {
+      "frame": [
+        360,
+        640
+      ],
+      "clientWidth": 345,
+      "dialog": [
+        305,
+        564.375
+      ],
+      "targets": 3,
+      "targetsOverlap": false,
+      "minimumTargetHeight": 45.4375
+    },
+    {
+      "frame": [
+        412,
+        915
+      ],
+      "clientWidth": 397,
+      "dialog": [
+        357,
+        616.375
+      ],
+      "targets": 3,
+      "targetsOverlap": false,
+      "minimumTargetHeight": 45.4375
+    }
+  ],
+  "observedFlow": [
+    "criação com seed 42 e recursos iniciais",
+    "praça e oficina",
+    "aula Mãos livres",
+    "duas pistas nos canais",
+    "reparo da comporta",
+    "relato presencial a Sabela",
+    "11:15 e 22 moedas",
+    "reload mantém estado e cena atual",
+    "Tule informa seu horário",
+    "Nara informa interesse",
+    "Ponte de conversa aprendida"
+  ],
+  "issueFound": "Às 12:55, a negociação de 30 minutos ainda aparecia disponível, embora Nara mudasse de lugar às 13h. Corrigida antes do custo na 0.7.1.",
+  "mainPlayerUsedForTests": false,
+  "localBrowserExecution": "indisponível: wrapper sem binário, download 403; não contado como teste passado",
+  "limits": [
+    "Não é Android físico.",
+    "Não comprova cinquenta horas, diversão ou equilíbrio.",
+    "A apresentação em execução e pagamentos musicais têm cobertura automatizada; observação remota registra apenas o percurso realmente realizado."
+  ],
+  "patchVerified": {
+    "version": "0.7.1",
+    "commit": "e44f9fa00260c9848aa2a72941198109b4125c29",
+    "workflow": "https://github.com/sapatenis132/fantasy-life/actions/runs/46200611762",
+    "sameCharacterPreserved": true,
+    "before": {
+      "time": "12:55",
+      "coins": 22,
+      "negotiationDisabled": true,
+      "reasonVisible": true
+    },
+    "after": {
+      "time": "13:40",
+      "coins": 19,
+      "show": "2/1/614 19:00–20:00",
+      "place": "patio",
+      "reloadPreservesState": true
+    },
+    "mainVersionObserved": "0.7.1",
+    "mainCharacterCreatedOrReplaced": false
+  },
+  "passed": true,
+  "exportCapture": "A captura do download pela automação expirou; nenhum arquivo remoto foi obtido e esse fluxo não é declarado aprovado em navegador.",
+  "layoutStylesUnchangedInPatch": true
+}

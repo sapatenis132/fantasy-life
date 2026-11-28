@@ -71,4 +71,10 @@ Publicação 0.6.0 confirmada: commit `698348550a927f461645da3690f6c921f20b5d6a`
 
 Primeira fatia da etapa 1.6. Gerar pelo comando canônico e verificar `node etapa_1_6/verificar.mjs`: 253 casos atuais e 14 históricos, sete trajetórias com recursos iniciais normais. Há revisão isolada em `/revisao-0-7/`, sem personagem de teste na chave principal. Recuperação 0.6 em `/legado-0-6/` usa chave de trabalho independente e lê o backup original sem alterá-lo.
 
-A confirmação do Pages e a inspeção de navegador serão registradas depois de observadas. O script opcional de Chromium local não pôde iniciar por binário ausente; tentativa de download recebeu 403. Isso não é evidência de layout aprovado. Código, migração e VM passaram nos testes; revisão remota é uma verificação separada.
+A 0.7.0 foi publicada no commit `b3ff5e70c05e14f690db6c7992e188b3a3e7d599`, [Pages concluído](https://github.com/sapatenis132/fantasy-life/actions/runs/46199929092). Revisão remota mediu três molduras móveis e uma larga, sem rolagem horizontal; percorreu ensino, investigação, reparo, relato e recuperação após reload. O Chromium local não iniciou por binário ausente e download 403; não é contado como teste local aprovado.
+
+## Correção 0.7.1 confirmada
+
+Commit `e44f9fa00260c9848aa2a72941198109b4125c29`, [Pages concluído com sucesso](https://github.com/sapatenis132/fantasy-life/actions/runs/46200611762). A entrada principal exibiu 0.7.1 em Arquivos. O mesmo personagem de revisão manteve 12:55 e 22 moedas após o patch, com negociação desativada antes de cobrar por falta de janela; no próximo local, o acordo terminou às 13:40 e 19 moedas. Agenda para 19–20h do dia seguinte e reload confirmados. Não houve criação ou substituição de personagem na chave principal.
+
+255 casos atuais e 14 históricos passaram após a correção; sete trajetórias sem conceder recursos. Detalhes e limites em `etapa_1_6/docs/VALIDACAO_INTERFACE.md`. Captura remota de download expirou e não é contada como exportação validada em navegador. Android físico e cinquenta horas continuam pendentes.
