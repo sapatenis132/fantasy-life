@@ -2,7 +2,7 @@ import {createEngine} from '../../etapa_1_3/src/motor.mjs';
 import {copy,check,integer,eligible} from '../../etapa_1_3/src/contrato.mjs';
 import {catalog} from './content.mjs';
 import {load as loadPrevious} from '../../etapa_1_5/src/life.mjs';
-import {createCommunity,communityNPCs,validateCommunity,settleCommunity,communityBoundary,afterCommunityChoice,communityScene,communityView} from './community.mjs';
+import {createCommunity,communityNPCs,validateCommunity,settleCommunity,communityBoundary,afterCommunityChoice,communityScene,communityView,participantWindowReason} from './community.mjs';
 import {catalog as legacyCatalog} from '../../etapa_1_3/content/fatia.mjs';
 import {PLACES,SKILLS,ORIGINS,RACES,TRAITS,GIFTS,path,calendar,npcPlace,ACTORS,contextFor,EDGES,edgeOpen,COMMUNITY_NPCS,NPC_RACES} from './world.mjs';
 const record=x=>x&&typeof x==='object'&&!Array.isArray(x);
@@ -122,7 +122,7 @@ export function createLife(seed=1,options={}){
  const gear={artesao:{kit_ferramentas:1},ervas:{racao:2,ervas:2},viajante:{corda:1,racao:1}}[p.origin];Object.assign(s.items,gear);
  synchronize(s);note(s,'arrival',`${p.name}, ${ORIGINS[p.origin].name.toLowerCase()}, começa uma nova vida em Ponteclara. O livro na mochila é apenas uma das possibilidades.`);return engine.load(engine.save(s));
 }
-export const act=(s,id,option)=>transact(s,t=>engine.act(t,id,option));
+export const act=(s,id,option)=>transact(s,t=>{const d=catalog.decisions.find(d=>d.id===id),o=d?.options.find(o=>o.id===option),reason=participantWindowReason(t,d,o);check(!reason,reason);engine.act(t,id,option);});
 export const choose=(s,option)=>transact(s,t=>engine.choose(t,{instance:t.pending.id,option}));
 export const travel=(s,to)=>transact(s,t=>{check(!t.pending&&t.target===null,'Conclua a situação atual antes de viajar.');const route=path(t.location,to,t);check(route,'O caminho ainda não está disponível.');t.life.route=route.legs;routeRun(t);});
 export const resume=s=>transact(s,t=>{if(t.target!==null)engine.resume(t);if(!t.pending&&t.target===null)routeRun(t);});
@@ -165,7 +165,7 @@ function reason(s,c){
 }
 export function view(s){
  const v=engine.view(s),l=s.life,c=calendar(s.day),p=l.identity;
- const describe=(d,o)=>{const definition=catalog.decisions.find(x=>x.id===d)?.options.find(x=>x.id===o.id);return {...o,detail:(definition?.detail||'')+(definition?.focusCost?` Foco disponível: ${s.life.community.focus}/2.`:'')||null,minutes:o.cost.days,reason:definition&&!eligible(s,definition.requires)?reason(s,definition.requires):o.reason};};
+ const describe=(d,o)=>{const decision=catalog.decisions.find(x=>x.id===d),definition=decision?.options.find(x=>x.id===o.id),windowReason=participantWindowReason(s,decision,definition);return {...o,enabled:o.enabled&&!windowReason,detail:(definition?.detail||'')+(definition?.focusCost?` Foco disponível: ${s.life.community.focus}/2.`:'')||null,minutes:o.cost.days,reason:windowReason||(definition&&!eligible(s,definition.requires)?reason(s,definition.requires):o.reason)};};
  const actions=v.actions.filter(d=>!d.id.startsWith('ir_')).map(d=>({...d,options:d.options.map(o=>describe(d.id,o))}));
  if(v.pending&&!v.pending.legacy)v.pending.options=v.pending.options.map(o=>describe(s.pending.decision,o));
  const people=Object.entries(s.npcs).filter(([,n])=>n.alive&&n.location===s.location).map(([id,n])=>({id,name:n.name,friend:!!s.flags[`amizade_${id}`]}));

@@ -37,6 +37,8 @@ Mãos livres e Calço geram um uso antes de domínio 60. Ponte de conversa nasce
 
 Foco tem capacidade 2 nesta fatia. O Calço gasta 1 ao executar os encaixes finais do reparo. É possível recuperar 1 com dez minutos de concentração no quarto ou nos cuidados, com custo normal de tempo e necessidades. A pausa não cura, paga ou gera XP. Não há nova barra permanente: Foco só aparece na ficha de habilidades e na alternativa que o utiliza.
 
+A correção 0.7.1 verifica, antes de cobrar qualquer iniciativa nova com participante local, se a pessoa ainda estará ali no fim da ação. A opção informa a saída e fica indisponível; ações antigas e trabalhos já em curso mantêm suas regras. Não altera o catálogo 3 ou o fingerprint, preservando também saves criados na 0.7.0.
+
 Uma aula de 45 min precisa caber no horário do professor. A janela é verificada antes de começar; ao concluir, exige a presença real, e não outra janela de 45 min futura. A mesma distinção evita invalidar um serviço musical já concluído a tempo. Interrupção, abandono e morte continuam usando o motor transacional existente: sem duplicar custo ou conceder resultado antes da conclusão.
 
 ## Interface e continuidade

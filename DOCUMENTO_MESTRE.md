@@ -1,6 +1,6 @@
 # Fantasy Life — documento mestre de design
 
-Versão jogável 0.7.0 · Atualizado em 28/11/2026. Nome de trabalho. Estado e decisões atuais prevalecem sobre GDDs históricos.
+Versão jogável 0.7.1 · Atualizado em 28/11/2026. Nome de trabalho. Estado e decisões atuais prevalecem sobre GDDs históricos.
 
 ## Identidade e prioridades
 
@@ -58,7 +58,7 @@ A água admite reparo com apoio e kit, reparo mágico com Calço, turnos consent
 
 Mãos livres e Calço oferecem primeiro uso antes de domínio 60; Ponte de conversa nasce de ouvir interesses. Foco tem capacidade 2 nesta fatia e recuperação explícita de dez minutos em lugar seguro, sem cura, renda ou XP. Aparece só na consulta e nas opções pertinentes. Até três atividades ficam em destaque, com restantes recolhidas; cena, diário separado e quatro necessidades persistentes são mantidos.
 
-Migração valida o catálogo anterior antes de converter. Mantém RNG, tempo, posses, escolhas e ações pagas interrompidas; nenhum kit retroativo. Backup antes da 0.7 e cópia 0.6 em chave própria. A bateria tem 253 casos atuais, 14 históricos e sete trajetórias; não demonstra cinquenta horas ou Android físico. Próxima fatia: S07 (horta/javali), decisões táticas, equipamento e retirada. Passado continua reservado.
+Migração valida o catálogo anterior antes de converter. Mantém RNG, tempo, posses, escolhas e ações pagas interrompidas; nenhum kit retroativo. Backup antes da 0.7 e cópia 0.6 em chave própria. A bateria tem 255 casos atuais, 14 históricos e sete trajetórias; não demonstra cinquenta horas ou Android físico. Próxima fatia: S07 (horta/javali), decisões táticas, equipamento e retirada. Passado continua reservado.
 
 ## Direção atual: viver um RPG pelo diário
 

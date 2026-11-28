@@ -1,6 +1,6 @@
 # Etapa 1.6 · Água e Vozes — primeira fatia
 
-28/11/2026 · Versão **0.7.0**, catálogo 3, dados de vida revisão 3. Continua o kernel 1.3 e os capítulos 1.4–1.5, preservados como fontes de migração. Esta é a primeira implementação da fundação do presente; combate tático e passado do mundo continuam fora desta entrega.
+28/11/2026 · Versão **0.7.1**, catálogo 3, dados de vida revisão 3. Continua o kernel 1.3 e os capítulos 1.4–1.5, preservados como fontes de migração. Esta é a primeira implementação da fundação do presente; combate tático e passado do mundo continuam fora desta entrega.
 
 ## O que jogar
 
@@ -17,7 +17,7 @@ node etapa_1_6/verificar.mjs
 node scripts/preparar-pages.mjs
 ```
 
-253 casos atuais e 14 históricos separados; sete trajetórias com ações e recursos iniciais normais, salvas em `evidencias/vidas/`. Contagens incluem regressões equivalentes das versões anteriores, não 253 situações narrativas novas. São 59 casos novos nesta fatia (42 de comunidade e 17 de interface), sobre os 194 anteriores.
+255 casos atuais e 14 históricos separados; sete trajetórias com ações e recursos iniciais normais, salvas em `evidencias/vidas/`. Contagens incluem regressões equivalentes das versões anteriores, não 255 situações narrativas novas. São 61 casos novos nesta fatia (43 de comunidade e 18 de interface), sobre os 194 anteriores.
 
 `scripts/validar-browser.mjs` é uma bateria opcional de Chromium/Playwright. Requer um Chromium funcional no executor; aceita `FANTASY_LIFE_CHROMIUM` para indicar o binário. O wrapper local encontrado nesta sessão não possuía o executável, e o download foi bloqueado pela rede. Isso não conta como teste de layout aprovado; a revisão remota é registrada separadamente em `docs/VALIDACAO_INTERFACE.md`.
 

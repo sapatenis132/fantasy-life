@@ -4,7 +4,7 @@ RPG de fantasia medieval textual em português, com exploração, aprendizado, r
 
 **[Jogar Fantasy Life](https://sapatenis132.github.io/fantasy-life/)**
 
-Versão **0.7.0 — Água e Vozes**, primeira fatia da etapa 1.6. A distribuição de água muda a produção e os caminhos da vila. Um espetáculo precisa conciliar repertório, pagamento e repouso: mudar o palco, fazer sessão curta ou negociar outro horário tem efeitos próprios. O evento ocorre mesmo sem o jogador; participar é opcional. Habilidades e relações oferecem maneiras de agir, sem missão principal obrigatória.
+Versão **0.7.1 — Água e Vozes**, primeira fatia da etapa 1.6. A distribuição de água muda a produção e os caminhos da vila. Um espetáculo precisa conciliar repertório, pagamento e repouso: mudar o palco, fazer sessão curta ou negociar outro horário tem efeitos próprios. O evento ocorre mesmo sem o jogador; participar é opcional. Habilidades e relações oferecem maneiras de agir, sem missão principal obrigatória.
 
 São 15 lugares jogáveis, quatro moradores novos, duas situações novas e três técnicas aprendidas antes de domínio. Mãos livres, Calço invisível e Ponte de conversa ligam formação a usos concretos. O Calço usa uma pequena reserva de Foco consultada em Habilidades. Combate tático, equipamento por slots e o catálogo inteiro de capacidades ainda estão no plano.
 
@@ -23,6 +23,6 @@ node etapa_1_6/verificar.mjs
 node scripts/preparar-pages.mjs
 ```
 
-Leia [etapa 1.6](etapa_1_6/README.md), `DOCUMENTO_MESTRE.md` e `PLANO_DE_CONTINUIDADE.md`. São 253 casos atuais e 14 históricos separados; sete trajetórias reprodutíveis sem inserir recursos. VM/DOM não mede layout, diversão ou cinquenta horas. Evidência de navegador e limites ficam em `etapa_1_6/docs/VALIDACAO_INTERFACE.md`.
+Leia [etapa 1.6](etapa_1_6/README.md), `DOCUMENTO_MESTRE.md` e `PLANO_DE_CONTINUIDADE.md`. São 255 casos atuais e 14 históricos separados; sete trajetórias reprodutíveis sem inserir recursos. VM/DOM não mede layout, diversão ou cinquenta horas. Evidência de navegador e limites ficam em `etapa_1_6/docs/VALIDACAO_INTERFACE.md`.
 
-Código e HTML das etapas anteriores continuam congelados para validar migração. O comando de publicação agora gera a 0.7.0; não executar builds antigos como gate atual, pois eles regeneram entradas históricas. Repositório específico: `sapatenis132/fantasy-life`.
+Código e HTML das etapas anteriores continuam congelados para validar migração. O comando de publicação agora gera a 0.7.1; não executar builds antigos como gate atual, pois eles regeneram entradas históricas. Repositório específico: `sapatenis132/fantasy-life`.

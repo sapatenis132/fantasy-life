@@ -14,7 +14,7 @@ const server=createServer(async(req,res)=>{
  try{const path=decodeURIComponent(new URL(req.url,'http://localhost').pathname),file=resolve(root,'.'+path+(path.endsWith('/')?'index.html':''));assert.ok(file.startsWith(root));res.setHeader('Content-Type',extname(file)==='.html'?'text/html; charset=utf-8':'application/octet-stream');res.end(await readFile(file));}catch{res.statusCode=404;res.end('Não encontrado');}
 });
 await new Promise(r=>server.listen(0,'127.0.0.1',r));
-const url=`http://127.0.0.1:${server.address().port}/`,browser=await chromium.launch({headless:true,...(process.env.FANTASY_LIFE_CHROMIUM?{executablePath:process.env.FANTASY_LIFE_CHROMIUM}:{}),args:['--no-sandbox']}),report={date:'2026-11-28',browser:'Chromium local headless',version:'0.7.0',layouts:[],flows:[],errors:[]};
+const url=`http://127.0.0.1:${server.address().port}/`,browser=await chromium.launch({headless:true,...(process.env.FANTASY_LIFE_CHROMIUM?{executablePath:process.env.FANTASY_LIFE_CHROMIUM}:{}),args:['--no-sandbox']}),report={date:'2026-11-28',browser:'Chromium local headless',version:'0.7.1',layouts:[],flows:[],errors:[]};
 function observe(page){page.on('pageerror',error=>report.errors.push(error.message));}
 const readState=page=>page.evaluate(key=>JSON.parse(localStorage.getItem(key)),KEY);
 const clickAction=(page,name)=>page.locator('#local-actions').getByRole('button',{name,exact:true}).click();

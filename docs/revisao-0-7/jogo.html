@@ -22,7 +22,7 @@
 <dialog id="people-panel" aria-labelledby="people-title"><div class="row dialog-heading"><h2 id="people-title">Pessoas</h2><button id="close-people" class="dialog-close" aria-label="Fechar pessoas">×</button></div><h3>Por aqui</h3><div id="people-here"></div><h3>Seus vínculos</h3><div id="contacts"></div></dialog>
 <dialog id="calendar-panel" aria-labelledby="calendar-title"><div class="row dialog-heading"><h2 id="calendar-title">Agenda</h2><button id="close-calendar" class="dialog-close" aria-label="Fechar agenda">×</button></div><div id="calendar"></div></dialog>
 <dialog id="diary-panel" aria-labelledby="diary-title"><div class="row dialog-heading"><h2 id="diary-title">Diário</h2><button id="close-diary" class="dialog-close" aria-label="Fechar diário">×</button></div><div class="tabs" aria-label="Diário"><button id="journal-memories-tab" aria-pressed="true">Lembranças</button><button id="journal-goals-tab" aria-pressed="false">Objetivos</button></div><div id="journal-memories"><p class="muted">Lembranças da sua jornada.</p><div id="diary"></div></div><div id="journal-goals" hidden></div></dialog>
-<dialog id="files" aria-labelledby="files-title"><div class="row dialog-heading"><h2 id="files-title">Arquivos e opções</h2><button id="close-files" class="dialog-close" aria-label="Fechar opções">×</button></div><div class="stack"><button id="export">Exportar personagem</button><label class="label">Importar personagem<input id="import" type="file" accept="application/json,.json"></label><button id="new-character">Criar outro personagem</button><div id="new-confirm" hidden><p>Exporte seu personagem antes de começar outro. O personagem atual só será substituído ao confirmar a criação.</p><button id="confirm-new">Abrir criação de personagem</button></div><a href="../legado-0-6/">Abrir cópia anterior a Água e Vozes (0.6.0)</a><a href="../legado-0-5/">Abrir cópia anterior ao capítulo do moinho (0.5.2)</a><a href="../legado/">Abrir laboratório anterior (0.4.1)</a><p class="muted">Fantasy Life 0.7.0 · Água e Vozes. Distribuição de água, música e repouso: aprender técnicas e ouvir pessoas muda as soluções. O Moinho Afogado permanece disponível. O combate completo continua em desenvolvimento.</p></div></dialog>
+<dialog id="files" aria-labelledby="files-title"><div class="row dialog-heading"><h2 id="files-title">Arquivos e opções</h2><button id="close-files" class="dialog-close" aria-label="Fechar opções">×</button></div><div class="stack"><button id="export">Exportar personagem</button><label class="label">Importar personagem<input id="import" type="file" accept="application/json,.json"></label><button id="new-character">Criar outro personagem</button><div id="new-confirm" hidden><p>Exporte seu personagem antes de começar outro. O personagem atual só será substituído ao confirmar a criação.</p><button id="confirm-new">Abrir criação de personagem</button></div><a href="../legado-0-6/">Abrir cópia anterior a Água e Vozes (0.6.0)</a><a href="../legado-0-5/">Abrir cópia anterior ao capítulo do moinho (0.5.2)</a><a href="../legado/">Abrir laboratório anterior (0.4.1)</a><p class="muted">Fantasy Life 0.7.1 · Água e Vozes. Distribuição de água, música e repouso: aprender técnicas e ouvir pessoas muda as soluções. O Moinho Afogado permanece disponível. O combate completo continua em desenvolvimento.</p></div></dialog>
 <script>
 (()=>{'use strict';
 const contract=(()=>{
@@ -1363,6 +1363,11 @@ function validateCommunity(s,check){
 function noticeWater(s){const w=s.life.community.water;if(w.discoveredAt===null){w.discoveredAt=s.day;w.dueAt=(Math.floor(s.day/1440)+2)*1440+1080;}}
 function futurePlace(s,id,t){return communityPlace(id,t,s.life.community.music);}
 function availableWindow(s,id,minutes){return !!s.npcs[id]?.alive&&s.npcs[id].location===s.location&&futurePlace(s,id,s.day+minutes)===s.location;}
+function participantWindowReason(s,d,o){
+ if(d?.domain!=='varzeas'||!o?.cost.days)return null;
+ for(const p of d.participants||[])if(p.local&&s.npcs[p.id]?.alive&&!availableWindow(s,p.id,o.cost.days))return `${s.npcs[p.id].name} sairá deste lugar antes de a ação terminar. Encontre a pessoa no próximo local ou horário; nenhum custo foi cobrado.`;
+ return null;
+}
 function settleCommunity(s){
  const c=s.life.community,w=c.water,m=c.music;
  if(w.dueAt!==null&&s.day>=w.dueAt&&w.ending===null)w.ending='racionamento';
@@ -1432,13 +1437,13 @@ function communityView(s){
  };
 }
 
-return {createCommunity,communityNPCs,validateCommunity,settleCommunity,communityBoundary,afterCommunityChoice,communityScene,communityView};})();
+return {createCommunity,communityNPCs,validateCommunity,settleCommunity,communityBoundary,afterCommunityChoice,communityScene,communityView,participantWindowReason};})();
 const life=(()=>{
 const {createEngine}=kernel;
 const {copy,check,integer,eligible}=contract;
 const {catalog}=content;
 const {load : loadPrevious}=life15;
-const {createCommunity,communityNPCs,validateCommunity,settleCommunity,communityBoundary,afterCommunityChoice,communityScene,communityView}=community;
+const {createCommunity,communityNPCs,validateCommunity,settleCommunity,communityBoundary,afterCommunityChoice,communityScene,communityView,participantWindowReason}=community;
 const {catalog : legacyCatalog}=legacy;
 const {PLACES,SKILLS,ORIGINS,RACES,TRAITS,GIFTS,path,calendar,npcPlace,ACTORS,contextFor,EDGES,edgeOpen,COMMUNITY_NPCS,NPC_RACES}=world;
 const record=x=>x&&typeof x==='object'&&!Array.isArray(x);
@@ -1558,7 +1563,7 @@ function createLife(seed=1,options={}){
  const gear={artesao:{kit_ferramentas:1},ervas:{racao:2,ervas:2},viajante:{corda:1,racao:1}}[p.origin];Object.assign(s.items,gear);
  synchronize(s);note(s,'arrival',`${p.name}, ${ORIGINS[p.origin].name.toLowerCase()}, começa uma nova vida em Ponteclara. O livro na mochila é apenas uma das possibilidades.`);return engine.load(engine.save(s));
 }
-const act=(s,id,option)=>transact(s,t=>engine.act(t,id,option));
+const act=(s,id,option)=>transact(s,t=>{const d=catalog.decisions.find(d=>d.id===id),o=d?.options.find(o=>o.id===option),reason=participantWindowReason(t,d,o);check(!reason,reason);engine.act(t,id,option);});
 const choose=(s,option)=>transact(s,t=>engine.choose(t,{instance:t.pending.id,option}));
 const travel=(s,to)=>transact(s,t=>{check(!t.pending&&t.target===null,'Conclua a situação atual antes de viajar.');const route=path(t.location,to,t);check(route,'O caminho ainda não está disponível.');t.life.route=route.legs;routeRun(t);});
 const resume=s=>transact(s,t=>{if(t.target!==null)engine.resume(t);if(!t.pending&&t.target===null)routeRun(t);});
@@ -1601,7 +1606,7 @@ function reason(s,c){
 }
 function view(s){
  const v=engine.view(s),l=s.life,c=calendar(s.day),p=l.identity;
- const describe=(d,o)=>{const definition=catalog.decisions.find(x=>x.id===d)?.options.find(x=>x.id===o.id);return {...o,detail:(definition?.detail||'')+(definition?.focusCost?` Foco disponível: ${s.life.community.focus}/2.`:'')||null,minutes:o.cost.days,reason:definition&&!eligible(s,definition.requires)?reason(s,definition.requires):o.reason};};
+ const describe=(d,o)=>{const decision=catalog.decisions.find(x=>x.id===d),definition=decision?.options.find(x=>x.id===o.id),windowReason=participantWindowReason(s,decision,definition);return {...o,enabled:o.enabled&&!windowReason,detail:(definition?.detail||'')+(definition?.focusCost?` Foco disponível: ${s.life.community.focus}/2.`:'')||null,minutes:o.cost.days,reason:windowReason||(definition&&!eligible(s,definition.requires)?reason(s,definition.requires):o.reason)};};
  const actions=v.actions.filter(d=>!d.id.startsWith('ir_')).map(d=>({...d,options:d.options.map(o=>describe(d.id,o))}));
  if(v.pending&&!v.pending.legacy)v.pending.options=v.pending.options.map(o=>describe(s.pending.decision,o));
  const people=Object.entries(s.npcs).filter(([,n])=>n.alive&&n.location===s.location).map(([id,n])=>({id,name:n.name,friend:!!s.flags[`amizade_${id}`]}));
@@ -1673,7 +1678,7 @@ function renderHud(container,prefix,v){
   ['map','Mapa',()=>{mapRegion=PLACES[state.location].region||'vila';showPanel('map');}],['calendar','Agenda',()=>showPanel('calendar')],
   ['diary','Diário',()=>{journalTab='memories';showPanel('diary');}],['files','Arquivos',()=>showPanel('files')]
  ])controls.append(nav(label,fn,`${prefix}-nav-${key}`));
- container.append(controls,el('p','Ponteclara · 0.7.0','hud-footer'));
+ container.append(controls,el('p','Ponteclara · 0.7.1','hud-footer'));
 }
 const compactNames={food:'Comida',energy:'Energia',hygiene:'Higiene',mood:'Ânimo'};
 const careOptions={food:['comer','ajudar','provisao'],energy:['descansar','dormir'],hygiene:['lavar'],mood:['lazer','descansar']};

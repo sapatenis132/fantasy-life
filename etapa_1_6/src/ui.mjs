@@ -53,7 +53,7 @@ function renderHud(container,prefix,v){
   ['map','Mapa',()=>{mapRegion=PLACES[state.location].region||'vila';showPanel('map');}],['calendar','Agenda',()=>showPanel('calendar')],
   ['diary','Diário',()=>{journalTab='memories';showPanel('diary');}],['files','Arquivos',()=>showPanel('files')]
  ])controls.append(nav(label,fn,`${prefix}-nav-${key}`));
- container.append(controls,el('p','Ponteclara · 0.7.0','hud-footer'));
+ container.append(controls,el('p','Ponteclara · 0.7.1','hud-footer'));
 }
 const compactNames={food:'Comida',energy:'Energia',hygiene:'Higiene',mood:'Ânimo'};
 const careOptions={food:['comer','ajudar','provisao'],energy:['descansar','dormir'],hygiene:['lavar'],mood:['lazer','descansar']};

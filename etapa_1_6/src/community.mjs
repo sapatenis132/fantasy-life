@@ -24,6 +24,11 @@ export function validateCommunity(s,check){
 function noticeWater(s){const w=s.life.community.water;if(w.discoveredAt===null){w.discoveredAt=s.day;w.dueAt=(Math.floor(s.day/1440)+2)*1440+1080;}}
 function futurePlace(s,id,t){return communityPlace(id,t,s.life.community.music);}
 function availableWindow(s,id,minutes){return !!s.npcs[id]?.alive&&s.npcs[id].location===s.location&&futurePlace(s,id,s.day+minutes)===s.location;}
+export function participantWindowReason(s,d,o){
+ if(d?.domain!=='varzeas'||!o?.cost.days)return null;
+ for(const p of d.participants||[])if(p.local&&s.npcs[p.id]?.alive&&!availableWindow(s,p.id,o.cost.days))return `${s.npcs[p.id].name} sairá deste lugar antes de a ação terminar. Encontre a pessoa no próximo local ou horário; nenhum custo foi cobrado.`;
+ return null;
+}
 export function settleCommunity(s){
  const c=s.life.community,w=c.water,m=c.music;
  if(w.dueAt!==null&&s.day>=w.dueAt&&w.ending===null)w.ending='racionamento';

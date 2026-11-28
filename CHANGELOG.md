@@ -1,5 +1,10 @@
 # Histórico de desenvolvimento
 
+## 0.7.1 — 28/11/2026 — disponibilidade antes do custo
+
+- A revisão remota detectou opções de negociação cujo trabalho terminaria depois de Nara mudar de lugar. Novas iniciativas agora verificam essa janela e explicam o motivo antes de cobrar.
+- Catálogo 3 e fingerprint preservados; saves da 0.7.0 abrem diretamente, sem outra migração. Duas regressões novas; 255 casos atuais e 14 históricos.
+
 ## 0.7.0 — 28/11/2026 — Água e Vozes / primeira fatia 1.6
 
 - Implementadas S03 (água) e S10 (música/repouso): reparo, magia, acordos e desvio mudam produção, caminho, horário e pagamento.

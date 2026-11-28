@@ -1,4 +1,4 @@
-# Fantasy Life — continuidade 0.7.0
+# Fantasy Life — continuidade 0.7.1
 
 28/11/2026. Não reiniciar o desenvolvimento. Repositório `sapatenis132/fantasy-life`; jogo https://sapatenis132.github.io/fantasy-life/.
 
@@ -13,6 +13,6 @@ A próxima fatia é S07 (horta/javali), com confronto opcional, equipamento, int
 
 Migração: catálogo 3 e vida revisão 3. Chave principal mantida; backup antes da 0.7; cópia 0.6 em `/legado-0-6/` com chave de trabalho independente. Cópias 0.5 e 0.4 preservadas. Validar fingerprints antes de converter; preservar ações pagas, filas e compromissos. Exportação/importação continua disponível.
 
-253 casos atuais e 14 históricos, com sete trajetórias sem inserir recursos. São evidências técnicas, não prova de diversão, Android físico ou cinquenta horas. Foco aparece só em consulta e ações pertinentes; as quatro necessidades continuam na HUD.
+255 casos atuais e 14 históricos, com sete trajetórias sem inserir recursos. São evidências técnicas, não prova de diversão, Android físico ou cinquenta horas. Foco aparece só em consulta e ações pertinentes; as quatro necessidades continuam na HUD.
 
 Ponteclara fica como proposta no Vale das Várzeas, sul fértil de Shasmoe. Não fecha o mapa nem define nascimento obrigatório. Os 54 povos de Pathfinder são base de design; PF2e é edição de trabalho não explicitada pelo autor. A criação mantém três povos; novos NPCs ampliam presença parcial. Preservar o censo raro proposto, identidades e limites de conhecimento. Lorick continua fechado a todos; RegalisFundios permanece misterioso, demônios são rumor; a sorte é de Ralph.

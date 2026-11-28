@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {mkdirSync,writeFileSync} from 'node:fs';
 import {life,go,task,until,waterEnding,musicReady} from '../tests/helpers.mjs';
 const dir=new URL('../evidencias/vidas/',import.meta.url);mkdirSync(dir,{recursive:true});
-const report={version:'0.7.0',seed:42,resourcesInserted:false,water:[],music:[]};
+const report={version:'0.7.1',seed:42,resourcesInserted:false,water:[],music:[]};
 for(const method of ['reparar','calco','turnos','desviar']){
  const s=waterEnding(method);go(s,'horta');if(s.npcs.sabela.location!=='horta')until(s,900);task(s,'conversar_sabela','retorno');
  const raw=life.save(s);assert.equal(life.save(life.load(raw)),raw);writeFileSync(new URL(`agua-${method}.json`,dir),raw+'\n');

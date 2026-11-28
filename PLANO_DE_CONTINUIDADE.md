@@ -1,6 +1,6 @@
 # Plano de continuidade — Fantasy Life
 
-Versão jogável 0.7.0 · Atualizado em 28/11/2026.
+Versão jogável 0.7.1 · Atualizado em 28/11/2026.
 
 ## Ponto de retomada
 
@@ -21,7 +21,7 @@ O autor delegou a expansão com Pathfinder e reservou o passado. Os blocos 3–6
 
 A expansão dos povos continua preservada, com 54 fichas, 16 comunidades e oito âncoras. A proposta de 293 NPCs raros é continental, além do jogador; 16 raças em até dez. A 0.7 acrescenta NPCs comuns/incomuns e mantém três opções de povo na criação. Não confundir essa presença parcial com implementação de todas as raças, nem gerar raros descartáveis.
 
-Verificação atual: `node etapa_1_6/verificar.mjs`: 253 casos atuais, 14 históricos e sete trajetórias sem inserir recursos. Os originais congelados da fundação são conferidos: 97 no lugar e dois snapshots antes da atualização do build. Não alterar o manifesto histórico para ocultar a troca intencional de entrada/comando. Relatórios de navegador são separados; Android físico e cinquenta horas seguem pendentes.
+Verificação atual: `node etapa_1_6/verificar.mjs`: 255 casos atuais, 14 históricos e sete trajetórias sem inserir recursos. Os originais congelados da fundação são conferidos: 97 no lugar e dois snapshots antes da atualização do build. Não alterar o manifesto histórico para ocultar a troca intencional de entrada/comando. Relatórios de navegador são separados; Android físico e cinquenta horas seguem pendentes.
 
 Catálogo 3, revisão de vida 3, chave atual `fantasy-life-vida-1.4`. Antes da primeira gravação, backup `fantasy-life-vida-1.4-antes-0.7`. Cópia 0.6 em `/legado-0-6/` tem chave de trabalho própria e não altera esse backup. Cópias 0.5/0.4 continuam. Falha de backup preserva o arquivo antigo mesmo após outras ações. Calendário de 614 e idades continuam parâmetros técnicos, sem desenvolver passado.
 
