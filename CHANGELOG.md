@@ -1,5 +1,14 @@
 # Histórico de desenvolvimento
 
+## Fundação do presente 1.0 — 28/11/2026 — blocos 3–6
+
+- Desenvolvidos magia/progressão, vida atual dos cinco reinos, natureza/aventura e Ponteclara, com Pathfinder 2e como referência de trabalho e adaptação própria.
+- Proposta de Ponteclara no Vale das Várzeas, sul fértil de Shasmoe; 18 lugares planejados sobre os 12 existentes, cinco novos moradores, dez situações novas e preservação de poço/moinho.
+- Catálogo de design com 18 disciplinas, 24 efeitos, seis ritos, 12 talentos, oito traços, oito dons e 18 famílias de encontro; não implementado no runtime.
+- Passado explicitamente adiado pelo autor. Lendas, base autoral, dados anteriores dos povos, código e build preservados; jogo continua 0.6.0.
+- Manifesto e auditoria próprios: 71 condições, 99 arquivos intactos e seis controles negativos. Sem alegação de nova sessão de gameplay ou cinquenta horas.
+- Retomada concreta: migrador, água e palco; depois horta/confronto opcional. Quatro finais e saves do moinho preservados.
+
 ## Expansão dos povos e convivência 1.0 — 28/11/2026
 
 - Desenvolvidas 54 fichas com referência individual de Pathfinder e adaptação a Terastera.

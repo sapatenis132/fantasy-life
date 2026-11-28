@@ -1,0 +1,1523 @@
+{
+  "schemaVersion": 1,
+  "designVersion": "1.0",
+  "date": "2026-11-28",
+  "runtimeVersionUnchanged": "0.6.0",
+  "baselineCommit": "0b2dbb1f67bd9f9d6e7bd94f04d86a3ca5550304",
+  "status": "design_not_runtime_content",
+  "authorship": "Expansão delegada ao assistente; fatos do autor prevalecem; passado adiado por instrução explícita.",
+  "roadmap": [
+    {
+      "block": 3,
+      "status": "developed_design"
+    },
+    {
+      "block": 4,
+      "status": "developed_design"
+    },
+    {
+      "block": 5,
+      "status": "developed_design"
+    },
+    {
+      "block": 6,
+      "status": "developed_design"
+    },
+    {
+      "block": 7,
+      "status": "deferred_by_author"
+    }
+  ],
+  "historyScope": {
+    "newHistory": false,
+    "legendFile": "mundo/LENDAS_E_MEMORIAS.md",
+    "reserved": [
+      "identidades e verdade da Guerra dos 3",
+      "causa do frio",
+      "motivo do fechamento de Lorick",
+      "causas da crise e morte de Alberich",
+      "interior e liderança de RegalisFundios",
+      "natureza da ligação Shasmoe-RegalisFundios",
+      "origem da presença e do vínculo do moinho"
+    ]
+  },
+  "documents": [
+    {
+      "file": "mundo/MAGIA_HABILIDADES_E_DONS.md",
+      "heading": "Magia, habilidades, talentos e dons — expansão 1.0"
+    },
+    {
+      "file": "mundo/REINOS_VIDA_ATUAL.md",
+      "heading": "Terastera: vida atual, crenças e caminhos — expansão 1.0"
+    },
+    {
+      "file": "mundo/NATUREZA_E_AVENTURA.md",
+      "heading": "Natureza, criaturas e aventura — expansão 1.0"
+    },
+    {
+      "file": "mundo/PONTECLARA_REGIAO_INICIAL.md",
+      "heading": "Ponteclara e o Vale das Várzeas — expansão 1.0"
+    }
+  ],
+  "progression": {
+    "groups": {
+      "corpo": [
+        "atletismo",
+        "acrobacia",
+        "furtividade"
+      ],
+      "combate": [
+        "armas",
+        "guarda",
+        "arqueria"
+      ],
+      "caminhos_cuidados": [
+        "exploracao",
+        "sobrevivencia",
+        "medicina"
+      ],
+      "oficios": [
+        "oficio",
+        "alquimia"
+      ],
+      "convivencia": [
+        "influencia",
+        "atuacao",
+        "sociedade"
+      ],
+      "magia": [
+        "arcanismo",
+        "devocao",
+        "ocultismo",
+        "natureza"
+      ]
+    },
+    "thresholdProposal": [
+      25,
+      45,
+      60
+    ],
+    "publishedSkills": [
+      "oficio",
+      "alquimia",
+      "arcanismo",
+      "esgrima",
+      "exploracao"
+    ],
+    "futureAliases": {
+      "esgrima": "armas.esgrima"
+    },
+    "resetPublishedValues": false,
+    "focusProposal": {
+      "initial": 2,
+      "initialCap": 3,
+      "recoverMinutes": 10,
+      "safeOnly": true
+    }
+  },
+  "spells": [
+    {
+      "id": "ar_lume",
+      "name": "Lume de bolso",
+      "tradition": "arcana",
+      "cost": "A"
+    },
+    {
+      "id": "ar_fio",
+      "name": "Fio de força",
+      "tradition": "arcana",
+      "cost": "A"
+    },
+    {
+      "id": "ar_traco",
+      "name": "Traço de tensão",
+      "tradition": "arcana",
+      "cost": "A"
+    },
+    {
+      "id": "ar_calco",
+      "name": "Calço invisível",
+      "tradition": "arcana",
+      "cost": "F"
+    },
+    {
+      "id": "ar_desvio",
+      "name": "Desvio breve",
+      "tradition": "arcana",
+      "cost": "F"
+    },
+    {
+      "id": "ar_estalo",
+      "name": "Estalo dirigido",
+      "tradition": "arcana",
+      "cost": "F"
+    },
+    {
+      "id": "de_vigilia",
+      "name": "Vigília da chama",
+      "tradition": "devocional",
+      "cost": "A"
+    },
+    {
+      "id": "de_amparo",
+      "name": "Palavra de amparo",
+      "tradition": "devocional",
+      "cost": "A"
+    },
+    {
+      "id": "de_selo",
+      "name": "Selo de cuidado",
+      "tradition": "devocional",
+      "cost": "A"
+    },
+    {
+      "id": "de_estancar",
+      "name": "Estancar",
+      "tradition": "devocional",
+      "cost": "F"
+    },
+    {
+      "id": "de_abrigo",
+      "name": "Abrigo próximo",
+      "tradition": "devocional",
+      "cost": "F"
+    },
+    {
+      "id": "de_firmeza",
+      "name": "Firmeza partilhada",
+      "tradition": "devocional",
+      "cost": "F"
+    },
+    {
+      "id": "oc_escuta",
+      "name": "Escuta do eco",
+      "tradition": "oculta",
+      "cost": "A"
+    },
+    {
+      "id": "oc_compasso",
+      "name": "Compasso atento",
+      "tradition": "oculta",
+      "cost": "A"
+    },
+    {
+      "id": "oc_mascara",
+      "name": "Máscara de voz",
+      "tradition": "oculta",
+      "cost": "A"
+    },
+    {
+      "id": "oc_intervalo",
+      "name": "Intervalo mudo",
+      "tradition": "oculta",
+      "cost": "F"
+    },
+    {
+      "id": "oc_figura",
+      "name": "Figura passageira",
+      "tradition": "oculta",
+      "cost": "F"
+    },
+    {
+      "id": "oc_chamada",
+      "name": "Chamada do vínculo",
+      "tradition": "oculta",
+      "cost": "F"
+    },
+    {
+      "id": "na_rastro",
+      "name": "Rastro de umidade",
+      "tradition": "natural",
+      "cost": "A"
+    },
+    {
+      "id": "na_broto",
+      "name": "Inclinar broto",
+      "tradition": "natural",
+      "cost": "A"
+    },
+    {
+      "id": "na_sopro",
+      "name": "Sopro de trilha",
+      "tradition": "natural",
+      "cost": "A"
+    },
+    {
+      "id": "na_raizes",
+      "name": "Raízes de passagem",
+      "tradition": "natural",
+      "cost": "F"
+    },
+    {
+      "id": "na_casca",
+      "name": "Casca emprestada",
+      "tradition": "natural",
+      "cost": "F"
+    },
+    {
+      "id": "na_corrente",
+      "name": "Acalmar corrente",
+      "tradition": "natural",
+      "cost": "F"
+    }
+  ],
+  "rituals": [
+    "Casa respirável",
+    "Travessia acordada",
+    "Vigília de convalescença",
+    "Mesa de entendimento",
+    "Jardim de repouso",
+    "Pacto de serviço"
+  ],
+  "talents": [
+    "Mãos livres",
+    "Guarda de passagem",
+    "Tiro de aviso",
+    "Passo medido",
+    "Socorro sob pressão",
+    "Ferramenta improvável",
+    "Dose dividida",
+    "Pergunta certa",
+    "Ponte de conversa",
+    "Aprender ensinando",
+    "Conjuração ancorada",
+    "Última reserva"
+  ],
+  "traits": [
+    "Observador",
+    "Sociável",
+    "Persistente",
+    "Cauteloso",
+    "Ousado",
+    "Metódico",
+    "Curioso",
+    "Compassivo"
+  ],
+  "gifts": [
+    "Eco espiritual",
+    "Pulso vital",
+    "Memória das mãos",
+    "Pele de estação",
+    "Passo de retorno",
+    "Olho de fratura",
+    "Dupla atenção",
+    "Voz de margem"
+  ],
+  "latentPotentialIsAdditionalGift": false,
+  "realms": [
+    {
+      "id": "shasmoe",
+      "name": "Shasmoe",
+      "reference": {
+        "file": "mundo/REINOS_VIDA_ATUAL.md",
+        "heading": "Shasmoe: manter a terra e escolher a quem ela serve"
+      },
+      "interiorPlayable": "not_yet_implemented"
+    },
+    {
+      "id": "lorick",
+      "name": "Lorick",
+      "reference": {
+        "file": "mundo/REINOS_VIDA_ATUAL.md",
+        "heading": "Lorick: uma fronteira que interrompe relações"
+      },
+      "interiorPlayable": false
+    },
+    {
+      "id": "inverseemonte",
+      "name": "InverséeMonte",
+      "reference": {
+        "file": "mundo/REINOS_VIDA_ATUAL.md",
+        "heading": "InverséeMonte: cada passagem precisa de alguém que a mantenha"
+      },
+      "interiorPlayable": "not_yet_implemented"
+    },
+    {
+      "id": "utopia",
+      "name": "Utopía de Ralph",
+      "reference": {
+        "file": "mundo/REINOS_VIDA_ATUAL.md",
+        "heading": "Utopía de Ralph: construir algo que vale a pena manter"
+      },
+      "interiorPlayable": "not_yet_implemented"
+    },
+    {
+      "id": "regalis",
+      "name": "RegalisFundios",
+      "reference": {
+        "file": "mundo/REINOS_VIDA_ATUAL.md",
+        "heading": "RegalisFundios: trabalhar com o que se consegue verificar"
+      },
+      "interiorPlayable": false
+    }
+  ],
+  "region": {
+    "name": "Vale das Várzeas",
+    "town": "Ponteclara",
+    "country": "Shasmoe",
+    "placementStatus": "assistant_working_expansion",
+    "existingPlaces": [
+      "casa",
+      "praca",
+      "mercado",
+      "taverna",
+      "oficina",
+      "patio",
+      "bosque",
+      "poco",
+      "margem",
+      "mirante",
+      "moinho",
+      "camara"
+    ],
+    "proposedPlaces": [
+      {
+        "id": "horta",
+        "name": "Horta das Cobertas"
+      },
+      {
+        "id": "cozinha",
+        "name": "Cozinha do Pátio"
+      },
+      {
+        "id": "canais",
+        "name": "Partilha dos Canais"
+      },
+      {
+        "id": "casa_cuidados",
+        "name": "Casa dos Cuidados"
+      },
+      {
+        "id": "pouso",
+        "name": "Pouso das Esteiras"
+      },
+      {
+        "id": "pedreira",
+        "name": "Pedreira Clara"
+      }
+    ],
+    "proposedEdges": [
+      [
+        "praca",
+        "horta",
+        15
+      ],
+      [
+        "horta",
+        "canais",
+        10
+      ],
+      [
+        "oficina",
+        "canais",
+        15
+      ],
+      [
+        "taverna",
+        "cozinha",
+        5
+      ],
+      [
+        "praca",
+        "cozinha",
+        10
+      ],
+      [
+        "praca",
+        "casa_cuidados",
+        10
+      ],
+      [
+        "mercado",
+        "pouso",
+        10
+      ],
+      [
+        "patio",
+        "pedreira",
+        25
+      ],
+      [
+        "bosque",
+        "pedreira",
+        20
+      ]
+    ],
+    "residents": [
+      {
+        "id": "maira",
+        "name": "Maíra",
+        "status": "existing"
+      },
+      {
+        "id": "mercador",
+        "name": "Livreiro",
+        "status": "existing"
+      },
+      {
+        "id": "breno",
+        "name": "Breno",
+        "status": "existing"
+      },
+      {
+        "id": "iria",
+        "name": "Iria",
+        "status": "existing_seed_variant"
+      },
+      {
+        "id": "nilo",
+        "name": "Nilo",
+        "status": "existing_seed_variant"
+      },
+      {
+        "id": "sabela",
+        "name": "Sabela",
+        "status": "proposed"
+      },
+      {
+        "id": "daro",
+        "name": "Daro",
+        "status": "proposed"
+      },
+      {
+        "id": "tule",
+        "name": "Tule",
+        "status": "proposed"
+      },
+      {
+        "id": "vessa",
+        "name": "Vessa",
+        "status": "proposed"
+      },
+      {
+        "id": "nara",
+        "name": "Nara",
+        "status": "proposed"
+      }
+    ],
+    "mutuallyExclusiveResidents": [
+      [
+        "iria",
+        "nilo"
+      ]
+    ],
+    "optionalVisitors": [
+      {
+        "anchorId": "anadi_01",
+        "name": "Crispa do Fio Claro",
+        "createsNewPerson": false,
+        "requiredForProgress": false
+      }
+    ],
+    "situations": [
+      {
+        "id": "S01",
+        "key": "poco",
+        "name": "O poço e a passagem",
+        "status": "existing",
+        "approaches": [
+          "observador_ou_oficio",
+          "arcanismo_runas",
+          "eco_presenca"
+        ],
+        "clueSources": [
+          "examinar mecanismo",
+          "consultar caminho de dom",
+          "praticar técnica"
+        ],
+        "pressure": "codigo_publicado",
+        "distinctConsequences": [
+          "agua_disponivel",
+          "aprendizado",
+          "relato_limitado"
+        ],
+        "reference": {
+          "file": "mundo/PONTECLARA_REGIAO_INICIAL.md",
+          "heading": "S01 · O poço e a passagem — existente"
+        },
+        "potentialSources": [
+          "maira"
+        ]
+      },
+      {
+        "id": "S02",
+        "key": "moinho",
+        "name": "O Moinho Afogado",
+        "status": "existing",
+        "approaches": [
+          "contornar",
+          "desativar",
+          "confrontar"
+        ],
+        "clueSources": [
+          "observar guardião",
+          "conversa na margem",
+          "examinar câmara"
+        ],
+        "pressure": "codigo_publicado",
+        "distinctConsequences": [
+          "reparar",
+          "libertar",
+          "extrair",
+          "renovar"
+        ],
+        "reference": {
+          "file": "mundo/PONTECLARA_REGIAO_INICIAL.md",
+          "heading": "S02 · O Moinho Afogado — existente"
+        },
+        "potentialSources": [
+          "maira",
+          "breno",
+          "iria",
+          "nilo"
+        ]
+      },
+      {
+        "id": "S03",
+        "key": "agua",
+        "name": "Água de quem chega primeiro",
+        "status": "proposed",
+        "approaches": [
+          "reparar_peca",
+          "negociar_turnos",
+          "canal_temporario"
+        ],
+        "clueSources": [
+          "nível e registro",
+          "ruído sob pressão",
+          "solo úmido no desvio"
+        ],
+        "pressure": "duas_jornadas_irrigacao",
+        "distinctConsequences": [
+          "fluxo_estavel",
+          "producao_reduzida",
+          "passagem_ocupada"
+        ],
+        "reference": {
+          "file": "mundo/PONTECLARA_REGIAO_INICIAL.md",
+          "heading": "S03 · Água de quem chega primeiro"
+        },
+        "potentialSources": [
+          "sabela",
+          "vessa",
+          "maira"
+        ]
+      },
+      {
+        "id": "S04",
+        "key": "sementes",
+        "name": "Sementes para esta noite",
+        "status": "proposed",
+        "approaches": [
+          "priorizar_alimento",
+          "construir_cobertura",
+          "distribuir_casas"
+        ],
+        "clueSources": [
+          "contagem de caixas",
+          "tecido disponível",
+          "temperatura medida"
+        ],
+        "pressure": "entardecer_apos_compromisso",
+        "distinctConsequences": [
+          "sustento",
+          "variedade",
+          "rede_confianca"
+        ],
+        "reference": {
+          "file": "mundo/PONTECLARA_REGIAO_INICIAL.md",
+          "heading": "S04 · Sementes para esta noite"
+        },
+        "potentialSources": [
+          "sabela",
+          "daro"
+        ]
+      },
+      {
+        "id": "S05",
+        "key": "carga",
+        "name": "A carga com duas etiquetas",
+        "status": "proposed",
+        "approaches": [
+          "conferencia_conjunta",
+          "entrega_contratada",
+          "custodia_acordada"
+        ],
+        "clueSources": [
+          "número do volume",
+          "peso registrado",
+          "reconhecimento autorizado"
+        ],
+        "pressure": "agenda_transportador",
+        "distinctConsequences": [
+          "partida_atrasada",
+          "disputa_formal",
+          "custodia_paga"
+        ],
+        "reference": {
+          "file": "mundo/PONTECLARA_REGIAO_INICIAL.md",
+          "heading": "S05 · A carga com duas etiquetas"
+        },
+        "potentialSources": [
+          "mercador",
+          "daro"
+        ]
+      },
+      {
+        "id": "S06",
+        "key": "luzes",
+        "name": "Luz onde alguém precisa passar",
+        "status": "proposed",
+        "approaches": [
+          "instalar_lanterna",
+          "organizar_escolta",
+          "mudar_rota"
+        ],
+        "clueSources": [
+          "sombra no beiral",
+          "relato da queda",
+          "teste de visibilidade"
+        ],
+        "pressure": "decisao_local_sem_catastrofe",
+        "distinctConsequences": [
+          "luz_publica",
+          "voluntarios_ocupados",
+          "rota_mais_longa"
+        ],
+        "reference": {
+          "file": "mundo/PONTECLARA_REGIAO_INICIAL.md",
+          "heading": "S06 · Luz onde alguém precisa passar"
+        },
+        "potentialSources": [
+          "tule",
+          "maira"
+        ]
+      },
+      {
+        "id": "S07",
+        "key": "horta",
+        "name": "A horta pisada",
+        "status": "proposed",
+        "approaches": [
+          "redirecionar",
+          "afastar",
+          "cacar"
+        ],
+        "clueSources": [
+          "pegadas",
+          "cerca empurrada",
+          "observação do animal"
+        ],
+        "pressure": "duas_visitas_campo_sinalizadas",
+        "distinctConsequences": [
+          "espaco_cedido",
+          "trabalho_de_barreira",
+          "animal_morto"
+        ],
+        "reference": {
+          "file": "mundo/PONTECLARA_REGIAO_INICIAL.md",
+          "heading": "S07 · A horta pisada"
+        },
+        "potentialSources": [
+          "sabela"
+        ]
+      },
+      {
+        "id": "S08",
+        "key": "carroca",
+        "name": "A carroça do barranco",
+        "status": "proposed",
+        "approaches": [
+          "salvar_pessoa",
+          "reforcar_ancoragem",
+          "repartir_carga"
+        ],
+        "clueSources": [
+          "fibra sob carga",
+          "posição do eixo",
+          "avaliação presente"
+        ],
+        "pressure": "acoes_na_cena_com_aviso",
+        "distinctConsequences": [
+          "carga_abandonada",
+          "preparo_consumido",
+          "entrega_atrasada"
+        ],
+        "reference": {
+          "file": "mundo/PONTECLARA_REGIAO_INICIAL.md",
+          "heading": "S08 · A carroça do barranco"
+        },
+        "potentialSources": [
+          "breno",
+          "maira"
+        ]
+      },
+      {
+        "id": "S09",
+        "key": "cartas",
+        "name": "Uma notícia que custa caro",
+        "status": "proposed",
+        "approaches": [
+          "restituicao_privada",
+          "denuncia_publica",
+          "aviso_reservado"
+        ],
+        "clueSources": [
+          "cópia em custódia externa",
+          "incompatibilidade de datas",
+          "compra de papel local"
+        ],
+        "pressure": "agenda_vendedor",
+        "distinctConsequences": [
+          "privacidade",
+          "prova_publica",
+          "fraude_parcialmente_contida"
+        ],
+        "reference": {
+          "file": "mundo/PONTECLARA_REGIAO_INICIAL.md",
+          "heading": "S09 · Uma notícia que custa caro"
+        },
+        "potentialSources": [
+          "mercador",
+          "breno"
+        ]
+      },
+      {
+        "id": "S10",
+        "key": "palco",
+        "name": "Um palco e uma janela aberta",
+        "status": "proposed",
+        "approaches": [
+          "mudar_palco",
+          "sessao_menor",
+          "adaptar_horario_som"
+        ],
+        "clueSources": [
+          "agenda aberta",
+          "janela dos cuidados",
+          "opinião consentida dos pacientes"
+        ],
+        "pressure": "programacao_apos_acordo",
+        "distinctConsequences": [
+          "menos_recursos_som",
+          "caches_menores",
+          "custo_dividido"
+        ],
+        "reference": {
+          "file": "mundo/PONTECLARA_REGIAO_INICIAL.md",
+          "heading": "S10 · Um palco e uma janela aberta"
+        },
+        "potentialSources": [
+          "nara",
+          "tule",
+          "daro"
+        ]
+      },
+      {
+        "id": "S11",
+        "key": "cuidado",
+        "name": "Cuidado não é silêncio comprado",
+        "status": "proposed",
+        "approaches": [
+          "custear_repouso",
+          "negociar_substituicao",
+          "adaptar_tarefa"
+        ],
+        "clueSources": [
+          "exame consentido",
+          "relato do trabalhador",
+          "exigência da tarefa"
+        ],
+        "pressure": "risco_antes_trabalho_confirmado",
+        "distinctConsequences": [
+          "recurso_gasto",
+          "informacao_minima",
+          "recuperacao_lenta"
+        ],
+        "reference": {
+          "file": "mundo/PONTECLARA_REGIAO_INICIAL.md",
+          "heading": "S11 · Cuidado não é silêncio comprado"
+        },
+        "potentialSources": [
+          "tule",
+          "daro"
+        ]
+      },
+      {
+        "id": "S12",
+        "key": "bancada",
+        "name": "Bancada para mais de uma pessoa",
+        "status": "proposed",
+        "approaches": [
+          "turnos_aprendizagem",
+          "bancada_coletiva",
+          "contratar_apoio"
+        ],
+        "clueSources": [
+          "agenda",
+          "medição de espaço",
+          "projetos apresentados"
+        ],
+        "pressure": "agenda_oficina_sem_catastrofe",
+        "distinctConsequences": [
+          "menos_encomendas",
+          "contribuicao_com_regras",
+          "renda_compartilhada"
+        ],
+        "reference": {
+          "file": "mundo/PONTECLARA_REGIAO_INICIAL.md",
+          "heading": "S12 · Bancada para mais de uma pessoa"
+        },
+        "potentialSources": [
+          "maira",
+          "vessa"
+        ]
+      }
+    ],
+    "millEndings": [
+      "reparar",
+      "libertar",
+      "extrair",
+      "renovar"
+    ],
+    "requiresMillCoreForOtherProgress": false,
+    "knowledgePolicy": "source_specific_not_shared_automatically"
+  },
+  "encounterFamilies": [
+    {
+      "id": "lobo",
+      "name": "Lobo-de-junco",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "animal_or_monster",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "1. Lobo-de-junco"
+      }
+    },
+    {
+      "id": "javali",
+      "name": "Javali-couraça",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "animal_or_monster",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "2. Javali-couraça"
+      }
+    },
+    {
+      "id": "mariposa",
+      "name": "Mariposa-de-brasa",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "animal_or_monster",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "3. Mariposa-de-brasa"
+      }
+    },
+    {
+      "id": "escaravelho",
+      "name": "Escaravelho-de-sal",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "animal_or_monster",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "4. Escaravelho-de-sal"
+      }
+    },
+    {
+      "id": "limo",
+      "name": "Limo-de-cisterna",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "animal_or_monster",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "5. Limo-de-cisterna"
+      }
+    },
+    {
+      "id": "trepadeira",
+      "name": "Trepadeira-de-laço",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "animal_or_monster",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "6. Trepadeira-de-laço"
+      }
+    },
+    {
+      "id": "coruja",
+      "name": "Coruja-de-fenda",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "animal_or_monster",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "7. Coruja-de-fenda"
+      }
+    },
+    {
+      "id": "urso",
+      "name": "Urso-musgo",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "animal_or_monster",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "8. Urso-musgo"
+      }
+    },
+    {
+      "id": "serpe",
+      "name": "Serpe-de-laje",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "animal_or_monster",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "9. Serpe-de-laje"
+      }
+    },
+    {
+      "id": "manticora",
+      "name": "Mantícora-de-agulhas",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "animal_or_monster",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "10. Mantícora-de-agulhas"
+      }
+    },
+    {
+      "id": "verme",
+      "name": "Verme-de-calor",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "animal_or_monster",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "11. Verme-de-calor"
+      }
+    },
+    {
+      "id": "medusa",
+      "name": "Medusa-de-vela",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "animal_or_monster",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "12. Medusa-de-vela"
+      }
+    },
+    {
+      "id": "cervo",
+      "name": "Cervo-de-sino",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "animal_or_monster",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "13. Cervo-de-sino"
+      }
+    },
+    {
+      "id": "borboletas",
+      "name": "Borboletas-de-vidro",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "animal_or_monster",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "14. Borboletas-de-vidro"
+      }
+    },
+    {
+      "id": "caranguejo",
+      "name": "Caranguejo de manutenção",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "non_person_construct",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "15. Caranguejo de manutenção"
+      }
+    },
+    {
+      "id": "armadura",
+      "name": "Armadura de guarda vazia",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "non_person_construct",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "16. Armadura de guarda vazia"
+      }
+    },
+    {
+      "id": "polen",
+      "name": "Névoa-de-pólen",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "hazard",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "17. Névoa-de-pólen"
+      }
+    },
+    {
+      "id": "gelo",
+      "name": "Gelo de estalo",
+      "person": false,
+      "rarePopulationSource": false,
+      "kind": "hazard",
+      "reference": {
+        "file": "mundo/NATUREZA_E_AVENTURA.md",
+        "heading": "18. Gelo de estalo"
+      }
+    }
+  ],
+  "implementationNextSlice": {
+    "situations": [
+      "S03",
+      "S10"
+    ],
+    "combatLaterSituation": "S07",
+    "creaturePilot": [
+      "javali",
+      "limo",
+      "caranguejo"
+    ],
+    "catalogMigrationRequired": true
+  },
+  "sources": [
+    {
+      "topic": "competências",
+      "url": "https://2e.aonprd.com/Rules.aspx?ID=2134&Redirected=1"
+    },
+    {
+      "topic": "tradições",
+      "url": "https://2e.aonprd.com/Rules.aspx?ID=2221&Redirected=1"
+    },
+    {
+      "topic": "artifícios",
+      "url": "https://2e.aonprd.com/Rules.aspx?ID=2227"
+    },
+    {
+      "topic": "foco",
+      "url": "https://2e.aonprd.com/Rules.aspx?ID=2228"
+    },
+    {
+      "topic": "ritos",
+      "url": "https://2e.aonprd.com/Rituals.aspx"
+    },
+    {
+      "topic": "criaturas",
+      "url": "https://2e.aonprd.com/MonsterAbilities.aspx"
+    }
+  ],
+  "protectedFiles": [
+    {
+      "path": "base_original/GDD_0_1_Fundamentos.md",
+      "sha256": "2d924af406044e9a47bb314559a124aa00bf7d52c1370280fc0978307ff4b45e"
+    },
+    {
+      "path": "base_original/etapa_1_2/GDD_0_2_Tempo_Liberdade_Diversidade.md",
+      "sha256": "400e98d5aa1401d508af4d7b174f66f2c733b1ccb768b5fb523ddaffe76fa3a6"
+    },
+    {
+      "path": "base_original/etapa_1_2/motor.mjs",
+      "sha256": "472547b930a2fd4c2da0a99a6c4f56c224f76b754080d8d6726b3bafccf04825"
+    },
+    {
+      "path": "base_original/etapa_1_2/resultado_testes.txt",
+      "sha256": "75ffe81bb1e62defb6314c232e47b1844e3dd999bfa6ff6e10d32c4aacc81576"
+    },
+    {
+      "path": "base_original/etapa_1_2/testes.mjs",
+      "sha256": "cda18c9a5f6001b61e312dff531ab1ed74e561e59d91c6484595390d8adec3bb"
+    },
+    {
+      "path": "docs/.nojekyll",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/index.html",
+      "sha256": "25002a180c61a29eff3d57c26d61eefee82df81e19d6f00cfc9f039329cf799e"
+    },
+    {
+      "path": "docs/legado-0-5/index.html",
+      "sha256": "be35741ce784d2e05b0e7e8b9b171497e1438c4312274b96cc39bf5fb70e398e"
+    },
+    {
+      "path": "docs/legado/index.html",
+      "sha256": "d52d14f9d77d6d880b2221972a419c98c1a96c1db14f52466458ad0503ef9050"
+    },
+    {
+      "path": "docs/ux/antiga.html",
+      "sha256": "7bd3d5aeedabf1744ad649b81221d97d26ca26f7d2bf974c5f585040823bcc68"
+    },
+    {
+      "path": "docs/ux/index.html",
+      "sha256": "4f8564d59004b83adafa4e139d8e3ffbb12a8259012d12b06d5b6bb0b1ec2d3f"
+    },
+    {
+      "path": "docs/ux/nova.html",
+      "sha256": "53c42f9c06607fa382fc3a64b941b965b0871453c344746a3c401c4285d45b95"
+    },
+    {
+      "path": "docs/vida-preview/index.html",
+      "sha256": "1f3d61129645d8d6d6a2bbec39db6a06f76646504366a29f6151e891f54fdab7"
+    },
+    {
+      "path": "docs/vida-preview/jogo.html",
+      "sha256": "60b7a946075f254df39b2f080f9193af8d99ef0a4c3677dc5902697e28812655"
+    },
+    {
+      "path": "etapa_1_3/Fantasy_Life_Laboratorio_1_3.html",
+      "sha256": "daf1ff10517aa509e3c4c21b5172f5c2d45c319a1a18dc8aa1f912a02388f35d"
+    },
+    {
+      "path": "etapa_1_3/README.md",
+      "sha256": "d0c591e724ea09708851ddf5b440441f1ffe85bab92555c934972b68895ebe0f"
+    },
+    {
+      "path": "etapa_1_3/content/fatia.mjs",
+      "sha256": "4ba511de89f1d6b4dfe47ff0586416991bb20c2dc1050b425083e0c48c7b4d79"
+    },
+    {
+      "path": "etapa_1_3/demo.template.html",
+      "sha256": "c542b755b64c908ca8dfda21a279c87dd7cb03497e38fc9ebe3c92926f7b0629"
+    },
+    {
+      "path": "etapa_1_3/docs/ARQUITETURA_ESCOLHAS.md",
+      "sha256": "61dd0a3fbbfe23760fb2ed17993fd9a58ee39a69db525d05164de1743e917cbb"
+    },
+    {
+      "path": "etapa_1_3/docs/GDD_0_4_Agencia.md",
+      "sha256": "16328d0c6bda5ee2e9807f80945626bb26885e38149c8cbc764f853ef4a3c648"
+    },
+    {
+      "path": "etapa_1_3/docs/RELATORIO_ETAPA_1_3.md",
+      "sha256": "2a5065717c4a07a65e430d2b6d7c5803e08d977e2696544f74beb0ccffb5ffa2"
+    },
+    {
+      "path": "etapa_1_3/docs/REVISAO_UX_0_4_1.md",
+      "sha256": "839299be7f782e5caebc9e1402d6b6128c0bdd2f770288f4b01afc11548252f0"
+    },
+    {
+      "path": "etapa_1_3/evidencias/TRAJETORIAS.md",
+      "sha256": "c5ce865475e4eac3033ccf0e2184ee20fa5fcf68f3f523159698e4c4d11358f0"
+    },
+    {
+      "path": "etapa_1_3/evidencias/VALIDACAO_PUBLICACAO.md",
+      "sha256": "66d675be3be90d8cd384d8480583bfe1fc1cdadf2269d03766011ee554911724"
+    },
+    {
+      "path": "etapa_1_3/evidencias/resultado_testes.txt",
+      "sha256": "eb55fd1d1ce9d9a9e763b452a2c5567da83b669877793eafdeec6f908569c024"
+    },
+    {
+      "path": "etapa_1_3/evidencias/trajetorias.json",
+      "sha256": "f4f792acad81f734cc01bec41aaa68c2a399e20f6292ba750803ab9ba2c1b756"
+    },
+    {
+      "path": "etapa_1_3/evidencias/ux_0_4_1_medidas.json",
+      "sha256": "cf8b2bdd813aecbddc0b640dafefd726eddb157277bd7fa76ab98f4687f5536b"
+    },
+    {
+      "path": "etapa_1_3/evidencias/vidas/aprendiz.json",
+      "sha256": "5721cc3be8c00681c9561d1098ada0f474fc7a02d8d9fac84d6a2f4b17df0f08"
+    },
+    {
+      "path": "etapa_1_3/evidencias/vidas/comercio.json",
+      "sha256": "26279b2afca0df7aab917d365465b88addefac0f23c01a821d8aa1a151a9bcd6"
+    },
+    {
+      "path": "etapa_1_3/evidencias/vidas/criacao.json",
+      "sha256": "8f46c24febf4263125a9ccd898b7e2aadd4da406d3d16428c4bdd7853270af79"
+    },
+    {
+      "path": "etapa_1_3/evidencias/vidas/tranquila.json",
+      "sha256": "081cb1fd6b34768b242456cabdd66f30ab13c87d5b6b878f3264e85d9c9456aa"
+    },
+    {
+      "path": "etapa_1_3/scripts/build-demo.mjs",
+      "sha256": "8c56dc8e02f675036d5461d416e4dc74fb2f35900d88397c6efea6390bb45ad2"
+    },
+    {
+      "path": "etapa_1_3/scripts/demonstrar.mjs",
+      "sha256": "a88989bd7698154cad29d5613f1220051747305c08bde899313d92e4d0f6434b"
+    },
+    {
+      "path": "etapa_1_3/scripts/verificar.mjs",
+      "sha256": "3de9e79614794484ef2baf7c6d43ac3a1d5a0d74f1c36cd424fe071cd4f3fb33"
+    },
+    {
+      "path": "etapa_1_3/src/contrato.mjs",
+      "sha256": "5dd47e8d08bf8dc3b21f75448ac05ba8ea1a84d602a6fc8c68893c674c39cc9b"
+    },
+    {
+      "path": "etapa_1_3/src/demo.mjs",
+      "sha256": "f33f04dbeecc5bc8088eddf0a9e70605e32b2a46aa8faacaaf8b5d641cfce680"
+    },
+    {
+      "path": "etapa_1_3/src/motor.mjs",
+      "sha256": "c9eff87092c6e36f35d41964bb3c64ac66d8c7544bb16ab70db83d8a2ed4d551"
+    },
+    {
+      "path": "etapa_1_3/tests/agencia.test.mjs",
+      "sha256": "b269ec6a4c817dd6d9a55c7063447e935d7d5763a5ec3a89932b4c1c67474224"
+    },
+    {
+      "path": "etapa_1_3/tests/html.test.mjs",
+      "sha256": "080552e1b974581f3bc4089a675a8ba42f5d0f47ec92f85cdd5be800ad2008ae"
+    },
+    {
+      "path": "etapa_1_3/tests/navegador.mjs",
+      "sha256": "952edf4e9d6d1b04f8bfcd4b555508dbc23f11f1af2553a54cd28d01158fee12"
+    },
+    {
+      "path": "etapa_1_3/tests/regressao_1_2.mjs",
+      "sha256": "0ca9f24aa0e2a445757fdb776a02cf60feb965fc2e4357c90f403aff6e8dc191"
+    },
+    {
+      "path": "etapa_1_4/Fantasy_Life_Ponteclara.html",
+      "sha256": "6e12c6c4b83f815e384c8056a557244977a3b6fc041e8938c58c49c465c38c35"
+    },
+    {
+      "path": "etapa_1_4/README.md",
+      "sha256": "94167ee847cbf4ff03040594688e92f1dd92ffbd579bfcbbfadacbf672d65ae7"
+    },
+    {
+      "path": "etapa_1_4/build.mjs",
+      "sha256": "34006cdeb196a4737672756a0aaeccc28b54a692e8e60584e5f6ec4a10470f5a"
+    },
+    {
+      "path": "etapa_1_4/docs/DESIGN_E_IMPLEMENTACAO.md",
+      "sha256": "3f72e6f6612273a6c9e9dc10ac586729a1cce1f9d1d8c1caae4500657f133ea3"
+    },
+    {
+      "path": "etapa_1_4/docs/REVISAO_HUD_0_5_1.md",
+      "sha256": "d0064e5b4806a7883cb4c50139603fc9a1f8252e0a9d1ee90aa5f5ecf11e9864"
+    },
+    {
+      "path": "etapa_1_4/docs/REVISAO_HUD_0_5_2.md",
+      "sha256": "bb354341bf74270a4f919f802204b6031adde8e1dc3e1a96d9b3dfd1aa48b2f9"
+    },
+    {
+      "path": "etapa_1_4/evidencias/HUD_0_5_1_MEDIDAS.json",
+      "sha256": "170c01de756a1b2fee3be2dddad5d6f3493f1c971cf02e2cec6d515cfa9a4aab"
+    },
+    {
+      "path": "etapa_1_4/evidencias/HUD_0_5_2_MEDIDAS.json",
+      "sha256": "2c7ed90b4504aede084489500d4467ec830de3fc65937d1b7b48e0055d649347"
+    },
+    {
+      "path": "etapa_1_4/evidencias/VALIDACAO_MOBILE.md",
+      "sha256": "094a5bea909c33b54518a2271db9351f93b50271112045308b8ba03b989c1a64"
+    },
+    {
+      "path": "etapa_1_4/evidencias/resultado_testes.txt",
+      "sha256": "e2e698ea691fce93b11469e9563d613603654a9dc420c2d54750546fc80db3c0"
+    },
+    {
+      "path": "etapa_1_4/src/content.mjs",
+      "sha256": "628098e94a477705332c2ae9a4ceabc897a4c7f2b4bb4648b9e1f6987f35f05f"
+    },
+    {
+      "path": "etapa_1_4/src/life.mjs",
+      "sha256": "8dc2ee5ccbdb824507fb5dd3c70b805fdd4470520801f8780bebfe54feade1ba"
+    },
+    {
+      "path": "etapa_1_4/src/ui.mjs",
+      "sha256": "0da198820ac06a9173660caf8fe8ebcd41ffb3056f0686d535ea89f718d082fd"
+    },
+    {
+      "path": "etapa_1_4/src/world.mjs",
+      "sha256": "2ccbee8c2fd7a67324ff7f364be0d3d2b082e034c91e8d3ba978f5fa267ce760"
+    },
+    {
+      "path": "etapa_1_4/template.html",
+      "sha256": "74b91c51f6d1f68614f1087e666a1efb6acd31639fdedda0a6932dd5c53b6ff6"
+    },
+    {
+      "path": "etapa_1_4/tests/life.test.mjs",
+      "sha256": "1579906388f814d31ed208765c12fe514d60fb7530a77c36820ac5ec127dc360"
+    },
+    {
+      "path": "etapa_1_4/tests/ui.test.mjs",
+      "sha256": "94e02c97b2915b1ef42645993ccedadc466691204dfbd48b15d69bf699f9ee78"
+    },
+    {
+      "path": "etapa_1_4/verificar.mjs",
+      "sha256": "4ed7bbac595a2f3a58b0590a6209a7e6d8daa940c44820a319a7b535a73d5e4a"
+    },
+    {
+      "path": "etapa_1_5/Fantasy_Life_Moinho.html",
+      "sha256": "25002a180c61a29eff3d57c26d61eefee82df81e19d6f00cfc9f039329cf799e"
+    },
+    {
+      "path": "etapa_1_5/README.md",
+      "sha256": "bb4c471d1ac5ca71619b5d85abbdc5e333ca998f95596ccd58f5446257674b45"
+    },
+    {
+      "path": "etapa_1_5/build.mjs",
+      "sha256": "b842e29faeb58b9a97e54e40d050009c706130674ad53f66efa77943432f00a4"
+    },
+    {
+      "path": "etapa_1_5/docs/DESIGN_E_IMPLEMENTACAO.md",
+      "sha256": "0ec42775658216744db4dbda41a5d1b0cca84c12577bf3d92540fcec8e155537"
+    },
+    {
+      "path": "etapa_1_5/docs/MIGRACAO.md",
+      "sha256": "227ddcd570aa60f9b0247c72eeff031966c1f4c179c9ad90de468f02ef84b824"
+    },
+    {
+      "path": "etapa_1_5/docs/VALIDACAO_INTERFACE.md",
+      "sha256": "b65a098db2a4351cad974561383f80c2d0f87feccc92c5a7500a38a332edb922"
+    },
+    {
+      "path": "etapa_1_5/evidencias/INTERFACE_0_6_0.json",
+      "sha256": "dca6c14ddcc3b7829070fcd844cb22066b49e8f85615be1927a1a84c23fb3229"
+    },
+    {
+      "path": "etapa_1_5/evidencias/TRAJETORIAS.json",
+      "sha256": "eb0261559d163d1bd7f5f07583ad041bc0c73ea16e281f61ec32276a80f306bb"
+    },
+    {
+      "path": "etapa_1_5/evidencias/resultado_testes.txt",
+      "sha256": "310835231c03f470fed59ae7137dffe26e06fb27e141739ed0596cf8967cbb4f"
+    },
+    {
+      "path": "etapa_1_5/evidencias/vidas/extrair.json",
+      "sha256": "37869f23eb8f974b191edf446077a4d6e0070e71c8eab8a7ec258dd7fd33601a"
+    },
+    {
+      "path": "etapa_1_5/evidencias/vidas/libertar.json",
+      "sha256": "b635b2931e09fafcdd7e86ad21faf0e3a8e8d3b9ee2382e2212b59fb231a06ec"
+    },
+    {
+      "path": "etapa_1_5/evidencias/vidas/renovar.json",
+      "sha256": "caf42bdcb63c0b8f70ce1bfa4ad990e969f30b4017b2f4af39be6dad32c21028"
+    },
+    {
+      "path": "etapa_1_5/evidencias/vidas/reparar.json",
+      "sha256": "efbc903576c14857c8ff8462cfc5434887eca86bb044d9c7ee15a66d0c17e9bd"
+    },
+    {
+      "path": "etapa_1_5/scripts/comparar.mjs",
+      "sha256": "57791e8820027b52d8f2964b514faaba4c943b11b1f16f6587a6de94e66a8208"
+    },
+    {
+      "path": "etapa_1_5/src/content.mjs",
+      "sha256": "9bb87f8fdc19669701ccb15dcd72192c26ed0e9b470b36aefcffd28559e21136"
+    },
+    {
+      "path": "etapa_1_5/src/life.mjs",
+      "sha256": "8a2b16b58a96104a252730d5981a97fff50e51475750fd2aac3a87881634f45b"
+    },
+    {
+      "path": "etapa_1_5/src/ui.mjs",
+      "sha256": "2022a07c9acc330c2a76874a681994c6ef6e915ad91fa04b330ca7d38f3da503"
+    },
+    {
+      "path": "etapa_1_5/src/world.mjs",
+      "sha256": "cf6bbe9233fcef53a1f8fb525d1728218b965779712e0d63da6141a8fe36e312"
+    },
+    {
+      "path": "etapa_1_5/template.html",
+      "sha256": "c0f2d12230779a9cdde2b47611c1a09d5d0538fa8deb7d2e8db46f097829b916"
+    },
+    {
+      "path": "etapa_1_5/tests/chapter-ui.test.mjs",
+      "sha256": "eae118de09b406e629a9904853023e630cf024111332e0be65620668a9a9186c"
+    },
+    {
+      "path": "etapa_1_5/tests/chapter.test.mjs",
+      "sha256": "4007157776cc51620d0b8c5f4e8d8b6057522604b16afb5fd5aca0d3983d74d0"
+    },
+    {
+      "path": "etapa_1_5/tests/life-regression.test.mjs",
+      "sha256": "40ade1436e130363ed4e08c2126320aa352537f1615347af3076c6f499123b68"
+    },
+    {
+      "path": "etapa_1_5/tests/ui-harness.mjs",
+      "sha256": "1d2817c1ecf5f99cf82839e92e4058214aa813b66af7d549dfcd6e46e7a23e70"
+    },
+    {
+      "path": "etapa_1_5/tests/ui-regression.test.mjs",
+      "sha256": "8bd6ba4106647d24d69ed68cf79a052dee801643821ebe66e36055f60be6e470"
+    },
+    {
+      "path": "etapa_1_5/verificar.mjs",
+      "sha256": "f036cf1f769a7c141ac273a8ce4462f463527db7482e42eab041bb0e41b6cf6b"
+    },
+    {
+      "path": "historico/DOCUMENTO_MESTRE_MIGRACAO_0_3.md",
+      "sha256": "47df5d27624fa98534a280f04e4db3c6e08c29c7836868be31b332a2a5f071b8"
+    },
+    {
+      "path": "historico/HISTORICO_GIT.bundle",
+      "sha256": "42a59680457d72f4a9ca23467501241514e31b51e6d5c975611568ac0833d3a1"
+    },
+    {
+      "path": "historico/LEIA_PRIMEIRO_MIGRACAO_0_3.md",
+      "sha256": "f1309df5ab923dc024f756b8ee73a1b4cd2c6216fa3c3446c509668b26ac9906"
+    },
+    {
+      "path": "historico/PLANO_DE_CONTINUIDADE_MIGRACAO_0_3.md",
+      "sha256": "eda9855a18bbf72086bc1819516af496e937bbb09f1822edcdfaeee9432d7f39"
+    },
+    {
+      "path": "historico/PROMPT_WORK_MIGRACAO_0_3.txt",
+      "sha256": "752d1d55bb79707ed7db30d34798bfc08dcb3294414d9fde920cc736233beacd"
+    },
+    {
+      "path": "mundo/LENDAS_E_MEMORIAS.md",
+      "sha256": "0a8cbeccfc61e7e6a22dfaed1febcd4e875ae6d529f858e65f5e30b3736c7e87"
+    },
+    {
+      "path": "mundo/POVOS_CATALOGO_DESENVOLVIDO.md",
+      "sha256": "662923648e2b32553b2c3667a1f7074e2002e484f822562c2503df1a7e8f6502"
+    },
+    {
+      "path": "mundo/POVOS_CONVIVENCIA_E_DESIGN.md",
+      "sha256": "f3556cb7815d54f5074a063b72506588a0dd1e6720763e776efe2e4377d1a65e"
+    },
+    {
+      "path": "mundo/POVOS_EXPANSAO.json",
+      "sha256": "55460ce2ff6a001c76f215e5b8e92ad2a6268373379cc86ca347418913b74520"
+    },
+    {
+      "path": "mundo/POVOS_PATHFINDER.md",
+      "sha256": "db05aae83d684b4ae9462a085c3f76cb21fe8abe798c8b8fdd476d646be4dab4"
+    },
+    {
+      "path": "mundo/POVOS_PATHFINDER_REFERENCIA.json",
+      "sha256": "d7fc51bd25f912b8e758c250336de3b1f6f978d807c24779ca1eed18aa7cb9ab"
+    },
+    {
+      "path": "mundo/TERASTERA.md",
+      "sha256": "9b461c695bc0f13b90ee5f60acb0c93d5d42853a03deedb75a9412f5236484e2"
+    },
+    {
+      "path": "scripts/preparar-pages.mjs",
+      "sha256": "38768fe35ef4f13e62e690fa254496a06181b2b104506d34a604ed89ef2b330a"
+    },
+    {
+      "path": "scripts/preparar-revisao-ui.mjs",
+      "sha256": "04c57cc854dffd70c16806ed07d0142ba0f9a475326d3f3cd4846d27e55151b9"
+    },
+    {
+      "path": "scripts/preparar-revisao-vida.mjs",
+      "sha256": "6ec4237af5939b253b69e86889f2894dff6841de0df33b5e1287119c294cc3ae"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-28",
+  "designVersion": "1.0",
+  "baselineCommit": "0b2dbb1f67bd9f9d6e7bd94f04d86a3ca5550304",
+  "type": "document_integrity_and_cross_references_not_gameplay_test",
+  "passed": true,
+  "checks": 71,
+  "protectedFiles": 99,
+  "negativeCases": [
+    {
+      "name": "efeito duplicado",
+      "detected": true
+    },
+    {
+      "name": "situação sem terceira abordagem",
+      "detected": true
+    },
+    {
+      "name": "pessoa rara inventada no lugar da âncora",
+      "detected": true
+    },
+    {
+      "name": "novo lugar desconectado",
+      "detected": true
+    },
+    {
+      "name": "lenda modificada",
+      "detected": true
+    },
+    {
+      "name": "build modificado",
+      "detected": true
+    }
+  ],
+  "errors": [],
+  "counts": {
+    "disciplines": 18,
+    "effects": 24,
+    "rituals": 6,
+    "talents": 12,
+    "gifts": 8,
+    "realms": 5,
+    "encounterFamilies": 18,
+    "plannedPlaces": 18,
+    "residentProfiles": 10,
+    "proposedSituations": 10
+  },
+  "limits": [
+    "Não testa diversão, balanceamento ou cinquenta horas.",
+    "Não executa sistemas novos; jogo e saves continuam 0.6.0.",
+    "Conectividade topológica não remove condições de caminho.",
+    "Conhecimento plausível e qualidade de escolhas exigem revisão editorial e sessões futuras."
+  ]
+}

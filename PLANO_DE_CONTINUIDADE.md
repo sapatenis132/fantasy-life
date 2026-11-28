@@ -8,24 +8,19 @@ Versão jogável 0.6.0 · Diretrizes narrativas atualizadas em 28/11/2026.
 
 Ler `DOCUMENTO_MESTRE.md`, `etapa_1_5/README.md`, `etapa_1_5/docs/DESIGN_E_IMPLEMENTACAO.md` e evidências atuais. Executar `node etapa_1_5/verificar.mjs`. Publicar com `node scripts/preparar-pages.mjs`; enviar código, documentação e build juntos ao repositório **sapatenis132/fantasy-life**, branch `main`, Pages `/docs`.
 
-## Prioridade atual — preparação narrativa de Terastera
+## Estado atual — fundação do presente 1.0
 
-O trabalho imediato é preparar mundo, história e região inicial antes de ampliar as mecânicas, conforme a direção estabelecida pelo autor. A base fornecida pelo autor está em `mundo/TERASTERA.md`; a ordem de trabalho, em `mundo/PREPARACAO_NARRATIVA.md`. Os cinco países são a base atual, com expansão aberta. Separar fatos, relatos e propostas; preservar as questões ainda sem resposta.
+O autor delegou desenvolver as outras etapas do roteiro com Pathfinder como referência e pediu para **não mexer no passado do mundo ainda**. Os blocos 3–6 têm primeira versão desenvolvida em `mundo/FUNDACAO_ATUAL_INDICE.md`. Bloco 7 adiado; `mundo/LENDAS_E_MEMORIAS.md` preservado integralmente. Não criar causas do frio, fechamento de Lorick, crise anã, origem do moinho ou segredos de RegalisFundios para preencher lacunas.
 
-O autor define a base e o assistente desenvolve os detalhes a partir dela. Seguir `mundo/ROTEIRO_DO_AUTOR.md`, com entrega gradual e ordem flexível:
+1. Ler `mundo/MAGIA_HABILIDADES_E_DONS.md`: 18 disciplinas agrupadas, quatro tradições, 24 efeitos, seis ritos, talentos, traços e dons; números são propostas de ritmo para teste. Manter habilidades e valores publicados até migração.
+2. Ler `mundo/REINOS_VIDA_ATUAL.md`: os cinco reinos têm recortes presentes; Lorick continua fechado e RegalisFundios permanece exteriormente desconhecido. Não importar cosmologia ou história de Golarion.
+3. Ler `mundo/NATUREZA_E_AVENTURA.md`: seis ambientes, 18 famílias, risco legível e aleatoriedade com memória. Não usar população rara como encontro descartável.
+4. Ler `mundo/PONTECLARA_REGIAO_INICIAL.md`: localização proposta no Vale das Várzeas, sul fértil de Shasmoe; 12 lugares preservados e seis planejados; dez fichas de moradores com Iria/Nilo exclusivos; 12 situações, duas existentes e dez novas.
+5. Próxima implementação: planejar migrador de catálogo, S03 (água) e S10 (palco), uma técnica material, uma mágica e um uso social. Depois S07 (horta) introduz confronto opcional. Não implementar todos os sistemas ou lotar a HUD numa única fatia.
 
-1. Base de tom e possibilidades recebida: escolhas orientam o tom; aventura é o foco com liberdade de outras vidas. Aprendizado precisa ser divertido e ter duração adequada ao jogo. Ler `mundo/TOM_POSSIBILIDADES_E_TEMPO.md`; valores exatos ainda não definidos.
-2. Catálogo de povos do bloco 2 recebido: usar raças de Pathfinder das comuns às raras. Consulta de trabalho em Pathfinder 2e (edição não explicitada pelo autor), incluindo comuns/incomuns/raras; 54 ancestralidades em `mundo/POVOS_PATHFINDER.md`. Diretriz populacional de 28/11 recebida: muitas raras têm até dez indivíduos por raça além do jogador; algumas incomuns têm pequenos povoados. Não impor a escala de dez a todas, nem multiplicar cotas por lugar. Censo, âmbito geográfico, distribuição e convivência local a desenvolver. Próximo bloco sugerido: magia, habilidades, talentos e dons.
-3. Vida presente dos reinos, crenças, geografia, natureza fantástica e aventura.
-4. Primeira região, pessoas, vínculos e situações abertas; revisão de Ponteclara e do moinho.
-5. Passado, lendas e segredos conforme relevância e interesse do autor, preservando a incerteza da Guerra dos 3. Sua resolução não condiciona o trabalho anterior.
-6. Retomar a implementação da 1.6 a partir das necessidades narrativas e escolhas da região preparada.
+A expansão dos povos 1.0 continua em `mundo/POVOS_CONVIVENCIA_E_DESIGN.md` e `mundo/POVOS_CATALOGO_DESENVOLVIDO.md`, com 54 fichas, 16 comunidades, oito âncoras e proposta de 293 NPCs raros em Terastera, além do jogador. É proposta do assistente, não limite biológico ou conhecimento público. A visita opcional de Crispa reutiliza `anadi_01`, sem acrescentar outra pessoa.
 
-A expansão 1.0 do bloco 2 foi desenvolvida a pedido do autor: ler `mundo/POVOS_CONVIVENCIA_E_DESIGN.md` e consultar `mundo/POVOS_CATALOGO_DESENVOLVIDO.md`. Dados: `mundo/POVOS_EXPANSAO.json`; auditoria: `node mundo/scripts/verificar_povos.mjs`. São 54 fichas, 18 direções de herança, 16 comunidades, oito personagens e 12 situações. A proposta de censo inicial de Terastera tem 293 NPCs raros, com 16 ancestralidades em até dez, além do jogador. Quantidades específicas e escopo são decisões da expansão de trabalho, não limites mágicos ou conhecimento público.
-
-Antes da implementação, conciliar essas direções com a base de magia e a região inicial. Não tratar os 293 indivíduos como fichas narrativas já completas nem inventar uma solução para os mistérios reservados. A expansão é documentação de design; nenhum povo novo foi acrescentado à criação.
-
-O código e os saves da 0.6.0 continuam preservados. Preparação registrada não significa reinos implementados. A localização de Ponteclara, as causas dos mistérios e respostas secretas ainda estão em aberto. O calendário de 614 e demais parâmetros do protótipo precisam de conciliação, sem alterar saves durante o planejamento.
+Verificação desta entrega: `node mundo/scripts/verificar_fundacao.mjs --self-test --write-report` e `node mundo/scripts/verificar_povos.mjs`. Manifesto em `mundo/FUNDACAO_ATUAL_1_0.json`; 71 condições de integridade/referências, 99 arquivos preservados e seis controles negativos. Não são testes de execução dos sistemas planejados. Código, build e saves continuam 0.6.0. Os quatro finais do moinho e suas recompensas são preservados, sem nova cobrança retroativa. Calendário de 614 e idades continuam parâmetros do protótipo, sem construir passado do mundo.
 
 ## Entregue nesta fatia
 
@@ -87,7 +82,7 @@ Nascimento, infância, ciclo completo até a morte e sucessão deixam de ser a s
 | 1.3 Escolhas/agência | Implementada; 71 casos anteriores continuam passando |
 | 1.4 Personagem e fatia de rotina | Implementada na 0.5.0, HUD revista na 0.5.2; aprofundamento social e das capacidades de fantasia continua no plano |
 | 1.5 Ciclo de RPG e variedade de contextos | Implementada na 0.6.0: Moinho Afogado, preparo, exploração e retornos |
-| Fundação narrativa de Terastera | Trabalho atual: consolidar mundo, história, pessoas e região inicial a partir da base do autor |
+| Fundação narrativa de Terastera | Blocos 3–6 desenvolvidos em design 1.0; primeira região proposta; passado adiado pelo autor |
 | 1.6 Primeira região aprofundada | Depois da preparação narrativa: combate com decisões táticas, equipamento, magia e consequências tardias |
 | Blocos posteriores | Mundo, relações profundas, ofícios/economia, magia, aventura/combate, facções, justiça, conteúdo, arte/UI, balanceamento e Android; reavaliar etapas antigas segundo a identidade de RPG |
 

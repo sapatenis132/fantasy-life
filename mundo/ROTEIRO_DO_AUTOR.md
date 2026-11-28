@@ -4,6 +4,10 @@
 
 Já temos a apresentação de cinco países-reinos, a diversidade climática do continente e o núcleo lendário da Guerra dos 3. Esses elementos continuam válidos. O primeiro trabalho é ampliar a compreensão da vida presente e das possibilidades do personagem.
 
+## Estado em 28/11/2026
+
+O autor delegou o desenvolvimento das outras etapas com Pathfinder como referência e depois pediu para não mexer no passado do mundo ainda. **Blocos 3–6 desenvolvidos em expansão de trabalho 1.0**, em `FUNDACAO_ATUAL_INDICE.md`. **Bloco 7 adiado.** As perguntas abaixo são apoio opcional para preferências futuras, não exigência de novas respostas ou indicação de que falta autorização.
+
 ## Como usar
 
 Pode enviar mensagens soltas, tópicos, exemplos de cenas ou parágrafos no mesmo formato usado para apresentar os reinos. Algumas linhas por tema podem bastar. Identificar o que faz questão de manter ajuda a preservar sua intenção; as partes que desejar delegar podem ser marcadas como “pode desenvolver”.
@@ -60,9 +64,9 @@ Uma ideia pode ser definitiva, uma possibilidade ou uma lenda do mundo. Quando e
 
 **O que posso desenvolver depois:** lugares visitáveis, agendas, relações, moradores, fontes de informação, oportunidades e conflitos conectados. O foco é uma região em que o jogador possa viver e escolher, com espaço para trajetórias diferentes.
 
-Ponteclara, seus moradores e o moinho ficam preservados como protótipo. Sua integração ou revisão será decidida à luz desse recorte; ainda não há um reino ou origem obrigatória definido para o protagonista.
+Ponteclara, seus moradores e o moinho ficam preservados como protótipo. A expansão 1.0 propõe integração no Vale das Várzeas, sul fértil de Shasmoe; não define origem obrigatória para o protagonista. Ver `PONTECLARA_REGIAO_INICIAL.md`.
 
-## 7. Passado, lendas e segredos
+## 7. Passado, lendas e segredos — adiado por pedido do autor
 
 **O que trazer:** acontecimentos antigos, histórias e verdades que você já tenha vontade de estabelecer. Pode indicar o que as pessoas contam, o que é verdade nos bastidores e o que prefere deixar para desenvolvimento posterior. A Guerra dos 3 já tem seu núcleo lendário registrado.
 
@@ -70,7 +74,7 @@ Ponteclara, seus moradores e o moinho ficam preservados como protótipo. Sua int
 
 ## Ponto de partida sugerido
 
-A base do bloco 1 e o catálogo de povos do bloco 2 foram recebidos. O próximo bloco sugerido é **3. Magia, habilidades, talentos e dons**. Convivência e diferenças locais dos povos continuam disponíveis para aprofundamento conforme o interesse do autor. A ordem permanece flexível.
+Os blocos 1–2 têm base e expansão; os blocos 3–6 receberam a fundação do presente 1.0. A próxima etapa concreta é implementar uma fatia de Ponteclara com migração e validação, começando por água e palco. O passado não será retomado sem nova direção do autor. A ordem permanece flexível para ideias que ele queira trazer.
 
 Um formato opcional para qualquer tema:
 

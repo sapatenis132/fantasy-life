@@ -11,9 +11,11 @@ A cena mostra o lugar, as pessoas, o que fazer e as saídas próximas. No celula
 
 ## Mundo e trabalho atual
 
-**Terastera** é o continente apresentado pelo autor: cinco países-reinos, diferentes climas e conflitos, com expansão aberta. A [base de mundo](mundo/TERASTERA.md) distingue fatos, rumores e questões ainda sem resposta. A [preparação narrativa](mundo/PREPARACAO_NARRATIVA.md) precede a próxima expansão de mecânicas. Ponteclara e o moinho permanecem preservados como protótipo; sua localização e integração nesse mundo ainda serão definidas. Os reinos não estão implementados na versão 0.6.0.
+**Terastera** é o continente apresentado pelo autor: cinco países-reinos, diferentes climas e conflitos, com expansão aberta. A [base de mundo](mundo/TERASTERA.md) distingue fatos, rumores e questões ainda sem resposta. A [preparação narrativa](mundo/PREPARACAO_NARRATIVA.md) precede a próxima expansão de mecânicas. Ponteclara e o moinho permanecem preservados como protótipo. A expansão atual propõe a vila no Vale das Várzeas, sul fértil de Shasmoe; os reinos ainda não estão implementados na versão 0.6.0.
 
 A [expansão de povos e convivência](mundo/POVOS_CONVIVENCIA_E_DESIGN.md) desenvolve essa base em 54 fichas, 16 comunidades, oito personagens, 18 direções de herança e 12 situações. O [catálogo desenvolvido](mundo/POVOS_CATALOGO_DESENVOLVIDO.md) distingue fonte e adaptação de cada povo. É documentação de design para a próxima preparação, com auditoria própria; o jogo continua 0.6.0.
+
+A [fundação do presente 1.0](mundo/FUNDACAO_ATUAL_INDICE.md) desenvolve os blocos 3–6: magia e progressão, vida dos cinco reinos, natureza/aventura e Ponteclara. Inclui efeitos com limites, situações com alternativas e fontes de informação, novos moradores e caminhos planejados. **O passado fica adiado por pedido do autor.** É documentação de design, sem alteração do jogo publicado.
 
 ## Desenvolver
 
